@@ -6,12 +6,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light">
   <title>色版百景 ｜ Blender の質感と光</title>
-  <link rel="stylesheet" href="../gallery/ui/gallery.css?v=studio1">
+  <link rel="stylesheet" href="../gallery/ui/gallery.css?v=nodes2">
   <script>window.IROBAN_PARTS_PATH="../gallery/index.html";</script>
-  <script src="catalog.js?v=studio1" defer></script>
-  <script src="../gallery/ui/gallery.js?v=studio1" defer></script>
+  <script src="catalog.js?v=nodes2" defer></script>
+  <script src="../gallery/ui/shader.js?v=nodes2" defer></script>
+  <script src="../gallery/ui/gallery.js?v=nodes2" defer></script>
 </head>
-<body>
+<body class="study">
   <main class="album" aria-label="色版百景　質感と光">
     <div id="gallery" class="gallery"></div>
     <p id="catalog-error" role="alert" hidden>作品データを読み込めませんでした。ZIPをすべて展開し、同じフォルダーの index.html を開いてください。</p>
@@ -42,14 +43,14 @@
               <p id="work-recipe"></p><p id="material-tip"></p>
             </details>
             <a id="work-file" class="file-link" download><span>この作品の .blend を保存</span><span aria-hidden="true">↓</span></a>
-            <section class="import-guide">
-              <h2>自分の作品に取り込む</h2>
+            <details class="import-guide">
+              <summary>自分の作品に取り込む</summary>
               <ol id="import-steps"></ol>
               <details id="browser-help">
                 <summary>アセットブラウザーから使う</summary>
                 <p id="browser-instructions"></p>
               </details>
-            </section>
+            </details>
             <section class="related" id="related-section" hidden>
               <h2>関連する部品</h2>
               <ul id="related-parts"></ul>

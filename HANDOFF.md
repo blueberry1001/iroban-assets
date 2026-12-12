@@ -1,6 +1,6 @@
 # 色版百景をPCで続ける
 
-Gitとブラウザーがあれば一覧を開けます。制作環境は前半が Blender 4.3.2、後半が Blender 4.3.0 です。
+Gitとブラウザーがあれば一覧を開けます。制作環境は全100点が Blender 4.3.0 です。
 
 1. `git clone https://github.com/blueberry1001/iroban-assets.git`
 2. `cd iroban-assets`

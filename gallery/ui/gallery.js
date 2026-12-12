@@ -24,8 +24,9 @@
   function lesson(item) {
     const plate = find("work-image").parentElement;
     plate.querySelector(".switcher")?.remove();
+    find("lesson")?.dispose?.();
     find("lesson")?.remove();
-    if (!item.rig && !item.steps) return;
+    if (!item.graph) return;
     const add = (parent, tag, text, css) => {
       const el = document.createElement(tag);
       if (css) el.className = css;
@@ -36,6 +37,7 @@
     const sheet = document.createElement("section");
     sheet.id = "lesson";
     find("work-file").before(sheet);
+    const showVariant = window.shaderStudy(sheet,item,add);
     if (item.compare) {
       const bar = add(plate, "div", "", "switcher");
       bar.setAttribute("role", "group");
@@ -48,6 +50,13 @@
         btn.setAttribute("aria-pressed", String(!i));
         btn.addEventListener("click", () => {
           const img = find("work-image");
+          showVariant(i);
+          if(item.test.startsWith("主光")){
+            const light=sheet.querySelector(".light-settings .spec");
+            const [,power,w,h]=item.lights[0];
+            light.querySelector("strong").textContent="主光　エリア　"+(item.test==="主光の出力"?v:power)+" W";
+            light.querySelector("p").textContent=(item.test==="主光の幅"?v:w)+" × "+h+" m";
+          }
           img.src = i ? item.compare : item.image;
           img.alt = item.title + "　" + item.test + " " + v + unit;
           for (const b of bar.querySelectorAll("button")) b.setAttribute("aria-pressed", String(b === btn));
@@ -85,45 +94,19 @@
       add(settings, "p", (item.rig ? "EEVEE · AgX" : "Cycles · AgX / Medium High Contrast") + "　ワールド強度 " + (item.world ?? 0.32));
       if (item.floor) swatch(settings, item.floor, "床　粗さ 0.79");
     };
-    if (item.steps) {
-      add(sheet, "h2", "シェーダーを組む");
-      add(sheet, "p", "Cycles で新規マテリアルを作り、プリンシプルBSDF を出力のサーフェスにつなぎます。");
-      const steps = add(sheet, "ol");
-      for (const step of item.steps) {
-        const li = add(steps, "li", step);
-        if (step.includes("sRGB")) {
-          const chips = add(li, "div", "", "stops");
-          item.stops.forEach(([pos,hex]) => swatch(chips,hex,pos));
-        }
-      }
-      if (item.links) {
-        const graph = add(sheet, "details", "", "connections");
-        add(graph, "summary", "ノードの接続を確認する");
-        for (const [from, to] of item.links) {
-          const line = add(graph, "div", "", "wire");
-          for (const port of [from, to]) {
-            const socket = add(line, "div");
-            add(socket, "strong", port[0]);
-            add(socket, "span", port[1]);
-            if (port === from) add(line, "span", "→");
-          }
-        }
-      }
-
-      lighting();
-    } else {
-      lighting();
-      add(sheet, "h2", "マテリアルを作る");
-      add(sheet, "p", "シェーダーエディターでプリンシプルBSDF をマテリアル出力のサーフェスへ。色はベースカラーに sRGB で入力。");
-      for (const [name,hex,r,m,c,g] of item.mats) {
-        const spec = add(sheet, "div", "", "spec");
-        swatch(spec,hex,name);
-        add(spec, "p", "粗さ " + r + "　メタリック " + m + "　コート " + c);
-        if (g) add(spec,"p","ノイズ（スケール " + g[0] + "）の係数 → バンプの高さ（強さ " + g[1] + "、距離 " + g[2] + " m）→ BSDF のノーマル。");
+    const guide=add(sheet,"details","","steps");
+    add(guide,"summary","シェーダーの作り方");
+    add(guide,"p","Cycles で新規マテリアルを作り、プリンシプルBSDF を出力のサーフェスにつなぎます。");
+    const steps=add(guide,"ol");
+    for(const step of item.steps){
+      const li=add(steps,"li",step);
+      if(step.includes("sRGB")){
+        const chips=add(li,"div","","stops");
+        item.stops.forEach(([pos,hex])=>swatch(chips,hex,pos));
       }
     }
+    lighting();
   }
-
 
   function showDetails(index) {
     current = (index + items.length) % items.length;

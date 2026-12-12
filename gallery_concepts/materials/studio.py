@@ -48,6 +48,10 @@ def card(mat,z,w,h,depth,angle=0):
  o.modifiers.new('面の法線','WEIGHTED_NORMAL')
  return o
 def shape(style,mat):
+ if style=='drop':
+  return lathe([(.001,0),(.7,0),(.86,.03),(.98,.19),(1.04,.43),(.97,.7),(.76,.89),(.42,1.02),(.001,1.065)],mat),.5,3.08,3.1
+ if style=='flask':
+  return lathe([(.001,0),(.68,0),(.74,.04),(.75,.12),(.75,1.32),(.73,1.47),(.58,1.59),(.24,1.68),(.23,1.77),(.23,2.04),(.26,2.05),(.26,2.14),(.17,2.14),(.17,1.66),(.59,1.5),(.68,1.38),(.68,.18),(.001,.18)],mat),1,3.5,1.96
  if style=='cloth':
   n=110;v=[];f=[]
   for j in range(n):
@@ -109,9 +113,9 @@ def build(idx,line):
   devices=bpy.context.preferences.addons['cycles'].preferences
   devices.compute_device_type='OPTIX';devices.refresh_devices()
   for device in devices.devices:device.use=device.type=='OPTIX'
- s=bpy.context.scene;s.render.engine='CYCLES';s.cycles.samples=8 if idx in (53,74,77) else 6 if idx>=71 else (20 if idx<=60 else 10);s.cycles.use_denoising=True
+ s=bpy.context.scene;s.render.engine='CYCLES';s.cycles.samples=6 if idx<=50 else 8 if idx in (53,74,77) else 6 if idx>=71 else (20 if idx<=60 else 10);s.cycles.use_denoising=True
  s.cycles.denoiser='OPENIMAGEDENOISE';s.cycles.max_bounces=10;s.cycles.transmission_bounces=8;s.cycles.sample_clamp_indirect=5
- s.render.resolution_x=640 if idx>=71 or idx==53 else 800;s.render.resolution_y=s.render.resolution_x*3//4;s.render.resolution_percentage=100;s.render.use_stamp=False
+ s.render.resolution_x=640 if idx<=50 or idx>=71 or idx==53 else 800;s.render.resolution_y=s.render.resolution_x*3//4;s.render.resolution_percentage=100;s.render.use_stamp=False
  s.render.image_settings.file_format='PNG';s.render.image_settings.color_mode='RGB'
  s.view_settings.view_transform='AgX';s.view_settings.look='AgX - Medium High Contrast'
  world=bpy.data.worlds.new('Studio');s.world=world;world.use_nodes=True
@@ -164,16 +168,28 @@ def build(idx,line):
   dist=2.8 if mode=='vein' else .28
   f.inputs['Detail'].default_value=5;f.inputs['Distortion'].default_value=dist
   info.append(f'マッピング → ノイズテクスチャ（3D、スケール {scale:g}、細かさ 5、歪み {dist:g}）の係数。')
+ if idx in (1,3,5,7,9,13,15,18,23,25,32,35,38,42,44,47,50):
+  layers=node('Math',-685,270,'層の間隔');layers.operation='MULTIPLY'
+  layers.inputs[1].default_value=23;link(src,layers.inputs[0])
+  bands=node('Math',-685,40,'濃淡の反復');bands.operation='PINGPONG';bands.inputs[1].default_value=1
+  link(layers.outputs[0],bands.inputs[0]);src=bands.outputs[0]
+  info.append('数式の「乗算」で係数を 23 倍し、別の数式「ピンポン」（スケール 1）で 0〜1 に折り返す。')
  color=ramp(src,colors,-410,350,'色の境界');link(color,P['Base Color'])
  info.append('この出力 → カラーランプの係数 → カラーをベースカラーへ。補間はリニア。左から位置と sRGB を入力。')
  params={'透過':'Transmission Weight','シーン':'Sheen Weight','異方性':'Anisotropic','薄膜':'Thin Film Thickness','IOR':'IOR','散乱':'Subsurface Weight','発光':'Emission Strength','コート粗さ':'Coat Roughness','回転':'Anisotropic Rotation'}
  sockets={'粗さ':P['Roughness'],'コート':P['Coat Weight'],'メタリック':P['Metallic']}
+ if '層の間隔' in [n.label for n in tree.nodes]:sockets['層の倍率']=layers.inputs[1]
  if 'Scale' in f.inputs:sockets['スケール']=f.inputs['Scale']
  if mode=='facing':sockets['ブレンド']=f.inputs[0]
  if 'Distortion' in f.inputs:sockets['歪み']=f.inputs['Distortion']
  for opt in extra.split():
   keyname,val=opt.split('=')
-  if keyname=='艶':
+  if keyname=='金属境界':
+   threshold=node('Math',-375,-400,'地金の露出');threshold.operation='GREATER_THAN'
+   link(src,threshold.inputs[0]);threshold.inputs[1].default_value=float(val);link(threshold.outputs[0],P['Metallic'])
+   sockets['金属境界']=threshold.inputs[1]
+   info.append(f'色分け前の出力 → 数式「大きい」（しきい値 {val}）→ メタリック。しきい値を超えた部分だけ金属になる。')
+  elif keyname=='艶':
    a,b=map(float,val.split(','))
    remap=node('MapRange',-400,-10,'粗さの幅')
    link(src,remap.inputs[0]);remap.inputs[3].default_value=a;remap.inputs[4].default_value=b
@@ -231,5 +247,5 @@ def build(idx,line):
  print('DONE',key,flush=True)
 
 lines=(D/'studies.txt').read_text(encoding='utf8').splitlines()
-for num in (sys.argv[sys.argv.index('--')+1:] if '--' in sys.argv else range(51,101)):
- build(int(num),lines[int(num)-51])
+for num in (sys.argv[sys.argv.index('--')+1:] if '--' in sys.argv else range(1,101)):
+ build(int(num),lines[int(num)-1])

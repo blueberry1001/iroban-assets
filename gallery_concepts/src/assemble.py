@@ -59,51 +59,23 @@ def collect(out, studies_only=False):
     out.mkdir(parents=True,exist_ok=True)
     for name in ["images","assets"]:
         (out/name).mkdir(exist_ok=True)
-    parts_rows=read_parts()
-    parts_by_id={int(r['id']):r for r in parts_rows}
-    related=json.loads((HERE/"related.json").read_text(encoding="utf8"))
-    browser=(PARTS/"index.html").read_text(encoding="utf8")
+    browser=(STUDIES/"index.html").read_text(encoding="utf8").replace("../gallery/ui/","ui/").replace("../gallery/index.html","parts/index.html")
     (out/"index.html").write_text(browser,encoding="utf8")
     # The Pages entry points keep versioned URLs and their own page titles.
     shutil.copytree(PARTS/"ui",out/"ui",dirs_exist_ok=True)
     shutil.copyfile(STUDIES/"README.md",out/"README.md")
     rows=[]
-    repo_rows=[]
-    catalog_lines={}
-    all_rows=make_rows()
-    for part in ["part_a","materials"]:
-        folder=STUDIES/part
-        for row in (all_rows[:50] if part=="part_a" else all_rows[50:]):
-            key=row["id"]
-            source_image=next(p for p in (folder/"previews").glob(key+".*") if p.suffix.lower() in {".png",".jpg",".jpeg",".webp"})
-            source_file=folder/"assets"/(key+".blend")
-            assert source_file.stat().st_size>0 and row['kind'] in ('Collection','Material','Object')
-            item={**row,"file":f"assets/{key}.blend","image":f"images/{key}.webp"}
-            item["parts"]=[{"id":parts_by_id[n]["id"],"title":parts_by_id[n]["title"]}
-                           for n in related.get(key,[]) if part=="part_a"]
-            rows.append(item)
-            repo_rows.append({**item,"file":source_file.relative_to(STUDIES).as_posix(),
-                               "image":source_image.relative_to(STUDIES).as_posix()})
-            if "compare" in row:
-                (out/"compare").mkdir(exist_ok=True)
-                shutil.copyfile(folder/row["compare"],out/row["compare"])
-                repo_rows[-1]["compare"]=part+"/"+row["compare"]
-            shutil.copyfile(source_file,out/item["file"])
-            with Image.open(source_image) as im:
-                im.convert("RGB").save(out/item["image"],format="WEBP",quality=93,method=5)
-        cats=folder/"assets"/"blender_assets.cats.txt"
-        if cats.exists():
-            for line in cats.read_text(encoding="utf8").splitlines():
-                if not line or line.startswith(("VERSION","#")):
-                    continue
-                key=line.split(":",1)[0]
-                assert key not in catalog_lines or catalog_lines[key]==line
-                catalog_lines[key]=line
-    assert [r["id"] for r in rows]==[f"{i:03}" for i in range(1,101)]
+    folder=STUDIES/"materials"
+    (out/"compare").mkdir(exist_ok=True)
+    for row in make_rows():
+        key=row["id"]
+        item={**row,"file":f"assets/{key}.blend","image":f"images/{key}.webp"}
+        rows.append(item)
+        shutil.copyfile(folder/row["compare"],out/row["compare"])
+        shutil.copyfile(folder/item["file"],out/item["file"])
+        with Image.open(folder/"previews"/(key+".png")) as im:
+            im.convert("RGB").save(out/item["image"],format="WEBP",quality=93,method=5)
     (out/"catalog.js").write_text(catalog_text(rows),encoding="utf8")
-    (STUDIES/"catalog.js").write_text(catalog_text(repo_rows),encoding="utf8")
-    if catalog_lines:
-        (out/"assets/blender_assets.cats.txt").write_text("VERSION 1\n"+"\n".join(catalog_lines.values())+"\n",encoding="utf8")
     if not studies_only:
         parts_out=out/"parts"
         parts_out.mkdir(exist_ok=True)
