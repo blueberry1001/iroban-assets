@@ -1,0 +1,57 @@
+EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
+EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
+Blender 4.3.2
+Read blend: "[local-path]"
+Fra:1 Mem:94.88M (Peak 97.65M) | Time:00:13.76 | Rendering 1 / 12 samples
+Fra:1 Mem:94.88M (Peak 97.65M) | Time:01:37.27 | Rendering 12 / 12 samples
+Saved: '[local-path]'
+Time: 01:38.73 (Saving: 00:01.35)
+
+Fra:1 Mem:82.97M (Peak 82.97M) | Time:00:09.05 | Rendering 1 / 12 samples
+Fra:1 Mem:82.97M (Peak 82.97M) | Time:00:58.21 | Rendering 12 / 12 samples
+Saved: '[local-path]'
+Time: 00:58.61 (Saving: 00:00.36)
+
+Fra:1 Mem:49.97M (Peak 49.97M) | Time:00:04.15 | Rendering 1 / 6 samples
+Fra:1 Mem:49.97M (Peak 49.97M) | Time:00:07.56 | Rendering 6 / 6 samples
+Saved: '[local-path]'
+Time: 00:07.58 (Saving: 00:00.01)
+
+Fra:1 Mem:49.97M (Peak 49.97M) | Time:00:04.89 | Rendering 1 / 6 samples
+Fra:1 Mem:49.97M (Peak 49.97M) | Time:00:10.23 | Rendering 6 / 6 samples
+Saved: '[local-path]'
+Time: 00:10.28 (Saving: 00:00.04)
+
+Fra:1 Mem:49.97M (Peak 49.97M) | Time:00:09.32 | Rendering 1 / 6 samples
+Fra:1 Mem:49.97M (Peak 49.97M) | Time:00:14.07 | Rendering 6 / 6 samples
+Saved: '[local-path]'
+Time: 00:14.08 (Saving: 00:00.01)
+
+Fra:1 Mem:49.97M (Peak 49.97M) | Time:00:06.12 | Rendering 1 / 6 samples
+Fra:1 Mem:49.97M (Peak 49.97M) | Time:00:10.89 | Rendering 6 / 6 samples
+Saved: '[local-path]'
+Time: 00:10.97 (Saving: 00:00.06)
+
+Fra:1 Mem:49.97M (Peak 49.97M) | Time:00:07.69 | Rendering 1 / 6 samples
+Fra:1 Mem:49.97M (Peak 49.97M) | Time:00:12.91 | Rendering 6 / 6 samples
+Saved: '[local-path]'
+Time: 00:13.01 (Saving: 00:00.07)
+
+Fra:1 Mem:49.97M (Peak 49.97M) | Time:00:05.88 | Rendering 1 / 6 samples
+Fra:1 Mem:49.97M (Peak 49.97M) | Time:00:11.90 | Rendering 6 / 6 samples
+Saved: '[local-path]'
+Time: 00:11.98 (Saving: 00:00.07)
+
+Fra:1 Mem:49.97M (Peak 49.97M) | Time:00:05.64 | Rendering 1 / 6 samples
+Fra:1 Mem:49.97M (Peak 49.97M) | Time:00:10.26 | Rendering 6 / 6 samples
+Saved: '[local-path]'
+Time: 00:10.27 (Saving: 00:00.00)
+
+Fra:1 Mem:49.97M (Peak 49.97M) | Time:00:07.59 | Rendering 1 / 6 samples
+Fra:1 Mem:49.97M (Peak 49.97M) | Time:00:11.70 | Rendering 6 / 6 samples
+Saved: '[local-path]'
+Time: 00:11.72 (Saving: 00:00.01)
+
+PASS IROBAN • 04 網点 [local-path]
+
+Blender quit

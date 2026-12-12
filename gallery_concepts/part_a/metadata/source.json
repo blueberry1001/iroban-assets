@@ -1,0 +1,22 @@
+{
+  "eevee-studies-001-050.zip": {
+    "sha256": "26d905017fa12cc278fde17fdf8898cb67ee3a42386dd6627fe06c4a45198cfc",
+    "size": 10814859,
+    "library_file_id": "redacted"
+  },
+  "eevee-001-050.json": {
+    "sha256": "3d872bba6a3d99e39e21e7517e9a7ba41bce7f1fee7824ba872c3b84d5235e1f",
+    "size": 269685,
+    "library_file_id": "redacted"
+  },
+  "render.py": {
+    "sha256": "4853f01d358dec5b42091ac6464e10d9e77682504b14bc7fbbc722a52f2a5853"
+  },
+  "eevee-studies-001-050.bundle": {
+    "library_file_id": "redacted",
+    "size": 10810847,
+    "sha256": "f0ba6030688e1f8c2ff0e6d70f88e2073ddc9ad0ef4527cedcead3959e01f817",
+    "ref": "refs/heads/main",
+    "revision": "a439c81f815c4263c924c1cb0b6e1170b0ba3876"
+  }
+}

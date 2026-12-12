@@ -1,0 +1,214 @@
+00:01.351  blend            | Read blend: "[local-path]"
+00:01.661  blend            | Read blend: "[local-path]"
+EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
+EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
+EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
+00:19.479  render           | Saved: '[local-path]'
+00:32.866  render           | Saved: '[local-path]'
+[local-path] DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  paper.use_nodes = True
+00:50.317  render           | Saved: '[local-path]'
+[local-path] DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  floor.use_nodes = True
+01:01.993  render           | Saved: '[local-path]'
+01:04.979  render           | Saved: '[local-path]'
+01:08.430  render           | Saved: '[local-path]'
+{
+  "result": "PASS",
+  "runtime": "5.2.5 LTS",
+  "platform": "Linux",
+  "build_hash": "5f2fd03c4701",
+  "background": true,
+  "reference_sha256": "62cd569200c6e4fad99aef365f0d0b7fff012d8a24a8e9522222adc3445999ab",
+  "candidate_sha256": "8fbc8bb1e583b19754ed21bfee15f83617c272a81de9250846cb59e30fdcbb58",
+  "portable_external_paths": [],
+  "preserved_assets": [
+    "IROBAN • 01 翡翠",
+    "IROBAN • 02 山吹",
+    "IROBAN • 03 薄暮",
+    "IROBAN • 04 網点",
+    "IROBAN • ノブ配列",
+    "IROBAN • 二色刷り",
+    "IROBAN • 光 01 朝刷り",
+    "IROBAN • 光 02 夕刷り",
+    "IROBAN • 影の網点",
+    "IROBAN • 成形ノブ",
+    "IROBAN • 照明ハンドル 01 朝刷り",
+    "IROBAN • 照明ハンドル 02 夕刷り",
+    "IROBAN • 配置用 01 花形ノブ",
+    "IROBAN • 配置用 02 ノブ列"
+  ],
+  "compared_fields": [
+    "type",
+    "name",
+    "catalog UUID and path",
+    "preview pixels",
+    "interface names, types and defaults",
+    "asset dependencies",
+    "modifier values"
+  ],
+  "added": {
+    "IROBAN • 光キュー 横切るスポット": {
+      "type": "Object",
+      "catalog_uuid": "46dcce10-2ce5-5922-bb28-2cf443fd984c",
+      "catalog_path": "色版/配置用",
+      "preview_rgb_sha256": "ca8942dad46780a561582765d475b2668847a3c1e581086ed55dd7c0ee817139",
+      "object_type": "LIGHT",
+      "instance_of": null,
+      "modifiers": {}
+    },
+    "IROBAN • 扇の集中線": {
+      "type": "NodeTree",
+      "catalog_uuid": "c67d3465-3ba1-56fe-bd7a-d4e0b81541be",
+      "catalog_path": "色版/形状",
+      "preview_rgb_sha256": "a7a6e7323a99dbe18ca8ee37e56f89d79deab6d8f04e7fcc20b01c5005fb18ad",
+      "sockets": [
+        [
+          "OUTPUT",
+          "ジオメトリ",
+          "NodeSocketGeometry",
+          null
+        ],
+        [
+          "INPUT",
+          "本数",
+          "NodeSocketInt",
+          29
+        ],
+        [
+          "INPUT",
+          "扇の角度",
+          "NodeSocketFloat",
+          360.0
+        ],
+        [
+          "INPUT",
+          "向き",
+          "NodeSocketFloat",
+          90.0
+        ],
+        [
+          "INPUT",
+          "内半径",
+          "NodeSocketFloat",
+          0.8600000143051147
+        ],
+        [
+          "INPUT",
+          "線の長さ",
+          "NodeSocketFloat",
+          0.8799999952316284
+        ],
+        [
+          "INPUT",
+          "線の幅",
+          "NodeSocketFloat",
+          0.0949999988079071
+        ],
+        [
+          "INPUT",
+          "抑揚",
+          "NodeSocketFloat",
+          0.6800000071525574
+        ],
+        [
+          "INPUT",
+          "開き",
+          "NodeSocketFloat",
+          1.0
+        ],
+        [
+          "INPUT",
+          "インク",
+          "NodeSocketMaterial",
+          "集中線 ｜ 藍インク"
+        ]
+      ],
+      "subgroups": []
+    },
+    "IROBAN • 配置用 05 扇の集中線": {
+      "type": "Object",
+      "catalog_uuid": "46dcce10-2ce5-5922-bb28-2cf443fd984c",
+      "catalog_path": "色版/配置用",
+      "preview_rgb_sha256": "a7a6e7323a99dbe18ca8ee37e56f89d79deab6d8f04e7fcc20b01c5005fb18ad",
+      "object_type": "MESH",
+      "instance_of": null,
+      "modifiers": {
+        "IROBAN • 扇の集中線": {
+          "本数": 29,
+          "扇の角度": 360.0,
+          "向き": 90.0,
+          "内半径": 0.8600000143051147,
+          "線の長さ": 0.8799999952316284,
+          "線の幅": 0.0949999988079071,
+          "抑揚": 0.6800000071525574,
+          "開き": 1.0,
+          "インク": "集中線 ｜ 藍インク"
+        }
+      }
+    }
+  },
+  "old_material_render": {
+    "pixel_identical": true,
+    "mean_abs_delta": 0.0,
+    "max_delta": 0.0
+  },
+  "original_14_appended_into_clean_scenes": true,
+  "old_placeables_comparison": {
+    "IROBAN • 照明ハンドル 01 朝刷り": [
+      "AREA",
+      "SUN"
+    ],
+    "IROBAN • 照明ハンドル 02 夕刷り": [
+      "AREA",
+      "SUN"
+    ],
+    "IROBAN • 配置用 01 花形ノブ": [
+      6048,
+      5762,
+      "d77bd750c3a2a99060ea0d892574231ec0456891cd3b8283da4e34ec8a6335b4"
+    ],
+    "IROBAN • 配置用 02 ノブ列": [
+      30240,
+      28810,
+      "8f977a5e4dc124ae2ecf3ccba2a8564c11a618396cfab97a7e6d858fefb89349"
+    ]
+  },
+  "fan": {
+    "default_faces": 29,
+    "edited_faces": 11,
+    "closed_faces": 0,
+    "quarter_turn_geometry": true,
+    "thumbnail": "fan.png"
+  },
+  "cue": {
+    "strip_range": [
+      1,
+      49
+    ],
+    "frames": [
+      1,
+      25,
+      49
+    ],
+    "projected_centroids_xy": [
+      [
+        54.815102548166564,
+        159.6802361715351
+      ],
+      [
+        195.5,
+        61.093052109181144
+      ],
+      [
+        336.20509633312616,
+        159.68241143567434
+      ]
+    ],
+    "fixed_source_origin": [
+      0.0,
+      -5.199999809265137,
+      4.699999809265137
+    ]
+  }
+}

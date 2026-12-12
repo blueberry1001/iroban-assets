@@ -1,0 +1,25 @@
+{
+  "result": "PASS",
+  "runtime": "4.3.2",
+  "sample_count": 12,
+  "render_size": [
+    480,
+    360
+  ],
+  "casewise": [
+    {
+      "id": "001",
+      "mae_8bit": 0.0,
+      "p95_8bit": 0.0,
+      "max_8bit": 0,
+      "rgb_correlation": 1.0
+    },
+    {
+      "id": "037",
+      "mae_8bit": 3.8580246913580246e-05,
+      "p95_8bit": 0.0,
+      "max_8bit": 5,
+      "rgb_correlation": 0.9999999870930188
+    }
+  ]
+}

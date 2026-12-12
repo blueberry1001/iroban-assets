@@ -1,0 +1,74 @@
+{
+  "result": "PASS",
+  "blend_file": "IROBAN.blend",
+  "blender": "4.3.2",
+  "source_sha256": "5d0caed189afae9efe04a210bc8a807ca6c92645109e8010428122c7c3e7e702",
+  "shared_camera": "カメラ｜全景",
+  "shared_collections": [
+    "ラジオ｜スピーカー",
+    "ラジオ｜ハンドル・金具",
+    "ラジオ｜筐体",
+    "ラジオ｜選局・操作部",
+    "撮影｜カメラ・背景"
+  ],
+  "frame_range": [
+    1,
+    72
+  ],
+  "fps": 24,
+  "static_radio_objects": 116,
+  "key_poses_degrees": {
+    "1": 36.00000100179127,
+    "2": 35.794514760611435,
+    "19": -18.000000500895634,
+    "37": -72.00000200358254,
+    "72": 35.794514760611435,
+    "73": 36.00000100179127,
+    "74": 35.794514760611435
+  },
+  "seam_matrix_max_delta": 0.0,
+  "append_into_empty": {
+    "scene": "動く見本 ｜ 光の往復",
+    "lights": 2,
+    "action": "朝刷り ｜ 3秒で光が往復",
+    "local": true
+  },
+  "pixels": {
+    "size": [
+      512,
+      342
+    ],
+    "frame1_equals_frame73": true,
+    "front_crop_xyxy": [
+      245,
+      111,
+      378,
+      128
+    ],
+    "mean_linear_luminance_front_frame1": 0.33850114062507064,
+    "mean_linear_luminance_front_frame37": 0.1949550449677398,
+    "changed_fraction_frame1_to_37_at_0.01": 0.5501530519005848,
+    "rgb_mae_frame72_to_1": 4.833728598896414e-05
+  },
+  "encoded_video": {
+    "codec_name": "h264",
+    "width": 512,
+    "height": 342,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "24/1",
+    "avg_frame_rate": "24/1",
+    "duration": "3.000000",
+    "nb_read_frames": "72",
+    "file": "07_motion.mp4",
+    "decoded": true,
+    "sha256": "83f4fe5a445d5069747f5007c554627c0987b87c9142f11584972d400b3740aa"
+  },
+  "frame_rgb8_sha256": {
+    "1": "1c3581104750ac1e01483d34edb606955fbb44a8959d0fb233c9d54562546ada",
+    "13": "914466ef19340eb6d6defb5e2d056e153598b7a6f84244cbc03aec1646c10d73",
+    "25": "a66083c3952f5a19ace8dcb51b6a27a7f560056559d682d5f24dac724e31c13f",
+    "37": "bfdf5e6880f4ccaebff302cce3a201c9f5649fdc1ff46567e698429c2576ab7f",
+    "72": "08bf5c93232482935f47760e196c2d4936febf8d3d9ce7530af680bbcb70435b",
+    "73": "1c3581104750ac1e01483d34edb606955fbb44a8959d0fb233c9d54562546ada"
+  }
+}

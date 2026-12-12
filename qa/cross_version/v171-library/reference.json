@@ -1,0 +1,770 @@
+{
+  "assets": {
+    "IROBAN • 01 翡翠": {
+      "type": "Material",
+      "catalog_uuid": "ce20c639-1767-5c46-8a62-2d31fe659c3f",
+      "catalog_path": "色版/マテリアル",
+      "preview_rgb_sha256": "05109c3a55f9a0ce656d99c0ee8e6bc57a4ec183f3b85377c5a1643a872a7b74",
+      "shader_groups": [
+        "IROBAN • 二色刷り"
+      ],
+      "diffuse_color": [
+        0.040915198624134064,
+        0.41788506507873535,
+        0.31854677200317383,
+        1.0
+      ],
+      "graph_sha256": "869efd7374370b87d9c1837581c750b0744e94a5b46485abc11c1ca73171ffb8"
+    },
+    "IROBAN • 02 山吹": {
+      "type": "Material",
+      "catalog_uuid": "ce20c639-1767-5c46-8a62-2d31fe659c3f",
+      "catalog_path": "色版/マテリアル",
+      "preview_rgb_sha256": "dfceb91887065d68a5f76a045f301bc4131e21010c59345d49fa4132e1808854",
+      "shader_groups": [
+        "IROBAN • 二色刷り"
+      ],
+      "diffuse_color": [
+        1.0,
+        0.577580451965332,
+        0.09530746936798096,
+        1.0
+      ],
+      "graph_sha256": "fb11945a532d9aaedc03510c4a3c52146a57f66ee9868f6cdea3b87a676d9c91"
+    },
+    "IROBAN • 03 薄暮": {
+      "type": "Material",
+      "catalog_uuid": "ce20c639-1767-5c46-8a62-2d31fe659c3f",
+      "catalog_path": "色版/マテリアル",
+      "preview_rgb_sha256": "96e0ab94ac9aff39fac8ea5ea6ce768abb805b019578990998d8cf89478bd9d7",
+      "shader_groups": [
+        "IROBAN • 二色刷り"
+      ],
+      "diffuse_color": [
+        0.44520118832588196,
+        0.4564110338687897,
+        0.8468732237815857,
+        1.0
+      ],
+      "graph_sha256": "9a0a7652be80a6abe352e35ea4af12f38fa5abc84dcc317d706293e1b323bf32"
+    },
+    "IROBAN • 04 網点": {
+      "type": "Material",
+      "catalog_uuid": "ce20c639-1767-5c46-8a62-2d31fe659c3f",
+      "catalog_path": "色版/マテリアル",
+      "preview_rgb_sha256": "879ecea0c1675047a0e6ed0655aeaec68f45092b6f213f855222aa6014b0afce",
+      "shader_groups": [
+        "IROBAN • 二色刷り",
+        "IROBAN • 影の網点"
+      ],
+      "diffuse_color": [
+        0.8879231214523315,
+        0.41788506507873535,
+        0.3324515223503113,
+        1.0
+      ],
+      "graph_sha256": "c14ede2ef5fbf7b454c6c930f22a4d10d7a0296e43d049fb88e12653b46f3aaf"
+    },
+    "IROBAN • ノブ配列": {
+      "type": "NodeTree",
+      "catalog_uuid": "c67d3465-3ba1-56fe-bd7a-d4e0b81541be",
+      "catalog_path": "色版/形状",
+      "preview_rgb_sha256": "5e3c50d326b98444da2544cdb4aaf157e2c231fabc640170e5f10a3f7c785a90",
+      "sockets": [
+        [
+          "OUTPUT",
+          "ジオメトリ",
+          "NodeSocketGeometry",
+          null
+        ],
+        [
+          "INPUT",
+          "個数",
+          "NodeSocketInt",
+          5
+        ],
+        [
+          "INPUT",
+          "間隔",
+          "NodeSocketFloat",
+          2.25
+        ],
+        [
+          "INPUT",
+          "シード",
+          "NodeSocketInt",
+          7
+        ],
+        [
+          "INPUT",
+          "形のばらつき",
+          "NodeSocketFloat",
+          0.8500000238418579
+        ],
+        [
+          "INPUT",
+          "マテリアル",
+          "NodeSocketMaterial",
+          null
+        ]
+      ],
+      "subgroups": [
+        "IROBAN • 成形ノブ"
+      ],
+      "graph_sha256": "50867dcd2e9522537e47c07071e66278458b540ae78e3b33c94376ea59cd53b3"
+    },
+    "IROBAN • 二色刷り": {
+      "type": "NodeTree",
+      "catalog_uuid": "f0bb0aee-70f2-5f3d-b122-c4cb780ec57e",
+      "catalog_path": "色版/シェーダー",
+      "preview_rgb_sha256": "05109c3a55f9a0ce656d99c0ee8e6bc57a4ec183f3b85377c5a1643a872a7b74",
+      "sockets": [
+        [
+          "OUTPUT",
+          "シェーダー",
+          "NodeSocketShader",
+          null
+        ],
+        [
+          "OUTPUT",
+          "刷り色",
+          "NodeSocketColor",
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        [
+          "OUTPUT",
+          "明部マスク",
+          "NodeSocketFloat",
+          0.0
+        ],
+        [
+          "INPUT",
+          "明部の色",
+          "NodeSocketColor",
+          [
+            0.040915198624134064,
+            0.41788506507873535,
+            0.31854677200317383,
+            1.0
+          ]
+        ],
+        [
+          "INPUT",
+          "影の色",
+          "NodeSocketColor",
+          [
+            0.007499032188206911,
+            0.09305896610021591,
+            0.11697066575288773,
+            1.0
+          ]
+        ],
+        [
+          "INPUT",
+          "影の広さ",
+          "NodeSocketFloat",
+          0.3400000035762787
+        ],
+        [
+          "INPUT",
+          "境界のにじみ",
+          "NodeSocketFloat",
+          0.03500000014901161
+        ],
+        [
+          "INPUT",
+          "紙目の強さ",
+          "NodeSocketFloat",
+          0.2800000011920929
+        ],
+        [
+          "INPUT",
+          "紙目の細かさ",
+          "NodeSocketFloat",
+          150.0
+        ]
+      ],
+      "subgroups": [],
+      "graph_sha256": "48547d105891e697e44bc354bad7f5d515b4b6c12b489b84595dc8af28a92fe0"
+    },
+    "IROBAN • 影の網点": {
+      "type": "NodeTree",
+      "catalog_uuid": "f0bb0aee-70f2-5f3d-b122-c4cb780ec57e",
+      "catalog_path": "色版/シェーダー",
+      "preview_rgb_sha256": "879ecea0c1675047a0e6ed0655aeaec68f45092b6f213f855222aa6014b0afce",
+      "sockets": [
+        [
+          "OUTPUT",
+          "シェーダー",
+          "NodeSocketShader",
+          null
+        ],
+        [
+          "INPUT",
+          "明部マスク",
+          "NodeSocketFloat",
+          0.0
+        ],
+        [
+          "INPUT",
+          "地色",
+          "NodeSocketColor",
+          [
+            0.8879231214523315,
+            0.41788506507873535,
+            0.3324515223503113,
+            1.0
+          ]
+        ],
+        [
+          "INPUT",
+          "インク色",
+          "NodeSocketColor",
+          [
+            0.023153366521000862,
+            0.03071344457566738,
+            0.0802198201417923,
+            1.0
+          ]
+        ],
+        [
+          "INPUT",
+          "線数",
+          "NodeSocketFloat",
+          10.0
+        ],
+        [
+          "INPUT",
+          "網角度",
+          "NodeSocketFloat",
+          28.0
+        ],
+        [
+          "INPUT",
+          "網点の濃さ",
+          "NodeSocketFloat",
+          0.9100000262260437
+        ]
+      ],
+      "subgroups": [],
+      "graph_sha256": "97f7d0adea6cf79cf982851c25d96574878d7428de01b9996bc669051a6c969d"
+    },
+    "IROBAN • 成形ノブ": {
+      "type": "NodeTree",
+      "catalog_uuid": "c67d3465-3ba1-56fe-bd7a-d4e0b81541be",
+      "catalog_path": "色版/形状",
+      "preview_rgb_sha256": "e6c7f16825c91370680778a0d23450e1eb25ebad31f88bae00316f1fd4e0782f",
+      "sockets": [
+        [
+          "OUTPUT",
+          "ジオメトリ",
+          "NodeSocketGeometry",
+          null
+        ],
+        [
+          "INPUT",
+          "基準半径",
+          "NodeSocketFloat",
+          0.8500000238418579
+        ],
+        [
+          "INPUT",
+          "高さ",
+          "NodeSocketFloat",
+          0.8500000238418579
+        ],
+        [
+          "INPUT",
+          "溝の数",
+          "NodeSocketInt",
+          10
+        ],
+        [
+          "INPUT",
+          "溝の深さ",
+          "NodeSocketFloat",
+          0.18000000715255737
+        ],
+        [
+          "INPUT",
+          "裾の張り",
+          "NodeSocketFloat",
+          0.05999999865889549
+        ],
+        [
+          "INPUT",
+          "マテリアル",
+          "NodeSocketMaterial",
+          null
+        ]
+      ],
+      "subgroups": [],
+      "graph_sha256": "3b7f297ddb1ede3d77942e2a7a4d4e35e6a0f9c4319b832db8ca0ba33797d9d8"
+    },
+    "IROBAN • 扇の集中線": {
+      "type": "NodeTree",
+      "catalog_uuid": "c67d3465-3ba1-56fe-bd7a-d4e0b81541be",
+      "catalog_path": "色版/形状",
+      "preview_rgb_sha256": "a7a6e7323a99dbe18ca8ee37e56f89d79deab6d8f04e7fcc20b01c5005fb18ad",
+      "sockets": [
+        [
+          "OUTPUT",
+          "ジオメトリ",
+          "NodeSocketGeometry",
+          null
+        ],
+        [
+          "INPUT",
+          "本数",
+          "NodeSocketInt",
+          29
+        ],
+        [
+          "INPUT",
+          "扇の角度",
+          "NodeSocketFloat",
+          360.0
+        ],
+        [
+          "INPUT",
+          "向き",
+          "NodeSocketFloat",
+          90.0
+        ],
+        [
+          "INPUT",
+          "内半径",
+          "NodeSocketFloat",
+          0.8600000143051147
+        ],
+        [
+          "INPUT",
+          "線の長さ",
+          "NodeSocketFloat",
+          0.8799999952316284
+        ],
+        [
+          "INPUT",
+          "線の幅",
+          "NodeSocketFloat",
+          0.0949999988079071
+        ],
+        [
+          "INPUT",
+          "抑揚",
+          "NodeSocketFloat",
+          0.6800000071525574
+        ],
+        [
+          "INPUT",
+          "開き",
+          "NodeSocketFloat",
+          1.0
+        ],
+        [
+          "INPUT",
+          "インク",
+          "NodeSocketMaterial",
+          "集中線 ｜ 藍インク"
+        ]
+      ],
+      "subgroups": [],
+      "graph_sha256": "457d38113800ba900c63d6efbeb3e765d86ec5d57442d58a0fcb546e97b3b767"
+    },
+    "IROBAN • 光 01 朝刷り": {
+      "type": "Collection",
+      "catalog_uuid": "f3bcb303-21cc-5494-847d-4f8364841aff",
+      "catalog_path": "色版/照明",
+      "preview_rgb_sha256": "5dbb9610cdd746b873db08acba2f7425fa6b43724aaf1970fe5cf05b2b2b6ddb",
+      "member_lights": [
+        [
+          "主光｜左上",
+          "SUN",
+          2.5999999046325684
+        ],
+        [
+          "補助光｜右手前",
+          "AREA",
+          95.0
+        ]
+      ],
+      "lighting": {
+        "主光｜左上": {
+          "matrix": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "data": {
+            "type": "SUN",
+            "energy": 2.5999999046325684,
+            "color": "<Color (r=1.0000, g=1.0000, b=1.0000)>",
+            "angle": 0.19198621809482574,
+            "use_shadow": true
+          }
+        },
+        "補助光｜右手前": {
+          "matrix": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "data": {
+            "type": "AREA",
+            "energy": 95.0,
+            "color": "<Color (r=1.0000, g=1.0000, b=1.0000)>",
+            "size": 5.0,
+            "use_shadow": true
+          }
+        }
+      }
+    },
+    "IROBAN • 光 02 夕刷り": {
+      "type": "Collection",
+      "catalog_uuid": "f3bcb303-21cc-5494-847d-4f8364841aff",
+      "catalog_path": "色版/照明",
+      "preview_rgb_sha256": "8072936232fec980d928efce14d73a58d66845c365bc60bc68f9432ae84f8e52",
+      "member_lights": [
+        [
+          "夕刷り｜右奥の斜光",
+          "SUN",
+          3.5
+        ],
+        [
+          "夕刷り｜手前の補助光",
+          "AREA",
+          75.0
+        ]
+      ],
+      "lighting": {
+        "夕刷り｜右奥の斜光": {
+          "matrix": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "data": {
+            "type": "SUN",
+            "energy": 3.5,
+            "color": "<Color (r=1.0000, g=0.8800, b=0.7200)>",
+            "angle": 0.10471975803375244,
+            "use_shadow": true
+          }
+        },
+        "夕刷り｜手前の補助光": {
+          "matrix": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "data": {
+            "type": "AREA",
+            "energy": 75.0,
+            "color": "<Color (r=0.7700, g=0.8600, b=1.0000)>",
+            "size": 4.0,
+            "use_shadow": true
+          }
+        }
+      }
+    },
+    "IROBAN • 光キュー 横切るスポット": {
+      "type": "Object",
+      "catalog_uuid": "46dcce10-2ce5-5922-bb28-2cf443fd984c",
+      "catalog_path": "色版/配置用",
+      "preview_rgb_sha256": "ca8942dad46780a561582765d475b2668847a3c1e581086ed55dd7c0ee817139",
+      "object_type": "LIGHT",
+      "instance_of": null,
+      "modifiers": {}
+    },
+    "IROBAN • 照明ハンドル 01 朝刷り": {
+      "type": "Object",
+      "catalog_uuid": "46dcce10-2ce5-5922-bb28-2cf443fd984c",
+      "catalog_path": "色版/配置用",
+      "preview_rgb_sha256": "5dbb9610cdd746b873db08acba2f7425fa6b43724aaf1970fe5cf05b2b2b6ddb",
+      "object_type": "EMPTY",
+      "instance_of": "IROBAN • 光 01 朝刷り",
+      "modifiers": {}
+    },
+    "IROBAN • 照明ハンドル 02 夕刷り": {
+      "type": "Object",
+      "catalog_uuid": "46dcce10-2ce5-5922-bb28-2cf443fd984c",
+      "catalog_path": "色版/配置用",
+      "preview_rgb_sha256": "8072936232fec980d928efce14d73a58d66845c365bc60bc68f9432ae84f8e52",
+      "object_type": "EMPTY",
+      "instance_of": "IROBAN • 光 02 夕刷り",
+      "modifiers": {}
+    },
+    "IROBAN • 配置用 01 花形ノブ": {
+      "type": "Object",
+      "catalog_uuid": "46dcce10-2ce5-5922-bb28-2cf443fd984c",
+      "catalog_path": "色版/配置用",
+      "preview_rgb_sha256": "e6c7f16825c91370680778a0d23450e1eb25ebad31f88bae00316f1fd4e0782f",
+      "object_type": "MESH",
+      "instance_of": null,
+      "modifiers": {
+        "IROBAN • 成形ノブ": {
+          "基準半径": 1.0,
+          "高さ": 0.6499999761581421,
+          "溝の数": 6,
+          "溝の深さ": 0.41999998688697815,
+          "裾の張り": -0.09000000357627869,
+          "マテリアル": "IROBAN • 01 翡翠"
+        }
+      }
+    },
+    "IROBAN • 配置用 02 ノブ列": {
+      "type": "Object",
+      "catalog_uuid": "46dcce10-2ce5-5922-bb28-2cf443fd984c",
+      "catalog_path": "色版/配置用",
+      "preview_rgb_sha256": "5e3c50d326b98444da2544cdb4aaf157e2c231fabc640170e5f10a3f7c785a90",
+      "object_type": "MESH",
+      "instance_of": null,
+      "modifiers": {
+        "IROBAN • ノブ配列": {
+          "個数": 5,
+          "間隔": 2.25,
+          "シード": 7,
+          "形のばらつき": 1.0,
+          "マテリアル": "IROBAN • 01 翡翠"
+        }
+      }
+    },
+    "IROBAN • 配置用 05 扇の集中線": {
+      "type": "Object",
+      "catalog_uuid": "46dcce10-2ce5-5922-bb28-2cf443fd984c",
+      "catalog_path": "色版/配置用",
+      "preview_rgb_sha256": "a7a6e7323a99dbe18ca8ee37e56f89d79deab6d8f04e7fcc20b01c5005fb18ad",
+      "object_type": "MESH",
+      "instance_of": null,
+      "modifiers": {
+        "IROBAN • 扇の集中線": {
+          "本数": 29,
+          "扇の角度": 360.0,
+          "向き": 90.0,
+          "内半径": 0.8600000143051147,
+          "線の長さ": 0.8799999952316284,
+          "線の幅": 0.0949999988079071,
+          "抑揚": 0.6800000071525574,
+          "開き": 1.0,
+          "インク": "集中線 ｜ 藍インク"
+        }
+      }
+    }
+  },
+  "catalogs": {
+    "ce20c639-1767-5c46-8a62-2d31fe659c3f": [
+      "色版/マテリアル",
+      "マテリアル"
+    ],
+    "f0bb0aee-70f2-5f3d-b122-c4cb780ec57e": [
+      "色版/シェーダー",
+      "シェーダー"
+    ],
+    "c67d3465-3ba1-56fe-bd7a-d4e0b81541be": [
+      "色版/形状",
+      "形状"
+    ],
+    "f3bcb303-21cc-5494-847d-4f8364841aff": [
+      "色版/照明",
+      "照明"
+    ],
+    "46dcce10-2ce5-5922-bb28-2cf443fd984c": [
+      "色版/配置用",
+      "配置用"
+    ]
+  },
+  "preset_physical": null,
+  "cue_light": {
+    "type": "SPOT",
+    "energy": 1500.0,
+    "color": "<Color (r=1.0000, g=0.8200, b=0.6000)>",
+    "spot_size": 0.296705961227417,
+    "spot_blend": 0.47999998927116394,
+    "shadow_soft_size": 0.18000000715255737,
+    "use_shadow": true
+  },
+  "optics": [
+    {
+      "frame": 1,
+      "lens_origin": [
+        0.0,
+        -5.199999809265137,
+        4.699999809265137
+      ],
+      "direction": [
+        -0.6971333026885986,
+        0.25373566150665283,
+        -0.6705396771430969
+      ]
+    },
+    {
+      "frame": 13,
+      "lens_origin": [
+        0.0,
+        -5.199999809265137,
+        4.699999809265137
+      ],
+      "direction": [
+        -0.42552122473716736,
+        0.6077073812484741,
+        -0.6705397367477417
+      ]
+    },
+    {
+      "frame": 25,
+      "lens_origin": [
+        0.0,
+        -5.199999809265137,
+        4.699999809265137
+      ],
+      "direction": [
+        0.0,
+        0.7418736815452576,
+        -0.6705396771430969
+      ]
+    },
+    {
+      "frame": 37,
+      "lens_origin": [
+        0.0,
+        -5.199999809265137,
+        4.699999809265137
+      ],
+      "direction": [
+        0.42552122473716736,
+        0.6077073812484741,
+        -0.6705397367477417
+      ]
+    },
+    {
+      "frame": 49,
+      "lens_origin": [
+        0.0,
+        -5.199999809265137,
+        4.699999809265137
+      ],
+      "direction": [
+        0.6971333026885986,
+        0.25373566150665283,
+        -0.6705396771430969
+      ]
+    }
+  ],
+  "counts": {
+    "IROBAN • 照明ハンドル 01 朝刷り": [
+      "AREA",
+      "SUN"
+    ],
+    "IROBAN • 照明ハンドル 02 夕刷り": [
+      "AREA",
+      "SUN"
+    ],
+    "IROBAN • 配置用 01 花形ノブ": [
+      6048,
+      5762,
+      "d77bd750c3a2a99060ea0d892574231ec0456891cd3b8283da4e34ec8a6335b4"
+    ],
+    "IROBAN • 配置用 02 ノブ列": [
+      30240,
+      28810,
+      "8f977a5e4dc124ae2ecf3ccba2a8564c11a618396cfab97a7e6d858fefb89349"
+    ],
+    "IROBAN • 配置用 05 扇の集中線": [
+      174,
+      29,
+      "dd8926044d8430c59df1e7735eea3916778b33294d8bb6e5f208aad7954250ed"
+    ]
+  },
+  "source_sha256": "8fbc8bb1e583b19754ed21bfee15f83617c272a81de9250846cb59e30fdcbb58",
+  "zip_sha256": "c011bba3ef34dfb099ba94f9e01e00aad1bef76a8ed1fc12c8e872ba1aa0e492",
+  "runtime": "5.2.5 LTS"
+}

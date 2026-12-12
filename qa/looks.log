@@ -1,0 +1,21 @@
+EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
+EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
+Blender 4.3.2
+Read blend: "[local-path]"
+Fra:1 Mem:94.41M (Peak 97.18M) | Time:00:21.76 | Rendering 1 / 24 samples
+Fra:1 Mem:94.41M (Peak 97.18M) | Time:02:26.65 | Rendering 24 / 24 samples
+Saved: '[local-path]'
+Time: 02:27.09 (Saving: 00:00.38)
+
+Fra:1 Mem:94.41M (Peak 97.26M) | Time:00:06.22 | Rendering 1 / 24 samples
+Fra:1 Mem:94.41M (Peak 97.26M) | Time:01:00.38 | Rendering 24 / 24 samples
+Saved: '[local-path]'
+Time: 01:00.67 (Saving: 00:00.23)
+
+Fra:1 Mem:94.41M (Peak 97.26M) | Time:00:05.01 | Rendering 1 / 24 samples
+Fra:1 Mem:94.41M (Peak 97.26M) | Time:01:03.88 | Rendering 24 / 24 samples
+Saved: '[local-path]'
+Time: 01:04.10 (Saving: 00:00.18)
+
+
+Blender quit

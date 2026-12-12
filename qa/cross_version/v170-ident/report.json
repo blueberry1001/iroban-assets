@@ -1,0 +1,58 @@
+{
+  "result": "PASS",
+  "runtime": "5.2.5 LTS",
+  "platform": "Linux",
+  "package": "bpy==5.2.5",
+  "source": "Signal-ID.blend",
+  "build_hash": "5f2fd03c4701",
+  "source_sha256": "c82317a8a6251cce210d6ec066594ae505f5ceb200986f192f8eaadda9d53a71",
+  "scene": "局名板 ｜ ON AIR",
+  "eevee": "BLENDER_EEVEE",
+  "camera": "正面・平行投影",
+  "fps": 24,
+  "range": [
+    1,
+    49
+  ],
+  "relocated_alone": true,
+  "external_paths": [],
+  "linked_datablocks": 0,
+  "light_action": "色版｜横切り光 49f",
+  "accent_action": "IROBAN • 配置用 05 扇の集中線Action",
+  "evaluated_frames": {
+    "1": {
+      "opening": 0.0,
+      "faces": 0,
+      "spot_delta_degrees": 69.99999967119774
+    },
+    "25": {
+      "opening": 0.1499023288488388,
+      "faces": 17,
+      "spot_delta_degrees": 0.0
+    },
+    "28": {
+      "opening": 0.3799999952316284,
+      "faces": 17,
+      "spot_delta_degrees": -8.749998251352425
+    },
+    "37": {
+      "opening": 1.0,
+      "faces": 17,
+      "spot_delta_degrees": -34.99999983559887
+    },
+    "49": {
+      "opening": 0.0,
+      "faces": 0,
+      "spot_delta_degrees": -69.99999967119774
+    }
+  },
+  "preview": {
+    "file": "signal-f28.png",
+    "frame": 28,
+    "size": [
+      448,
+      252
+    ],
+    "sha256": "9e9120c74d77a5c72319a5663857e30a595544b02b40f75a9165abf2987bb6f7"
+  }
+}

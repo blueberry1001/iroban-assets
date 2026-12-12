@@ -1,0 +1,11 @@
+{
+  "result": "PASS",
+  "archive_bytes": 58325194,
+  "archive_sha256": "fe7c2d4cab7e126188689e7ea8d1fbad6c5a40c10755c27aa5b59d7199871c6a",
+  "members": 417,
+  "studies": 100,
+  "parts": 100,
+  "original_iroban_sha256": "8480d8bcfd12cd343b6a950e912ef89aed405a67623d9ec0cb7ff3f001eb2058",
+  "every_member_byte_identical_to_staging": true,
+  "all_200_asset_files_match_source_tree": true
+}

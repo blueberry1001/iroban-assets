@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+*.blend[0-9]*
+*.zip
+*.bundle
+qa/preflight*
+qa/eevee-probe.png
+qa/*preflight*
+previews/iroban-motion-*/

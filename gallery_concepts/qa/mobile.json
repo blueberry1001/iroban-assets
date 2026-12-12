@@ -1,0 +1,24 @@
+{
+  "result": "PASS",
+  "pages": 110,
+  "index_pages": 10,
+  "links": {
+    "index_to_detail": 100,
+    "detail_to_index": 100,
+    "zip_uri": 100
+  },
+  "embedded_font_names": [
+    "IROBAN JP Sans Regular",
+    "IROBAN JP Serif Regular"
+  ],
+  "photo_xref_matched_all_100": true,
+  "max_mean_JPEG_color_error_of_255": 2.009,
+  "all_Japanese_fields_extracted": true,
+  "rendered_lettering_checked_all_details": true,
+  "font_sources": [
+    "Noto Sans CJK JP",
+    "Noto Serif CJK JP"
+  ],
+  "size_bytes": 2016721,
+  "zip_url": "https://github.com/blueberry1001/iroban-assets"
+}

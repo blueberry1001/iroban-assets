@@ -1,0 +1,141 @@
+{
+  "version": "4.3.2",
+  "library_sha256": "8480d8bcfd12cd343b6a950e912ef89aed405a67623d9ec0cb7ff3f001eb2058",
+  "display": "isolated Xvfb, foreground Blender Japanese UI",
+  "steps": [
+    {
+      "append_object_active_after_append": "Receiver"
+    },
+    {
+      "hit_operator": [
+        "FINISHED",
+        "PASS_THROUGH"
+      ],
+      "pixel": [
+        451,
+        453
+      ],
+      "region_size": [
+        641,
+        876
+      ],
+      "desired": "IROBAN • 配置用 06 葉のパッチ"
+    },
+    {
+      "native_viewport_select": "IROBAN • 配置用 06 葉のパッチ",
+      "region_pixel": [
+        451,
+        453
+      ]
+    },
+    {
+      "stage": "selected leaf",
+      "active_object": "IROBAN • 配置用 06 葉のパッチ",
+      "editor_tree": "IROBAN • 葉のパッチ",
+      "pinned": false
+    },
+    {
+      "hit_operator": [
+        "FINISHED",
+        "PASS_THROUGH"
+      ],
+      "pixel": [
+        190,
+        438
+      ],
+      "region_size": [
+        641,
+        876
+      ],
+      "desired": "Receiver"
+    },
+    {
+      "native_viewport_select": "Receiver",
+      "region_pixel": [
+        190,
+        438
+      ]
+    },
+    {
+      "stage": "selected receiver before paste",
+      "active_object": "Receiver",
+      "editor_tree": "Receiver deformation",
+      "pinned": false
+    },
+    {
+      "hit_operator": [
+        "FINISHED",
+        "PASS_THROUGH"
+      ],
+      "pixel": [
+        451,
+        453
+      ],
+      "region_size": [
+        641,
+        876
+      ],
+      "desired": "IROBAN • 配置用 06 葉のパッチ"
+    },
+    {
+      "native_viewport_select": "IROBAN • 配置用 06 葉のパッチ",
+      "region_pixel": [
+        451,
+        453
+      ]
+    },
+    {
+      "stage": "before pin",
+      "active_object": "IROBAN • 配置用 06 葉のパッチ",
+      "editor_tree": "IROBAN • 葉のパッチ",
+      "pinned": false
+    },
+    {
+      "hit_operator": [
+        "FINISHED",
+        "PASS_THROUGH"
+      ],
+      "pixel": [
+        190,
+        438
+      ],
+      "region_size": [
+        641,
+        876
+      ],
+      "desired": "Receiver"
+    },
+    {
+      "native_viewport_select": "Receiver",
+      "region_pixel": [
+        190,
+        438
+      ]
+    },
+    {
+      "stage": "pinned donor after selecting receiver",
+      "active_object": "Receiver",
+      "editor_tree": "IROBAN • 葉のパッチ",
+      "pinned": true
+    },
+    {
+      "stage": "unpin while receiver stays active",
+      "active_object": "Receiver",
+      "editor_tree": "Receiver deformation",
+      "pinned": false
+    }
+  ],
+  "source_frame_label": "個体の形 ｜ 配置と独立した乱数",
+  "paste": {
+    "node_labels": [
+      "IDに固定した輪郭の値",
+      "ばらつき0で標準形"
+    ],
+    "internal_edge": [
+      "IDに固定した輪郭の値",
+      "ばらつき0で標準形"
+    ],
+    "source_node_count_unchanged": 85
+  },
+  "result": "PASS"
+}

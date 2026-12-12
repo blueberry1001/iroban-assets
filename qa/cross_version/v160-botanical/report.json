@@ -1,0 +1,158 @@
+{
+  "result": "PASS",
+  "runtime": "5.2.5 LTS",
+  "package": "bpy==5.2.5",
+  "platform": "Linux",
+  "module_background": true,
+  "build_hash": "5f2fd03c4701",
+  "source": "Botanical.blend",
+  "source_sha256": "211d487666aa324b0e737cca31b0f81d5523cacf82079fc567a4e5c9a242da51",
+  "scene": "静物 ｜ レモン",
+  "camera": "植物標本",
+  "engine": "BLENDER_EEVEE",
+  "saved_version": [
+    4,
+    3,
+    34
+  ],
+  "total_objects": 238,
+  "external_paths": [],
+  "linked_libraries": 0,
+  "relocated_source": true,
+  "fruits": 3,
+  "attached_leaves": 20,
+  "fallen_leaves": 1,
+  "geometry": {
+    "レモン・上": {
+      "vertices": 1010,
+      "faces": 1080,
+      "material": "IROBAN • 02 山吹"
+    },
+    "レモン・左": {
+      "vertices": 1010,
+      "faces": 1080,
+      "material": "柑橘 ｜ レモン黄"
+    },
+    "レモン・右": {
+      "vertices": 1010,
+      "faces": 1080,
+      "material": "柑橘 ｜ レモン黄"
+    },
+    "葉 01": {
+      "vertices": 57,
+      "faces": 48,
+      "material": "柑橘 ｜ 青磁葉"
+    },
+    "葉 02": {
+      "vertices": 57,
+      "faces": 48,
+      "material": "柑橘 ｜ 若葉"
+    },
+    "葉 03": {
+      "vertices": 57,
+      "faces": 48,
+      "material": "柑橘 ｜ 深葉"
+    },
+    "葉 04": {
+      "vertices": 57,
+      "faces": 48,
+      "material": "柑橘 ｜ 青磁葉"
+    },
+    "葉 05": {
+      "vertices": 57,
+      "faces": 48,
+      "material": "柑橘 ｜ 若葉"
+    },
+    "葉 06": {
+      "vertices": 57,
+      "faces": 48,
+      "material": "柑橘 ｜ 深葉"
+    },
+    "葉 07": {
+      "vertices": 57,
+      "faces": 48,
+      "material": "柑橘 ｜ 深葉"
+    },
+    "葉 08": {
+      "vertices": 57,
+      "faces": 48,
+      "material": "柑橘 ｜ 青磁葉"
+    },
+    "葉 09": {
+      "vertices": 57,
+      "faces": 48,
+      "material": "柑橘 ｜ 若葉"
+    },
+    "葉 10": {
+      "vertices": 57,
+      "faces": 48,
+      "material": "柑橘 ｜ 若葉"
+    },
+    "葉 11": {
+      "vertices": 57,
+      "faces": 48,
+      "material": "柑橘 ｜ 青磁葉"
+    },
+    "葉 12": {
+      "vertices": 57,
+      "faces": 48,
+      "material": "柑橘 ｜ 青磁葉"
+    },
+    "葉 13": {
+      "vertices": 57,
+      "faces": 48,
+      "material": "柑橘 ｜ 若葉"
+    },
+    "葉 14": {
+      "vertices": 57,
+      "faces": 48,
+      "material": "柑橘 ｜ 深葉"
+    },
+    "葉 15": {
+      "vertices": 57,
+      "faces": 48,
+      "material": "柑橘 ｜ 深葉"
+    },
+    "葉 16": {
+      "vertices": 57,
+      "faces": 48,
+      "material": "柑橘 ｜ 若葉"
+    },
+    "葉 17": {
+      "vertices": 57,
+      "faces": 48,
+      "material": "柑橘 ｜ 深葉"
+    },
+    "葉 18": {
+      "vertices": 57,
+      "faces": 48,
+      "material": "柑橘 ｜ 青磁葉"
+    },
+    "葉 19": {
+      "vertices": 57,
+      "faces": 48,
+      "material": "柑橘 ｜ 若葉"
+    },
+    "葉 20": {
+      "vertices": 57,
+      "faces": 48,
+      "material": "柑橘 ｜ 青磁葉"
+    },
+    "落葉": {
+      "vertices": 57,
+      "faces": 48,
+      "material": "柑橘 ｜ 若葉"
+    },
+    "白釉・鉢": {
+      "vertices": 1442,
+      "faces": 1536,
+      "material": "柑橘 ｜ 白釉の網点"
+    }
+  },
+  "preview": "botanical.png",
+  "size": [
+    392,
+    448
+  ],
+  "preview_sha256": "b90ccdedac6fd561b9db328c3572366b2604d4411a20f636d1ce70d1e927584d"
+}

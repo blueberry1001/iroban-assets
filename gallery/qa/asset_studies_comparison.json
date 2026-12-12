@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "assets": 100,
+  "by_kind": {
+    "Collection": 100
+  },
+  "native_versions": [
+    "4.3.2",
+    "5.2.5 LTS"
+  ],
+  "every_final_file_matches_both_input_hashes": true,
+  "every_custom_thumbnail_identical_between_blender_versions": true,
+  "gallery_photo_mae_8bit_range": [
+    1.021,
+    2.0531
+  ],
+  "cross_version_count_differences": [],
+  "gui_verified_ids": [
+    "001",
+    "051"
+  ]
+}

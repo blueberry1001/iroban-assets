@@ -1,0 +1,46 @@
+{
+  "result": "PASS",
+  "blender": "4.3.2",
+  "source_sha256": "8fbc8bb1e583b19754ed21bfee15f83617c272a81de9250846cb59e30fdcbb58",
+  "group_only_append": true,
+  "placed_object_append": true,
+  "reopen_without_source": true,
+  "geometry": {
+    "default_count": 29,
+    "full_circle_distinct_angles": 29,
+    "fan_count": 7,
+    "fan_min_max_degrees": [
+      -39.999998701998926,
+      60.00000274103453
+    ],
+    "quarter_phase_length": 0.2000000257045014,
+    "max_count": 160,
+    "keyframed_counts": [
+      0,
+      11,
+      11
+    ],
+    "keyframed_lengths_mid_end": [
+      0.40000004093162506,
+      0.8000000166706739
+    ]
+  },
+  "images": {
+    "dark_pixel_fractions_full_quarter_hidden_fan": [
+      0.0210723876953125,
+      0.0003204345703125,
+      0.0,
+      0.008880615234375
+    ],
+    "render_dimensions": [
+      1200,
+      480
+    ],
+    "thumbnail_dimensions": [
+      256,
+      256
+    ]
+  },
+  "preview_sha256": "a16940e275c5a420e31f95495d84ff2dc3dbb311f9a7f395260c6741c2808242",
+  "thumbnail_sha256": "056bbaea765a86771730390194f4d3704f393b958904f485c0583e111ce69011"
+}

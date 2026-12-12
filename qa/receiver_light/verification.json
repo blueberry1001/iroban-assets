@@ -1,0 +1,157 @@
+{
+  "blender": "4.3.2",
+  "library_sha256": "8fbc8bb1e583b19754ed21bfee15f83617c272a81de9250846cb59e30fdcbb58",
+  "target": [
+    12.0,
+    -7.0,
+    2.0
+  ],
+  "existing_frame": 109,
+  "before_object_count": 33,
+  "camera": "Camera",
+  "existing_camera_orthographic_width": 9.300000190734863,
+  "cue_append_origin": {
+    "origin": [
+      0.0,
+      -5.199999809265137,
+      4.699999809265137
+    ],
+    "hit_world": [
+      0.0,
+      -2.21276593208313,
+      2.0
+    ],
+    "distance_to_plane": 4.026607434735659
+  },
+  "append_on_existing_subject": {
+    "mean_linear": 0.0,
+    "changed_fraction": 0.0,
+    "target_changed_fraction": 0.0
+  },
+  "cue_snap_to_subject": {
+    "origin": [
+      12.0,
+      -7.0,
+      2.0
+    ],
+    "hit_world": [
+      12.0,
+      -7.0,
+      2.0
+    ],
+    "distance_to_plane": -0.0
+  },
+  "snap_on_existing_subject": {
+    "mean_linear": 0.0,
+    "changed_fraction": 0.0,
+    "target_changed_fraction": 0.0
+  },
+  "cue_target_offset": {
+    "origin": [
+      12.0,
+      -12.199999809265137,
+      6.699999809265137
+    ],
+    "hit_world": [
+      12.0,
+      -7.0,
+      2.0
+    ],
+    "distance_to_plane": 7.009279819317484
+  },
+  "corrected_on_subject": {
+    "mean_linear": 0.015475792810320854,
+    "changed_fraction": 0.09352623456790124,
+    "target_changed_fraction": 0.19439775910364146
+  },
+  "correct_location_after_strip": {
+    "mean_linear": 5.156137194717303e-05,
+    "changed_fraction": 0.0008101851851851852,
+    "target_changed_fraction": 0.0
+  },
+  "current_shot_after_retiming": {
+    "mean_linear": 0.015475792810320854,
+    "changed_fraction": 0.09352623456790124,
+    "target_changed_fraction": 0.19439775910364146
+  },
+  "nonshipping_pivot_snap_vs_corrected": {
+    "mean_linear": 0.0,
+    "changed_fraction": 0.0,
+    "target_changed_fraction": 0.0
+  },
+  "static_rigs": {
+    "IROBAN • 照明ハンドル 01 朝刷り": {
+      "appended_origin": [
+        0,
+        0,
+        0
+      ],
+      "raw_lights": {
+        "SUN": [
+          -4.199999809265137,
+          -4.5,
+          6.5
+        ],
+        "AREA": [
+          3.0,
+          -4.0,
+          4.0
+        ]
+      },
+      "placed_lights": {
+        "SUN": [
+          7.800000190734863,
+          -11.5,
+          8.5
+        ],
+        "AREA": [
+          15.0,
+          -11.0,
+          6.0
+        ]
+      },
+      "initial_vs_placed": {
+        "mean_linear": 0.019551992416381836,
+        "changed_fraction": 0.49362654320987653,
+        "target_changed_fraction": 0.6440009337068161
+      }
+    },
+    "IROBAN • 照明ハンドル 02 夕刷り": {
+      "appended_origin": [
+        0,
+        0,
+        0
+      ],
+      "raw_lights": {
+        "SUN": [
+          5.800000190734863,
+          2.799999952316284,
+          4.400000095367432
+        ],
+        "AREA": [
+          -2.5,
+          -4.0,
+          3.4000000953674316
+        ]
+      },
+      "placed_lights": {
+        "SUN": [
+          17.799999237060547,
+          -4.199999809265137,
+          6.400000095367432
+        ],
+        "AREA": [
+          9.5,
+          -11.0,
+          5.400000095367432
+        ]
+      },
+      "initial_vs_placed": {
+        "mean_linear": 0.018662188202142715,
+        "changed_fraction": 0.4536574074074074,
+        "target_changed_fraction": 0.5916433239962652
+      }
+    }
+  },
+  "result": "PASS"
+}

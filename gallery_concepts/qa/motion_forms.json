@@ -1,0 +1,943 @@
+{
+  "result": "PASS",
+  "blender": "4.3.2",
+  "world_space_tolerance": 1e-05,
+  "comparison": "Numbered Collection appended with bpy.ops.wm.append into a populated independent shot; temporary donor removed, receiver moved and reopened. Evaluated meshes, including generated instances and curves, are compared in world space. Motion also compares world matrices, polygon connectivity and visibility. Geometry inputs were edited individually and restored; catalog A/B are generation-time parameters.",
+  "items": [
+    {
+      "id": "067",
+      "title": "紙の風車",
+      "source_sha256": "04bd16b5faeca7c1afba1ec58fa3a8f9c25fae60ef530b050b0182be7fdc19e9",
+      "asset_sha256": "51eb380bd688bd7678cc92ad18f7fdc84bcab47d3992f16b064f258182763ff6",
+      "frames": [
+        1,
+        8,
+        16,
+        25,
+        32,
+        41,
+        49
+      ],
+      "max_original_vertex_error": 0.0,
+      "max_original_matrix_element_error": 0.0,
+      "visibility_and_face_indices_match": true,
+      "moving_renderable_objects": [
+        "Folded vane",
+        "Folded vane.001",
+        "Folded vane.002",
+        "Folded vane.003",
+        "Folded vane.004"
+      ],
+      "max_displacement_from_frame_1_by_frame": {
+        "1": 0,
+        "8": 0.338338,
+        "16": 1.2518097,
+        "25": 1.88,
+        "32": 1.4762239,
+        "41": 0.4335573,
+        "49": 0
+      },
+      "result": "PASS"
+    },
+    {
+      "id": "068",
+      "title": "順送りドミノ",
+      "source_sha256": "c880f4e2f23d1829b183e24e105ebd02dbe9f13d9b2e865d192257726dd432d0",
+      "asset_sha256": "e84266005f397acd6b055c6e13cb49b4f889208a0fa6f1ede3527d82f5d0cf49",
+      "frames": [
+        1,
+        8,
+        16,
+        25,
+        32,
+        41,
+        49
+      ],
+      "max_original_vertex_error": 0.0,
+      "max_original_matrix_element_error": 0.0,
+      "visibility_and_face_indices_match": true,
+      "moving_renderable_objects": [
+        "Domino",
+        "Domino.001",
+        "Domino.002",
+        "Domino.003",
+        "Domino.004",
+        "Domino.005",
+        "Pip",
+        "Pip.001",
+        "Pip.002",
+        "Pip.003",
+        "Pip.004",
+        "Pip.005",
+        "Pip.006",
+        "Pip.007",
+        "Pip.008",
+        "Pip.009",
+        "Pip.010",
+        "Pip.011"
+      ],
+      "max_displacement_from_frame_1_by_frame": {
+        "1": 0,
+        "8": 0.5200188,
+        "16": 0.9995338,
+        "25": 0.9995338,
+        "32": 0.9995338,
+        "41": 0.9995338,
+        "49": 0.9995338
+      },
+      "result": "PASS"
+    },
+    {
+      "id": "069",
+      "title": "振り子の位相列",
+      "source_sha256": "db26a68d1bfd59481b123577a8859db101bd8c7bb53582bce9daab32ef2d0b14",
+      "asset_sha256": "598bb98558ca465867532b69ab877a0a00da814396c90caa085228e9f10fbcdf",
+      "frames": [
+        1,
+        8,
+        16,
+        25,
+        32,
+        41,
+        49
+      ],
+      "max_original_vertex_error": 0.0,
+      "max_original_matrix_element_error": 0.0,
+      "visibility_and_face_indices_match": true,
+      "moving_renderable_objects": [
+        "Bob",
+        "Bob.001",
+        "Bob.002",
+        "Bob.003",
+        "Bob.004",
+        "Cord",
+        "Cord.001",
+        "Cord.002",
+        "Cord.003",
+        "Cord.004"
+      ],
+      "max_displacement_from_frame_1_by_frame": {
+        "1": 0,
+        "8": 0.4859306,
+        "16": 0.8984556,
+        "25": 0.9687943,
+        "32": 0.7785492,
+        "41": 0.5545759,
+        "49": 0
+      },
+      "result": "PASS"
+    },
+    {
+      "id": "070",
+      "title": "絞り羽根の開閉",
+      "source_sha256": "e41cc90171194e47d13168b2a24d463c7357231235a49c8d4e0326c62b713420",
+      "asset_sha256": "dccd8b6cdba60def4045d7862e6534739ff04964c031daaf642211bfc8f1cb4a",
+      "frames": [
+        1,
+        8,
+        16,
+        25,
+        32,
+        41,
+        49
+      ],
+      "max_original_vertex_error": 0.0,
+      "max_original_matrix_element_error": 0.0,
+      "visibility_and_face_indices_match": true,
+      "moving_renderable_objects": [
+        "Aperture leaf",
+        "Aperture leaf.001",
+        "Aperture leaf.002",
+        "Aperture leaf.003",
+        "Aperture leaf.004",
+        "Aperture leaf.005",
+        "Aperture leaf.006"
+      ],
+      "max_displacement_from_frame_1_by_frame": {
+        "1": 0,
+        "8": 0.1752647,
+        "16": 0.5753449,
+        "25": 0.828139,
+        "32": 0.665307,
+        "41": 0.2208574,
+        "49": 0
+      },
+      "result": "PASS"
+    },
+    {
+      "id": "071",
+      "title": "縦ブラインドの反転",
+      "source_sha256": "6f2b6cfa46a48c02fd7b78e633a62077f0eb08a362b6687067947eabcf375929",
+      "asset_sha256": "d8caed0c90758d18b171d7eccfbb3e179d3f1a09526287060a9eabc38cca4f28",
+      "frames": [
+        1,
+        8,
+        16,
+        25,
+        32,
+        41,
+        49
+      ],
+      "max_original_vertex_error": 0.0,
+      "max_original_matrix_element_error": 0.0,
+      "visibility_and_face_indices_match": true,
+      "moving_renderable_objects": [
+        "Blind slat",
+        "Blind slat.001",
+        "Blind slat.002",
+        "Blind slat.003",
+        "Blind slat.004",
+        "Blind slat.005",
+        "Blind slat.006",
+        "Blind slat.007"
+      ],
+      "max_displacement_from_frame_1_by_frame": {
+        "1": 0,
+        "8": 0.0047296,
+        "16": 0.081116,
+        "25": 0.1440115,
+        "32": 0.1429971,
+        "41": 0.1306045,
+        "49": 0
+      },
+      "result": "PASS"
+    },
+    {
+      "id": "072",
+      "title": "釣り合いの余振",
+      "source_sha256": "024aeba00064a9ceac45d030defbb1a5a4664eccc3754f8bbe9f6b35a58f51ab",
+      "asset_sha256": "63938c333faa0465fdba7f544503d6294c28f532da1287e4065b90497f0025be",
+      "frames": [
+        1,
+        8,
+        16,
+        25,
+        32,
+        41,
+        49
+      ],
+      "max_original_vertex_error": 0.0,
+      "max_original_matrix_element_error": 0.0,
+      "visibility_and_face_indices_match": true,
+      "moving_renderable_objects": [
+        "Beam",
+        "Pan",
+        "Pan.001",
+        "Weight",
+        "Weight.001",
+        "Weight.002",
+        "Weight.003"
+      ],
+      "max_displacement_from_frame_1_by_frame": {
+        "1": 0,
+        "8": 0.4577332,
+        "16": 0.8891426,
+        "25": 0.301792,
+        "32": 0.4009969,
+        "41": 0.5246905,
+        "49": 0.4577332
+      },
+      "result": "PASS"
+    },
+    {
+      "id": "073",
+      "title": "両開きの緞帳",
+      "source_sha256": "92c08e89a97264676368499bf6870f03eca3ea5459a6e1ba27bb6c2af9f6a508",
+      "asset_sha256": "ee1ea86e0e627c776c6b6050947a06fb25903d4f66fd9e847d06893a95398346",
+      "frames": [
+        1,
+        8,
+        16,
+        25,
+        32,
+        41,
+        49
+      ],
+      "max_original_vertex_error": 0.0,
+      "max_original_matrix_element_error": 0.0,
+      "visibility_and_face_indices_match": true,
+      "moving_renderable_objects": [
+        "Curtain pleat",
+        "Curtain pleat.001",
+        "Curtain pleat.002",
+        "Curtain pleat.003",
+        "Curtain pleat.004",
+        "Curtain pleat.005",
+        "Curtain pleat.006",
+        "Curtain pleat.007",
+        "Curtain pleat.008",
+        "Curtain pleat.009",
+        "Curtain pleat.010",
+        "Curtain pleat.011"
+      ],
+      "max_displacement_from_frame_1_by_frame": {
+        "1": 0,
+        "8": 0.1598419,
+        "16": 0.5314941,
+        "25": 0.7775,
+        "32": 0.6176581,
+        "41": 0.201574,
+        "49": 0
+      },
+      "result": "PASS"
+    },
+    {
+      "id": "074",
+      "title": "小さな回転木馬",
+      "source_sha256": "246cbd17f570320f1185ed2598bc8bd771c6d4da3a1c12cdc55e2e14c0c93429",
+      "asset_sha256": "bd270db91886aac781a1fa4230fe32e6ced6edc95c129328e08284b67c741305",
+      "frames": [
+        1,
+        8,
+        16,
+        25,
+        32,
+        41,
+        49
+      ],
+      "max_original_vertex_error": 0.0,
+      "max_original_matrix_element_error": 0.0,
+      "visibility_and_face_indices_match": true,
+      "moving_renderable_objects": [
+        "Brass pole",
+        "Brass pole.001",
+        "Brass pole.002",
+        "Brass pole.003",
+        "Brass pole.004",
+        "Seat",
+        "Seat.001",
+        "Seat.002",
+        "Seat.003",
+        "Seat.004"
+      ],
+      "max_displacement_from_frame_1_by_frame": {
+        "1": 0,
+        "8": 0.3455366,
+        "16": 1.2784439,
+        "25": 1.9199999,
+        "32": 1.5076328,
+        "41": 0.4427819,
+        "49": 0
+      },
+      "result": "PASS"
+    },
+    {
+      "id": "075",
+      "title": "木箱のメトロノーム",
+      "source_sha256": "58e5d634be0f46714555fc6b09b67c2420ee2b9e5924be41f71f82d1efaba87f",
+      "asset_sha256": "b54daa196afb2dc5f3a807e6bd790074993e3cada7f4d84da55d9a679e903bcf",
+      "frames": [
+        1,
+        8,
+        16,
+        25,
+        32,
+        41,
+        49
+      ],
+      "max_original_vertex_error": 0.0,
+      "max_original_matrix_element_error": 0.0,
+      "visibility_and_face_indices_match": true,
+      "moving_renderable_objects": [
+        "Arm",
+        "Sliding weight"
+      ],
+      "max_displacement_from_frame_1_by_frame": {
+        "1": 0,
+        "8": 0.703006,
+        "16": 0.9390589,
+        "25": 0,
+        "32": 0.703006,
+        "41": 0.8317707,
+        "49": 0
+      },
+      "result": "PASS"
+    },
+    {
+      "id": "076",
+      "title": "荷物を送るローラー",
+      "source_sha256": "8ec8459ad3f89ea4bcee805021adfa6989e285d414e5fd43541b4ba381dd8358",
+      "asset_sha256": "27ec64479f0a278591d9875ccd3ca35828d4e13112e4e2873f378a03feb2cb4c",
+      "frames": [
+        1,
+        8,
+        16,
+        25,
+        32,
+        41,
+        49
+      ],
+      "max_original_vertex_error": 0.0,
+      "max_original_matrix_element_error": 0.0,
+      "visibility_and_face_indices_match": true,
+      "moving_renderable_objects": [
+        "Parcel",
+        "Parcel tape",
+        "Parcel tape.001",
+        "Parcel.001"
+      ],
+      "max_displacement_from_frame_1_by_frame": {
+        "1": 0,
+        "8": 0.0852467,
+        "16": 0.3432617,
+        "25": 0.74,
+        "32": 1.0545697,
+        "41": 1.3703706,
+        "49": 1.48
+      },
+      "result": "PASS"
+    },
+    {
+      "id": "077",
+      "title": "針で送る時間",
+      "source_sha256": "7dd58c59c443e6efb3e619caafb73230281ebf57f47caff9bc586b6694cc1583",
+      "asset_sha256": "cecf410c6c41f52e7529c400dc1f3bea62d88ac7f5b58c799820fa38c876c645",
+      "frames": [
+        1,
+        8,
+        16,
+        25,
+        32,
+        41,
+        49
+      ],
+      "max_original_vertex_error": 0.0,
+      "max_original_matrix_element_error": 0.0,
+      "visibility_and_face_indices_match": true,
+      "moving_renderable_objects": [
+        "Clock hand",
+        "Clock hand.001"
+      ],
+      "max_displacement_from_frame_1_by_frame": {
+        "1": 0,
+        "8": 0.2703735,
+        "16": 1.0003492,
+        "25": 1.5023502,
+        "32": 1.1796835,
+        "41": 0.3464654,
+        "49": 0.2494157
+      },
+      "result": "PASS"
+    },
+    {
+      "id": "078",
+      "title": "巡回灯の光点",
+      "source_sha256": "7a142d6a0bd58f843d2f220fc18a4f3c6c263ca760fd8f5e157088b30a1a5c3e",
+      "asset_sha256": "3cbcf330cf330fcb5c44a516adda09ce09a72a81bcf0afda1b199b8df8b3fe21",
+      "frames": [
+        1,
+        8,
+        16,
+        25,
+        32,
+        41,
+        49
+      ],
+      "max_original_vertex_error": 0.0,
+      "max_original_matrix_element_error": 0.0,
+      "visibility_and_face_indices_match": true,
+      "moving_renderable_objects": [
+        "Signal lamp",
+        "Signal lamp.001",
+        "Signal lamp.002",
+        "Signal lamp.003",
+        "Signal lamp.004",
+        "Signal lamp.005",
+        "Signal lamp.006",
+        "Signal lamp.007"
+      ],
+      "max_displacement_from_frame_1_by_frame": {
+        "1": 0,
+        "8": 0.0289206,
+        "16": 0.0563728,
+        "25": 0.06825,
+        "32": 0.0570922,
+        "41": 0.0329622,
+        "49": 0
+      },
+      "result": "PASS"
+    },
+    {
+      "id": "079",
+      "title": "ページを繰る束",
+      "source_sha256": "12675e444f7630d4d8ad9745e5fe6e19bd3349fa9b09001ced72caff8280173f",
+      "asset_sha256": "8d85ee81f02f9e4e4b7860a80428e988849d366d7ece83e85de7e787b0bf99dc",
+      "frames": [
+        1,
+        8,
+        16,
+        25,
+        32,
+        41,
+        49
+      ],
+      "max_original_vertex_error": 0.0,
+      "max_original_matrix_element_error": 0.0,
+      "visibility_and_face_indices_match": true,
+      "moving_renderable_objects": [
+        "Page",
+        "Page.001",
+        "Page.002",
+        "Page.003",
+        "Page.004",
+        "Page.005"
+      ],
+      "max_displacement_from_frame_1_by_frame": {
+        "1": 0,
+        "8": 0.5016559,
+        "16": 1.8092038,
+        "25": 1.9917617,
+        "32": 1.9917617,
+        "41": 1.9917617,
+        "49": 1.9917617
+      },
+      "result": "PASS"
+    },
+    {
+      "id": "080",
+      "title": "ばねの押し戻し",
+      "source_sha256": "0d18ea98d973623241121edc727299e2d2084a7f240808b75ec17aeb3c6f7003",
+      "asset_sha256": "6e727d709775e6f3c762e562e131d53b859cec06c9c7b4048848903c778e53be",
+      "frames": [
+        1,
+        8,
+        16,
+        25,
+        32,
+        41,
+        49
+      ],
+      "max_original_vertex_error": 0.0,
+      "max_original_matrix_element_error": 0.0,
+      "visibility_and_face_indices_match": true,
+      "moving_renderable_objects": [
+        "Coil",
+        "Plunger"
+      ],
+      "max_displacement_from_frame_1_by_frame": {
+        "1": 0,
+        "8": 0.4340946,
+        "16": 0.9644958,
+        "25": 0.1990229,
+        "32": 0.0530319,
+        "41": 0.0742709,
+        "49": 0
+      },
+      "result": "PASS"
+    },
+    {
+      "id": "081",
+      "title": "フィルムリール",
+      "source_sha256": "c4a0380d433c56d5f290e987d135649c3e37428ef0ce7e30c73c7ec66a2b5fb9",
+      "asset_sha256": "ba064a0eb7922d62bf8a9368c4e9a4dff17cb2da41f7205d42f6cdd8ca88e749",
+      "frames": [
+        1,
+        8,
+        16,
+        25,
+        32,
+        41,
+        49
+      ],
+      "max_original_vertex_error": 0.0,
+      "max_original_matrix_element_error": 0.0,
+      "visibility_and_face_indices_match": true,
+      "moving_renderable_objects": [
+        "Spool window",
+        "Spool window.001",
+        "Spool window.002",
+        "Spool window.003",
+        "Spool window.004",
+        "Spool window.005"
+      ],
+      "max_displacement_from_frame_1_by_frame": {
+        "1": 0,
+        "8": 0.2681509,
+        "16": 0.9921258,
+        "25": 1.49,
+        "32": 1.169986,
+        "41": 0.3436173,
+        "49": 0
+      },
+      "result": "PASS"
+    },
+    {
+      "id": "082",
+      "title": "跳ね玉のリズム",
+      "source_sha256": "89e99465fb38181df918a32b093d27ee67779b0d861565929324615e2caeaa44",
+      "asset_sha256": "581dccfa1235abce26a62b85d74a567a7e9b178b6761672aadb2fc88fa06bea2",
+      "frames": [
+        1,
+        8,
+        16,
+        25,
+        32,
+        41,
+        49
+      ],
+      "max_original_vertex_error": 0.0,
+      "max_original_matrix_element_error": 0.0,
+      "visibility_and_face_indices_match": true,
+      "moving_renderable_objects": [
+        "Bouncing bead",
+        "Bouncing bead.001",
+        "Bouncing bead.002",
+        "Bouncing bead.003",
+        "Bouncing bead.004",
+        "Bouncing bead.005"
+      ],
+      "max_displacement_from_frame_1_by_frame": {
+        "1": 0,
+        "8": 0.9463616,
+        "16": 1.1086554,
+        "25": 0,
+        "32": 0.9463616,
+        "41": 1.0354421,
+        "49": 0
+      },
+      "result": "PASS"
+    },
+    {
+      "id": "083",
+      "title": "竹籠の魚籠",
+      "source_sha256": "05dff090866ccecb08dd5d421604e42a08de4ba338be5c15ea67efd723174c5f",
+      "asset_sha256": "93ec3a20775b68dadf0fdf8a28b2aa309db60d31754dadfab3e1f9cb2d174125",
+      "max_original_vertex_error": 0.0,
+      "live_controls": [
+        {
+          "object": "Fish-trap ribs",
+          "modifier": "輪郭を丸棒にする",
+          "input": "線半径",
+          "old": 0.037,
+          "edited": 0.0592,
+          "max_surface_displacement": 0.0222001,
+          "max_restored_error": 0.0
+        }
+      ],
+      "result": "PASS"
+    },
+    {
+      "id": "084",
+      "title": "等高線の島",
+      "source_sha256": "f2bbfc07b1afc65fd6e4f78331ba8101e4bfa69e32442ba7501e11d7432b3273",
+      "asset_sha256": "b983d4c7272836c0081b437011e982dd226b7ec31cf47cfae3aefef9a7a1789a",
+      "max_original_vertex_error": 0.0,
+      "live_controls": [
+        {
+          "object": "Relief contour lines",
+          "modifier": "輪郭を丸棒にする",
+          "input": "線半径",
+          "old": 0.031,
+          "edited": 0.0496,
+          "max_surface_displacement": 0.0186001,
+          "max_restored_error": 0.0
+        }
+      ],
+      "result": "PASS"
+    },
+    {
+      "id": "085",
+      "title": "編み込みコード",
+      "source_sha256": "0493273ad21274d9d386aba8d032a33639bc7c2d9edcffa408216086228a9f1a",
+      "asset_sha256": "233e3c503863ff862a822377e56c8fbe2b4ad62edf8ac4d049463cb04fa29b80",
+      "max_original_vertex_error": 0.0,
+      "live_controls": [
+        {
+          "object": "Braided cable",
+          "modifier": "輪郭を丸棒にする",
+          "input": "線半径",
+          "old": 0.062,
+          "edited": 0.0992,
+          "max_surface_displacement": 0.0372001,
+          "max_restored_error": 0.0
+        }
+      ],
+      "result": "PASS"
+    },
+    {
+      "id": "086",
+      "title": "温室の骨組み",
+      "source_sha256": "1d0b3a9a61b7033895988940b95b774f8ee85d00b21dd77221e758273d21714a",
+      "asset_sha256": "72af54eb59300ce7e0ef2069cc7f80a23677454349bc07d17e49911667ff4abf",
+      "max_original_vertex_error": 0.0,
+      "live_controls": [
+        {
+          "object": "Tunnel hoops",
+          "modifier": "輪郭を丸棒にする",
+          "input": "線半径",
+          "old": 0.047,
+          "edited": 0.0752,
+          "max_surface_displacement": 0.0282001,
+          "max_restored_error": 0.0
+        }
+      ],
+      "result": "PASS"
+    },
+    {
+      "id": "087",
+      "title": "枝分かれ珊瑚",
+      "source_sha256": "d86284ebdbdb42f7ad0e14df0283d2f825bc2b3728d5e771854377a06a027bca",
+      "asset_sha256": "c816f8b091c13d96c323366af5f3992c2eed6df705023901cc95fbbf751275ea",
+      "max_original_vertex_error": 0.0,
+      "live_controls": [
+        {
+          "object": "Coral skeleton",
+          "modifier": "輪郭を丸棒にする",
+          "input": "線半径",
+          "old": 0.031,
+          "edited": 0.0496,
+          "max_surface_displacement": 0.0186001,
+          "max_restored_error": 0.0
+        }
+      ],
+      "result": "PASS"
+    },
+    {
+      "id": "088",
+      "title": "捻り骨の気球",
+      "source_sha256": "cb3c96815f994cbae185cbfdea91160e1309de5baa6b5851faa7da92c23781dd",
+      "asset_sha256": "9e57630d52f827c7ec7929ef6cf8df5cd8e458911596bd3aad9fc6d59f65ca18",
+      "max_original_vertex_error": 0.0,
+      "live_controls": [
+        {
+          "object": "Balloon meridians",
+          "modifier": "輪郭を丸棒にする",
+          "input": "線半径",
+          "old": 0.033,
+          "edited": 0.0528,
+          "max_surface_displacement": 0.0198001,
+          "max_restored_error": 0.0
+        }
+      ],
+      "result": "PASS"
+    },
+    {
+      "id": "089",
+      "title": "螺旋階段の踏板",
+      "source_sha256": "5df6064fee55d4f9db1a0803cfc03227e4c3d670bc7f5fa09e6fbb37c6b28c3d",
+      "asset_sha256": "5d2bc3e1b20c142e4c8955789649f7b527ae342c0968bb49bc6633835c15203f",
+      "max_original_vertex_error": 0.0,
+      "live_controls": [
+        {
+          "object": "Spiral stair treads",
+          "modifier": "点から部品を組む",
+          "input": "部品倍率",
+          "old": 1.0,
+          "edited": 1.6,
+          "max_surface_displacement": 0.3173662,
+          "max_restored_error": 0.0
+        }
+      ],
+      "result": "PASS"
+    },
+    {
+      "id": "090",
+      "title": "卓上木琴",
+      "source_sha256": "e6b4b590ce867b3dcf6e859c99c6ba2a1195ea2969d031c4ab85e3d9324cf77d",
+      "asset_sha256": "288803888d1cc5f3092fc7f40f2a728405d7e7fadfdd7fdd16cc46ad465e9955",
+      "max_original_vertex_error": 0.0,
+      "live_controls": [
+        {
+          "object": "Xylophone keys",
+          "modifier": "点から部品を組む",
+          "input": "部品倍率",
+          "old": 1.0,
+          "edited": 1.6,
+          "max_surface_displacement": 0.401727,
+          "max_restored_error": 0.0
+        }
+      ],
+      "result": "PASS"
+    },
+    {
+      "id": "091",
+      "title": "柱状の岩群",
+      "source_sha256": "f875edf684323b985f2e0393f3661034ab539e849b157c5369a935ddfbd27b21",
+      "asset_sha256": "9033fa535efdcad2932d2823b68ab843ef94bfce193fd47b9ab45e10daf5fe2e",
+      "max_original_vertex_error": 0.0,
+      "live_controls": [
+        {
+          "object": "Basalt cluster",
+          "modifier": "点から部品を組む",
+          "input": "部品倍率",
+          "old": 1.0,
+          "edited": 1.6,
+          "max_surface_displacement": 0.4815043,
+          "max_restored_error": 0.0
+        }
+      ],
+      "result": "PASS"
+    },
+    {
+      "id": "092",
+      "title": "螺旋状の種盤",
+      "source_sha256": "9a64fefd421c9a1eb05b5f8a5f9f5452fffdb7ac70cf861bba5bd107fdc31ca8",
+      "asset_sha256": "d5425c45f24f5fdd44bdbcfff5b16de896dc4cf555c54a51829017eac1bca452",
+      "max_original_vertex_error": 0.0,
+      "live_controls": [
+        {
+          "object": "Seed head",
+          "modifier": "点から部品を組む",
+          "input": "部品倍率",
+          "old": 1.0,
+          "edited": 1.6,
+          "max_surface_displacement": 0.0732338,
+          "max_restored_error": 0.0
+        }
+      ],
+      "result": "PASS"
+    },
+    {
+      "id": "093",
+      "title": "要石のアーチ",
+      "source_sha256": "738a5fcd41a59ae2b0ea05bcf8b314e2a047f3cb5a56be43df6e297d0c03da50",
+      "asset_sha256": "c2e5326b65b6979b6445a828563e2163d65d48d3f9ca86959b97738a8b28179f",
+      "max_original_vertex_error": 0.0,
+      "live_controls": [
+        {
+          "object": "Arch voussoirs",
+          "modifier": "点から部品を組む",
+          "input": "部品倍率",
+          "old": 1.0,
+          "edited": 1.6,
+          "max_surface_displacement": 0.218094,
+          "max_restored_error": 0.0
+        }
+      ],
+      "result": "PASS"
+    },
+    {
+      "id": "094",
+      "title": "束見本の扇開き",
+      "source_sha256": "f36232df64bbd76332c86f784dccea3e98f89a5e1f7f7ce185abf8f801e6da52",
+      "asset_sha256": "61a0b0d5527897db53f1bace04fc1c62ed0aae711b4715b49fabcc2499ac3025",
+      "max_original_vertex_error": 0.0,
+      "live_controls": [
+        {
+          "object": "Fan of sample cards",
+          "modifier": "点から部品を組む",
+          "input": "部品倍率",
+          "old": 1.0,
+          "edited": 1.6,
+          "max_surface_displacement": 0.4564563,
+          "max_restored_error": 0.0
+        }
+      ],
+      "result": "PASS"
+    },
+    {
+      "id": "095",
+      "title": "縦襞の花器",
+      "source_sha256": "6a01568f53f576ab36aa2b02d0eccc0a1840b3c3e40547ba6a57143a40c9b525",
+      "asset_sha256": "e38a204488ae2072abb5f451d6a89867d956f7c4aabeb4b7e123df461319dbd0",
+      "max_original_vertex_error": 0.0,
+      "live_controls": [
+        {
+          "object": "Fluted cup",
+          "modifier": "一枚の面に厚みをつける",
+          "input": "厚み",
+          "old": 0.041,
+          "edited": 0.0656,
+          "max_surface_displacement": 0.0246,
+          "max_restored_error": 0.0
+        }
+      ],
+      "result": "PASS"
+    },
+    {
+      "id": "096",
+      "title": "放射肋の貝殻",
+      "source_sha256": "4d263988939fee6921c638b24a72c276878d6fa76666cfd4195f93b7c7c73a7c",
+      "asset_sha256": "702571420af85be30e39db4aa6acf72c48206171521e97530782a1bc4ebbce33",
+      "max_original_vertex_error": 0.0,
+      "live_controls": [
+        {
+          "object": "Scallop shell",
+          "modifier": "一枚の面に厚みをつける",
+          "input": "厚み",
+          "old": 0.041,
+          "edited": 0.0656,
+          "max_surface_displacement": 0.0246,
+          "max_restored_error": 0.0
+        }
+      ],
+      "result": "PASS"
+    },
+    {
+      "id": "097",
+      "title": "半ひねりの帯",
+      "source_sha256": "0b31dd393206562d38c4ac90f1bb29b007d86482ffa34a6d8b739dafad932ade",
+      "asset_sha256": "b5cef5024d732361fdb1bd29ef94657b4be798164b50506b2d320b746963e1cf",
+      "max_original_vertex_error": 0.0,
+      "live_controls": [
+        {
+          "object": "Half-twist strip",
+          "modifier": "一枚の面に厚みをつける",
+          "input": "厚み",
+          "old": 0.041,
+          "edited": 0.0656,
+          "max_surface_displacement": 0.0246001,
+          "max_restored_error": 0.0
+        }
+      ],
+      "result": "PASS"
+    },
+    {
+      "id": "098",
+      "title": "鞍形の天幕",
+      "source_sha256": "41e9bb5649bf8b79f0b778873272747307c42180ade046986897db18be61e71b",
+      "asset_sha256": "e39e1d6e8f6363f37cef782260f0f3634faf3773c4a62d31dd180f0b9f32a75b",
+      "max_original_vertex_error": 0.0,
+      "live_controls": [
+        {
+          "object": "Saddle canopy",
+          "modifier": "一枚の面に厚みをつける",
+          "input": "厚み",
+          "old": 0.041,
+          "edited": 0.0656,
+          "max_surface_displacement": 0.0245999,
+          "max_restored_error": 0.0
+        }
+      ],
+      "result": "PASS"
+    },
+    {
+      "id": "099",
+      "title": "節のある莢",
+      "source_sha256": "ba67bb7c5ed05c5be712f27f00199ab71ddff01cc7ce711344724f5946ab2be5",
+      "asset_sha256": "be729b68679d3f9aa8c9d5352f54806806d0758ecb5b4030105357c709a591fa",
+      "max_original_vertex_error": 0.0,
+      "live_controls": [
+        {
+          "object": "Ridged seed pod",
+          "modifier": "一枚の面に厚みをつける",
+          "input": "厚み",
+          "old": 0.041,
+          "edited": 0.0656,
+          "max_surface_displacement": 0.0246,
+          "max_restored_error": 0.0
+        }
+      ],
+      "result": "PASS"
+    },
+    {
+      "id": "100",
+      "title": "花弁縁の小皿",
+      "source_sha256": "dd455e5bc0368abd3b50ee65d06bf04b41bd4e5686a4a5ec9e3b2cfcb9e20c4e",
+      "asset_sha256": "a4d03eef18660da3d93769971ba389cfecccc8cd1ec4a373d5493d987a2f6b07",
+      "max_original_vertex_error": 0.0,
+      "live_controls": [
+        {
+          "object": "Lobed dish",
+          "modifier": "一枚の面に厚みをつける",
+          "input": "厚み",
+          "old": 0.041,
+          "edited": 0.0656,
+          "max_surface_displacement": 0.0246,
+          "max_restored_error": 0.0
+        }
+      ],
+      "result": "PASS"
+    }
+  ]
+}

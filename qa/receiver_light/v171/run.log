@@ -1,0 +1,23 @@
+EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
+EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
+Blender 4.3.2
+Read blend: "[local-path]"
+Fra:25 Mem:54.21M (Peak 54.21M) | Time:00:07.52 | Rendering 1 / 6 samples
+Fra:25 Mem:54.21M (Peak 54.21M) | Time:00:13.83 | Rendering 6 / 6 samples
+Saved: '[local-path]'
+Time: 00:13.93 (Saving: 00:00.03)
+
+Read blend: "[local-path]"
+Fra:109 Mem:53.98M (Peak 53.98M) | Time:00:04.84 | Rendering 1 / 6 samples
+Fra:109 Mem:53.98M (Peak 53.98M) | Time:00:09.80 | Rendering 6 / 6 samples
+Saved: '[local-path]'
+Time: 00:09.89 (Saving: 00:00.07)
+
+Extensions: writing cache failed ([Errno 30] Read-only file system: '[local-path]').
+Info: Saved "shot.blend"
+Extensions: writing cache failed ([Errno 30] Read-only file system: '[local-path]').
+Extensions: writing cache failed ([Errno 30] Read-only file system: '[local-path]').
+Info: Saved "receiver.blend"
+PLACED TARGET PASS {'result': 'PASS', 'blender': '4.3.2', 'file': 'IROBAN-Assets.blend', 'source_sha256': '21eb0329bf456d8b975c139cb5f07ac9784b91611e661964b2e617022911e579', 'unmodified_raw_spot': 'IROBAN • 光キュー 横切るスポット', 'raw_footprints': {'1': [-4.886402130126953, -3.4214956760406494, 0.0], '13': [-2.9825968742370605, -0.9404091835021973, 0.0], '25': [0.0, 0.0, 0.0], '37': [2.9825968742370605, -0.9404091835021973, 0.0], '49': [4.886402130126953, -3.4214956760406494, 0.0]}, 'target_asset': 'IROBAN • 照射ターゲット 横切るスポット', 'editable_collection': 'IROBAN • 照射ターゲット 編集用リグ', 'target': [12.0, -7.0, 2.0], 'placed_target_footprints': {1: [7.113597869873047, -10.42149543762207, 2.0], 25: [12.0, -7.0, 2.0], 49: [16.886402130126953, -10.42149543762207, 2.0]}, 'target_vs_raw_centre_mean_delta': 0.0, 'editable_start_frames': [85, 1], 'independent_light_data': True, 'independently_edited_watts': [1500.0, 525.0], 'source_removed_before_reopen': True, 'editable_vs_target_mean_delta': 0.0}
+
+Blender quit

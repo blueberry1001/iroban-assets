@@ -1,0 +1,16 @@
+{
+  "result": "PASS",
+  "version": "1.5.0",
+  "blender": "4.3.2",
+  "source_sha256": "6b156ca17ab64daf11013390e6f56091d73443118150c8529681676ef47978f0",
+  "rebuilt_blend_sha256": "fa30cf78058726927a6cb8745df35d0a362195bdaa1c71d6116a8f173ac199de",
+  "steps": [
+    "Copied only src, assets and blender_assets.cats.txt to an empty directory",
+    "Ran build_kit.py in a new factory-startup Blender process",
+    "Closed, opened the rebuilt .blend and checked three scenes, selected body material and zero external paths",
+    "Rendered the main camera at 720x480, EEVEE 12 samples, and compared against the shipping file"
+  ],
+  "changed_pixels": 0,
+  "total_pixels": 345600,
+  "rgb_sha256": "213cfb2ff46c83d8236b6dd7ae81bbc47dc618a139f316efaffb1716d9476142"
+}

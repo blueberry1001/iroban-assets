@@ -1,0 +1,177 @@
+{
+  "result": "PASS",
+  "runtime": "5.2.5 LTS",
+  "build_hash": "5f2fd03c4701",
+  "os": "Linux",
+  "reference_package_sha256": "c011bba3ef34dfb099ba94f9e01e00aad1bef76a8ed1fc12c8e872ba1aa0e492",
+  "reference_sha256": "8fbc8bb1e583b19754ed21bfee15f83617c272a81de9250846cb59e30fdcbb58",
+  "source_sha256": "21eb0329bf456d8b975c139cb5f07ac9784b91611e661964b2e617022911e579",
+  "preserved_existing_names_and_previews": [
+    "IROBAN • 01 翡翠",
+    "IROBAN • 02 山吹",
+    "IROBAN • 03 薄暮",
+    "IROBAN • 04 網点",
+    "IROBAN • ノブ配列",
+    "IROBAN • 二色刷り",
+    "IROBAN • 光 01 朝刷り",
+    "IROBAN • 光 02 夕刷り",
+    "IROBAN • 光キュー 横切るスポット",
+    "IROBAN • 影の網点",
+    "IROBAN • 成形ノブ",
+    "IROBAN • 扇の集中線",
+    "IROBAN • 照明ハンドル 01 朝刷り",
+    "IROBAN • 照明ハンドル 02 夕刷り",
+    "IROBAN • 配置用 01 花形ノブ",
+    "IROBAN • 配置用 02 ノブ列",
+    "IROBAN • 配置用 05 扇の集中線"
+  ],
+  "catalog_move": {
+    "IROBAN • 光キュー 横切るスポット": [
+      "色版/配置用",
+      "色版/照明"
+    ]
+  },
+  "final_asset_count": 18,
+  "other_snapshot_differences": {},
+  "unchanged_graphs": [
+    "IROBAN • 01 翡翠",
+    "IROBAN • 02 山吹",
+    "IROBAN • 03 薄暮",
+    "IROBAN • ノブ配列",
+    "IROBAN • 二色刷り",
+    "IROBAN • 成形ノブ",
+    "IROBAN • 扇の集中線"
+  ],
+  "scale_one_swatches": [
+    {
+      "mean": 0.0,
+      "max": 0.0
+    },
+    {
+      "mean": 0.0,
+      "max": 0.0
+    },
+    {
+      "mean": 0.0,
+      "max": 0.0
+    },
+    {
+      "mean": 0.0,
+      "max": 0.0
+    }
+  ],
+  "scale_one_pixel_identical": true,
+  "legacy_mode_mean_delta": 0.0,
+  "scaled_physical_vs_legacy_mean_delta": 0.1532258242368698,
+  "physical_vs_applied_mean_delta": 9.11823008209467e-08,
+  "new_input": [
+    "INPUT",
+    "実寸で揃える",
+    "NodeSocketBool",
+    false
+  ],
+  "material_opt_in": true,
+  "halftone_internal_changes": {
+    "unaltered_original_nodes": 35,
+    "added_coordinate_nodes": 10,
+    "original_connections_replaced": 1,
+    "new_connections": 12,
+    "material_graph_unchanged_except_new_input": true
+  },
+  "native_placeables_mesh_counts_and_hashes": {
+    "IROBAN • 照明ハンドル 01 朝刷り": [
+      "AREA",
+      "SUN"
+    ],
+    "IROBAN • 照明ハンドル 02 夕刷り": [
+      "AREA",
+      "SUN"
+    ],
+    "IROBAN • 配置用 01 花形ノブ": [
+      6048,
+      5762,
+      "d77bd750c3a2a99060ea0d892574231ec0456891cd3b8283da4e34ec8a6335b4"
+    ],
+    "IROBAN • 配置用 02 ノブ列": [
+      30240,
+      28810,
+      "8f977a5e4dc124ae2ecf3ccba2a8564c11a618396cfab97a7e6d858fefb89349"
+    ],
+    "IROBAN • 配置用 05 扇の集中線": [
+      174,
+      29,
+      "dd8926044d8430c59df1e7735eea3916778b33294d8bb6e5f208aad7954250ed"
+    ]
+  },
+  "original_cue_optical_trajectory_preserved": true,
+  "placed_cue": {
+    "name": "IROBAN • 照射ターゲット 横切るスポット",
+    "editable_local_collection": "IROBAN • 照射ターゲット 編集用リグ",
+    "placed_target": [
+      12.0,
+      -7.0,
+      2.0
+    ],
+    "optical_intersections": [
+      [
+        7.113598044445684,
+        -10.421495715717615,
+        2.0
+      ],
+      [
+        9.017403197007937,
+        -7.940409483104704,
+        2.0
+      ],
+      [
+        12.0,
+        -7.000000002512831,
+        2.0
+      ],
+      [
+        14.982596802992063,
+        -7.940409483104704,
+        2.0
+      ],
+      [
+        16.886401955554316,
+        -10.421495715717615,
+        2.0
+      ]
+    ],
+    "rendered_centroids": [
+      [
+        44.6223873664654,
+        134.8151416627961
+      ],
+      [
+        159.5090909090909,
+        54.37062937062937
+      ],
+      [
+        274.39377033937706,
+        134.81915388191538
+      ]
+    ],
+    "collection_append_two_separate_lights": true,
+    "independent_strips": [
+      [
+        1,
+        49
+      ],
+      [
+        65,
+        113
+      ]
+    ]
+  },
+  "fan_edit": {
+    "standalone_group_faces": 7,
+    "default_faces": 29,
+    "edited_faces": 11,
+    "closed_faces": 0,
+    "quarter_turn_geometry": true,
+    "thumbnail": "fan.png"
+  },
+  "knob_edited_height": 1.2699999809265137
+}

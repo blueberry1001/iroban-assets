@@ -1,0 +1,38 @@
+{
+  "result": "PASS",
+  "blender": "4.3.2",
+  "release_sha256": "8480d8bcfd12cd343b6a950e912ef89aed405a67623d9ec0cb7ff3f001eb2058",
+  "example_sha256": "460b6ff078b40ea569a092b0d695b5bb4e4e5b635751254c087ac9333ed4c5e0",
+  "proof_sha256": "f0d44be75071456de1e5459d60b40ba53ceb25fd9e55dce4639012326bdf4397",
+  "f12_after_reopen": [
+    1100,
+    700
+  ],
+  "samples": 24,
+  "external_paths_after_reopen": 0,
+  "comparison": {
+    "counts": [
+      7,
+      20,
+      20
+    ],
+    "seeds": [
+      7,
+      21,
+      16
+    ],
+    "patch_ortho": 6.5115897506002565,
+    "leaf_ortho": 1.2321670117309758,
+    "resolved_widths": [
+      0.3026776909828186,
+      0.36296844482421875,
+      0.4912276268005371
+    ]
+  },
+  "mean_difference_8bit_reopened_vs_downsampled_reference": 0.6179809523809524,
+  "saved_example_settings": {
+    "密度": 0.8,
+    "形のばらつき": 1.0,
+    "シード": 7
+  }
+}

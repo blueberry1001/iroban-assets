@@ -1,0 +1,73 @@
+{
+  "result": "PASS",
+  "blender": "4.3.2",
+  "zip": "IROBAN-Assets-v1.7.0.zip",
+  "zip_sha256": "c011bba3ef34dfb099ba94f9e01e00aad1bef76a8ed1fc12c8e872ba1aa0e492",
+  "source_sha256": "8fbc8bb1e583b19754ed21bfee15f83617c272a81de9250846cb59e30fdcbb58",
+  "receiver_scene": "Receiver | two channel controller",
+  "preexisting_objects": [
+    "RX camera",
+    "RX sun",
+    "RX | original enclosure",
+    "RX | pre-existing indicator",
+    "RX | studio floor"
+  ],
+  "preexisting_jade_name_conflict": {
+    "receiver_material": "IROBAN • 01 翡翠",
+    "imported_material": "IROBAN • 01 翡翠.001"
+  },
+  "repeated_append": {
+    "IROBAN • 配置用 01 花形ノブ": {
+      "second_append_created_object": true,
+      "shared_mesh": true,
+      "shared_group": true
+    },
+    "IROBAN • 配置用 05 扇の集中線": {
+      "second_append_created_object": true,
+      "shared_mesh": true,
+      "shared_group": true
+    }
+  },
+  "left_unchanged": true,
+  "per_object_results": {
+    "RX | dial A": {
+      "faces": 5762,
+      "vertices": 6048,
+      "local_mesh_sha256": "ea19eb1505a2cca28910d7d622c3fb66515e827e3169adbb208db40027011546",
+      "evaluated_materials": [
+        "IROBAN • 01 翡翠.001"
+      ]
+    },
+    "RX | dial B": {
+      "faces": 5762,
+      "vertices": 6048,
+      "local_mesh_sha256": "c56a8d5e028570a4ca7eb7cf223ef306cf3447ebf37281c8f128d715fbdafebb",
+      "evaluated_materials": [
+        "RX | amber enamel"
+      ]
+    },
+    "RX | rays A": {
+      "faces": 25,
+      "vertices": 150,
+      "local_mesh_sha256": "8937f0fe7c85cd354f7cae351f48f3f2d3916c96e8e459aba350c87b75bda6e4",
+      "evaluated_materials": [
+        "集中線 ｜ 藍インク"
+      ]
+    },
+    "RX | rays B": {
+      "faces": 9,
+      "vertices": 54,
+      "local_mesh_sha256": "c80e6155a70c3c7519b7afffab7a4f89eecb02f3174ff502810bd08f2b0d8a04",
+      "evaluated_materials": [
+        "RX | berry ink"
+      ]
+    }
+  },
+  "left_mean_absolute_pixel_delta": 0.0,
+  "right_mean_absolute_pixel_delta": 0.06479654461145401,
+  "edited_right_amber_pixels": 13862,
+  "removed_extracted_source": true,
+  "relocated_reopen": true,
+  "external_libraries": 0,
+  "reopened_max_pixel_delta": 0.0
+}

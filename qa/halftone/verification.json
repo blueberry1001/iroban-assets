@@ -1,0 +1,43 @@
+{
+  "blender": "4.3.2",
+  "kit": "IROBAN.blend",
+  "material": "IROBAN • 04 網点",
+  "source_sha256": "6b156ca17ab64daf11013390e6f56091d73443118150c8529681676ef47978f0",
+  "kit_version": "1.5.0",
+  "radio_slots": 2,
+  "uvless_material_append": {
+    "01-round": {
+      "dark_fraction": 0.4932725694444444,
+      "whole_spots": 64,
+      "median_width_height": 1.0,
+      "median_area_over_box": 0.7867036011080333
+    },
+    "02-angle": {
+      "dark_fraction": 0.5000542534722222,
+      "changed_fraction_vs_grid": 0.4960394965277778
+    },
+    "03-frequency": {
+      "dark_fraction": 0.4294704861111111,
+      "whole_spots": 208,
+      "median_width_height": 1.0,
+      "median_area_over_box": 0.8024691358024691
+    },
+    "04-strength": {
+      "dark_fraction": 0.0967068142361111
+    },
+    "05-no-ink": {
+      "dark_fraction": 0.0
+    },
+    "06-light": {
+      "dark_fraction": 0.0
+    },
+    "07-paper": {
+      "dark_fraction": 0.0
+    },
+    "08-ink": {
+      "dark_fraction": 0.0,
+      "red_fraction": 0.5569661458333334
+    }
+  },
+  "result": "PASS"
+}

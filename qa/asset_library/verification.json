@@ -1,0 +1,39 @@
+{
+  "result": "PASS",
+  "blender": "4.3.2",
+  "source_sha256": "8480d8bcfd12cd343b6a950e912ef89aed405a67623d9ec0cb7ff3f001eb2058",
+  "master_origin_paths": 0,
+  "assets": {
+    "IROBAN • 光キュー 横切るスポット": "照明",
+    "IROBAN • 照射ターゲット 横切るスポット": "配置用",
+    "IROBAN • 照明ハンドル 01 朝刷り": "配置用",
+    "IROBAN • 照明ハンドル 02 夕刷り": "配置用",
+    "IROBAN • 配置用 01 花形ノブ": "配置用",
+    "IROBAN • 配置用 02 ノブ列": "配置用",
+    "IROBAN • 配置用 05 扇の集中線": "配置用",
+    "IROBAN • 配置用 06 葉のパッチ": "配置用",
+    "IROBAN • 01 翡翠": "マテリアル",
+    "IROBAN • 02 山吹": "マテリアル",
+    "IROBAN • 03 薄暮": "マテリアル",
+    "IROBAN • 04 網点": "マテリアル",
+    "IROBAN • 光 01 朝刷り": "照明",
+    "IROBAN • 光 02 夕刷り": "照明",
+    "IROBAN • ノブ配列": "形状",
+    "IROBAN • 二色刷り": "シェーダー",
+    "IROBAN • 影の網点": "シェーダー",
+    "IROBAN • 成形ノブ": "形状",
+    "IROBAN • 扇の集中線": "形状",
+    "IROBAN • 葉のパッチ": "形状"
+  },
+  "asset_library_added_in_disposable_session": true,
+  "source_removed_before_receiver_reopen": true,
+  "shared_materials_after_two_appends": 1,
+  "flower_heights": [
+    0.6499999761581421,
+    1.3700000047683716
+  ],
+  "series_faces_five_and_two": [
+    28810,
+    11524
+  ]
+}

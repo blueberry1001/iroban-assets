@@ -1,0 +1,16 @@
+{
+  "result": "PASS",
+  "test": "same pixel RGB values on all 345600 pixels after moving lights into an asset collection",
+  "reference_git_tag": "v1.0.0",
+  "reference_datablock_file": "IROBAN.blend",
+  "reference_blend_sha256": "dc850e1f403deab9c7f6e19995daeedfebc6fb6d4fa6e7a67430997331b26d90",
+  "current_blend_sha256": "6b156ca17ab64daf11013390e6f56091d73443118150c8529681676ef47978f0",
+  "render_engine": "EEVEE",
+  "application": "Blender 4.3.2",
+  "width": 720,
+  "height": 480,
+  "taa_render_samples": 12,
+  "current_render": "01-dawn.png",
+  "max_delta_8bit": 0,
+  "raw_rgb_sha256": "213cfb2ff46c83d8236b6dd7ae81bbc47dc618a139f316efaffb1716d9476142"
+}

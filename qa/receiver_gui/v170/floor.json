@@ -1,0 +1,22 @@
+{
+  "command": "Native G, Z, 0.01, Enter",
+  "xy": [
+    -3.3,
+    -2.4
+  ],
+  "screenshot_crop_xyxy": [
+    0,
+    490,
+    179,
+    650
+  ],
+  "z_before_after": [
+    0.0,
+    0.009999999776482582
+  ],
+  "viewport": "Japanese 4.3.2, solid mode, top orthographic; overlays off",
+  "image_order": [
+    "before",
+    "after"
+  ]
+}

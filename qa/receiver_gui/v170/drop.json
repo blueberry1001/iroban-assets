@@ -1,0 +1,104 @@
+{
+  "bpy": "4.3.2",
+  "receiver_sha256": "852bfa53744b44a172fc052b0515bd6b71bb894cfe77dc409ba8b8d32074467b",
+  "target_xy": [
+    -2.4,
+    -0.3
+  ],
+  "cue_placement_world": [
+    -2.3934245109558105,
+    -0.3221917152404785,
+    2.384185791015625e-07
+  ],
+  "cue_base_rotation_degrees": [
+    0.0,
+    -0.0,
+    0.0
+  ],
+  "light_frames": {
+    "1": {
+      "origin": [
+        -2.3934245109558105,
+        -0.3221917152404785,
+        2.384185791015625e-07
+      ],
+      "direction": [
+        0.0,
+        0.0,
+        -0.9999999403953552
+      ],
+      "floor_xy": [
+        -2.3934245109558105,
+        -0.3221917152404785
+      ],
+      "throw_distance": 2.3841859331241806e-07
+    },
+    "25": {
+      "origin": [
+        -2.3934245109558105,
+        -0.3221917152404785,
+        2.384185791015625e-07
+      ],
+      "direction": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "floor_xy": [
+        -2.3934245109558105,
+        -0.3221917152404785
+      ],
+      "throw_distance": 2.384185791015625e-07
+    },
+    "49": {
+      "origin": [
+        -2.3934245109558105,
+        -0.3221917152404785,
+        2.384185791015625e-07
+      ],
+      "direction": [
+        0.0,
+        0.0,
+        -0.9999999403953552
+      ],
+      "floor_xy": [
+        -2.3934245109558105,
+        -0.3221917152404785
+      ],
+      "throw_distance": 2.3841859331241806e-07
+    }
+  },
+  "floor_travel_x": 0.0,
+  "center_error_from_pointer": 0.023145394390347754,
+  "meaningful_sweep_after_gui_drop": false,
+  "other_dropped_objects": {
+    "Receiver cube": [
+      -2.5,
+      2.0,
+      0.675000011920929
+    ],
+    "IROBAN • 配置用 01 花形ノブ": [
+      2.3934247493743896,
+      1.5879451036453247,
+      0.0
+    ],
+    "IROBAN • 配置用 05 扇の集中線": [
+      -3.290959119796753,
+      -2.416438102722168,
+      0.0
+    ],
+    "IROBAN • 照明ハンドル 01 朝刷り": [
+      3.889314889907837,
+      -2.416438102722168,
+      0.0
+    ]
+  },
+  "ordinary_mesh_material": {
+    "name": "IROBAN • 02 山吹",
+    "paper_grain": 0.6000000238418579
+  },
+  "edited_groove_count": 12,
+  "receiver_runtime_linked_ids": [],
+  "library_sha256": "8fbc8bb1e583b19754ed21bfee15f83617c272a81de9250846cb59e30fdcbb58",
+  "verification_method": "Native Blender 4.3.2 Japanese Asset Browser, XTest press/move/release; saved receiver reopened headless."
+}

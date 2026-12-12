@@ -1,0 +1,37 @@
+{
+  "stage": 3,
+  "source_sha256": "8480d8bcfd12cd343b6a950e912ef89aed405a67623d9ec0cb7ff3f001eb2058",
+  "visible": [
+    "IROBAN • 01 翡翠",
+    "IROBAN • 02 山吹",
+    "IROBAN • 03 薄暮",
+    "IROBAN • 04 網点",
+    "IROBAN • ノブ配列",
+    "IROBAN • 二色刷り",
+    "IROBAN • 光 01 朝刷り",
+    "IROBAN • 光 02 夕刷り",
+    "IROBAN • 光キュー 横切るスポット",
+    "IROBAN • 影の網点",
+    "IROBAN • 成形ノブ",
+    "IROBAN • 扇の集中線",
+    "IROBAN • 照射ターゲット 横切るスポット",
+    "IROBAN • 照明ハンドル 01 朝刷り",
+    "IROBAN • 照明ハンドル 02 夕刷り",
+    "IROBAN • 葉のパッチ",
+    "IROBAN • 配置用 01 花形ノブ",
+    "IROBAN • 配置用 02 ノブ列",
+    "IROBAN • 配置用 05 扇の集中線",
+    "IROBAN • 配置用 06 葉のパッチ"
+  ],
+  "filtered": [
+    "IROBAN • 照射ターゲット 横切るスポット",
+    "IROBAN • 照明ハンドル 01 朝刷り",
+    "IROBAN • 照明ハンドル 02 夕刷り",
+    "IROBAN • 配置用 01 花形ノブ",
+    "IROBAN • 配置用 02 ノブ列",
+    "IROBAN • 配置用 05 扇の集中線",
+    "IROBAN • 配置用 06 葉のパッチ"
+  ],
+  "result": "PASS",
+  "blender": "4.3.2"
+}

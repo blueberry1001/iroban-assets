@@ -1,0 +1,27 @@
+{
+  "result": "PASS",
+  "blender": "4.3.2",
+  "source_sha256": "62cd569200c6e4fad99aef365f0d0b7fff012d8a24a8e9522222adc3445999ab",
+  "library": "IROBAN-Assets.blend",
+  "appended_materials": [
+    "IROBAN • 01 翡翠",
+    "IROBAN • 02 山吹",
+    "IROBAN • 04 網点"
+  ],
+  "operation": "bpy.ops.wm.append Material/ (local)",
+  "example_sha256": "211d487666aa324b0e737cca31b0f81d5523cacf82079fc567a4e5c9a242da51",
+  "relocated_reopen": true,
+  "append_source_removed": true,
+  "external_paths": [],
+  "reopened_scene": "静物 ｜ レモン",
+  "external_libraries": 0,
+  "render_engine": "BLENDER_EEVEE_NEXT",
+  "preview_dimensions": [
+    1120,
+    1280
+  ],
+  "preview_sha256": "21e4aa102ad2b5c7ad64c1dd6696c4ebe5a9684cd7750ff7378e76b4fc294962",
+  "fruits": 3,
+  "leaves": 21,
+  "object_count": 238
+}

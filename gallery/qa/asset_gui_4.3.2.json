@@ -1,0 +1,214 @@
+{
+  "status": "PASS",
+  "runtime": "Blender 4.3.2 Linux",
+  "display": "isolated Xvfb, Japanese UI",
+  "method": "Native mouse press, drag and release from filtered Asset Browser (Append Reuse).",
+  "drops": [
+    {
+      "id": "001",
+      "kind": "Material",
+      "asset": "001 絹の綾",
+      "file_sha256": "d61ef87836102591c9ed0c9c3a2ec88a9dfb974765889badab95e2ee6bf9a62e",
+      "filtered": [
+        "001 絹の綾"
+      ],
+      "drop_target_px": [
+        105,
+        378
+      ],
+      "received_object": "Receiver cube",
+      "result": {
+        "type": "MESH",
+        "location": [
+          -2.5,
+          2.0,
+          0.675000011920929
+        ],
+        "rotation_euler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "materials": [
+          "001 絹の綾"
+        ],
+        "instance": null
+      },
+      "saved_world_location": [
+        -2.5,
+        2.0,
+        0.675000011920929
+      ]
+    },
+    {
+      "id": "026",
+      "kind": "Collection",
+      "asset": "026 北窓の大面光",
+      "file_sha256": "d49d9673802a524fc9dab075e9576ecc8e04c47ef0eb3eab38f6a4d41c4f2593",
+      "filtered": [
+        "026 北窓の大面光"
+      ],
+      "drop_target_px": [
+        383,
+        569
+      ],
+      "received_object": "026 北窓の大面光",
+      "result": {
+        "type": "EMPTY",
+        "location": [
+          3.889314889907837,
+          -2.416438102722168,
+          0.0
+        ],
+        "rotation_euler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "materials": [],
+        "instance": "026 北窓の大面光"
+      },
+      "saved_world_location": [
+        3.889314889907837,
+        -2.416438102722168,
+        0.0
+      ]
+    },
+    {
+      "id": "051",
+      "kind": "Object",
+      "asset": "051 二溝プーリー",
+      "file_sha256": "666d3e51d3e328f04dc1d88b85bcc2433e414f96f71ec796262dd799e16e214c",
+      "filtered": [
+        "051 二溝プーリー"
+      ],
+      "drop_target_px": [
+        318,
+        395
+      ],
+      "received_object": "051 二溝プーリー",
+      "result": {
+        "type": "MESH",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_euler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "materials": [
+          "造形部品 ｜ 鉄紺",
+          "造形部品 ｜ 真鍮",
+          "造形部品 ｜ 亜鉛鋼"
+        ],
+        "instance": null,
+        "vertices": 8384,
+        "evaluated_materials": [
+          "造形部品 ｜ 鉄紺",
+          "造形部品 ｜ 真鍮",
+          "造形部品 ｜ 亜鉛鋼"
+        ],
+        "bounds": [
+          [
+            1.4434247016906738,
+            1.2343050241470337,
+            0.0
+          ],
+          [
+            3.3434247970581055,
+            1.9415851831436157,
+            1.9000000953674316
+          ]
+        ]
+      },
+      "saved_geometry_bounds": [
+        [
+          1.4434247016906738,
+          1.2343050241470337,
+          0.0
+        ],
+        [
+          3.3434247970581055,
+          1.9415851831436157,
+          1.9000000953674316
+        ]
+      ],
+      "saved_world_location": [
+        2.3934247493743896,
+        1.5879451036453247,
+        0.0
+      ]
+    },
+    {
+      "id": "076",
+      "kind": "Object",
+      "asset": "076 麻の葉の組子",
+      "file_sha256": "03c998bc8885f2785dc567e0a1de7481f772ff6037518269e3a2dbe3d31d9506",
+      "filtered": [
+        "076 麻の葉の組子"
+      ],
+      "drop_target_px": [
+        270,
+        626
+      ],
+      "received_object": "076 麻の葉の組子",
+      "result": {
+        "type": "MESH",
+        "location": [
+          1.2887672185897827,
+          -3.7432193756103516,
+          0.0
+        ],
+        "rotation_euler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "materials": [
+          "076 ｜ 檜",
+          "076 ｜ 白木",
+          "076 ｜ 胡桃"
+        ],
+        "instance": null,
+        "vertices": 10064,
+        "evaluated_materials": [
+          "076 ｜ 檜",
+          "076 ｜ 白木",
+          "076 ｜ 胡桃"
+        ],
+        "bounds": [
+          [
+            0.2887672185897827,
+            -3.8132193088531494,
+            0.0
+          ],
+          [
+            2.2887673377990723,
+            -3.643219470977783,
+            2.0
+          ]
+        ]
+      },
+      "saved_geometry_bounds": [
+        [
+          0.2887672185897827,
+          -3.8132193088531494,
+          0.0
+        ],
+        [
+          2.2887673377990723,
+          -3.643219470977783,
+          2.0
+        ]
+      ],
+      "saved_world_location": [
+        1.2887672185897827,
+        -3.7432193756103516,
+        0.0
+      ]
+    }
+  ]
+}

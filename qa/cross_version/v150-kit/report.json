@@ -1,0 +1,76 @@
+{
+  "result": "PASS",
+  "kind": "kit",
+  "source": "IROBAN.blend",
+  "runtime": "5.2.5 LTS",
+  "build_hash": "5f2fd03c4701",
+  "platform": "Linux",
+  "python": "3.13.5",
+  "background": true,
+  "official_bpy_package": "5.2.5",
+  "package_source": "https://pypi.org/project/bpy/5.2.5/",
+  "input_sha256": {
+    "IROBAN.blend": "6b156ca17ab64daf11013390e6f56091d73443118150c8529681676ef47978f0"
+  },
+  "asset_files": {
+    "IROBAN • 01 翡翠": "IROBAN.blend",
+    "IROBAN • 02 山吹": "IROBAN.blend",
+    "IROBAN • 03 薄暮": "IROBAN.blend",
+    "IROBAN • 04 網点": "IROBAN.blend",
+    "IROBAN • 二色刷り": "IROBAN.blend",
+    "IROBAN • 影の網点": "IROBAN.blend",
+    "IROBAN • 成形ノブ": "IROBAN.blend",
+    "IROBAN • ノブ配列": "IROBAN.blend",
+    "IROBAN • 光 01 朝刷り": "IROBAN.blend",
+    "IROBAN • 光 02 夕刷り": "IROBAN.blend"
+  },
+  "saved_version": [
+    4,
+    3,
+    34
+  ],
+  "saved_header": "BLENDER-v403",
+  "scene_names": [
+    "動く見本 ｜ 光の往復",
+    "形見本 ｜ ノブ",
+    "色版 ｜ ポータブルラジオ"
+  ],
+  "eevee_engine": "BLENDER_EEVEE",
+  "hero_render": {
+    "file": "radio.png",
+    "size": [
+      512,
+      342
+    ],
+    "sha256": "79a9d47116c266434b6fb241c532603905ba60609f3ada70de26946f30c289ad",
+    "opaque_pixels": 175104,
+    "magenta_fraction": 0.0
+  },
+  "animation_rotation_rad": {
+    "1": 0.6283185482025146,
+    "37": -1.2566370964050293,
+    "73": 0.6283185482025146
+  },
+  "append": {
+    "geometry_vertices_by_count": {
+      "1": 6048,
+      "2": 12096
+    },
+    "light_count": 2,
+    "local_materials": [
+      "IROBAN • 01 翡翠",
+      "IROBAN • 04 網点"
+    ],
+    "local_node_group": "IROBAN • ノブ配列"
+  },
+  "append_render": {
+    "file": "append.png",
+    "size": [
+      400,
+      248
+    ],
+    "sha256": "0aa7b4a5b29fb8f05d145113cbd58b24f7fb800f566b0229edad5dfa6803a329",
+    "opaque_pixels": 16034,
+    "magenta_fraction": 0.0
+  }
+}

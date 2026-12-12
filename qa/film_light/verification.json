@@ -1,0 +1,47 @@
+{
+  "result": "PASS",
+  "blender": "4.3.2",
+  "source_sha256": "8fbc8bb1e583b19754ed21bfee15f83617c272a81de9250846cb59e30fdcbb58",
+  "appended_single_spot": true,
+  "reloaded_after_donor_removed": true,
+  "native_nla": true,
+  "shifted_start": true,
+  "doubled_duration": true,
+  "reversed": true,
+  "normal_translation_preserved": true,
+  "normal_z_rotation_preserved": true,
+  "endpoints_held": true,
+  "footprint_xy_plane": {
+    "1": [
+      -4.886402130126953,
+      -3.4214956760406494,
+      0.0
+    ],
+    "13": [
+      -2.9825968742370605,
+      -0.9404091835021973,
+      0.0
+    ],
+    "25": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "37": [
+      2.9825968742370605,
+      -0.9404091835021973,
+      0.0
+    ],
+    "49": [
+      4.886402130126953,
+      -3.4214956760406494,
+      0.0
+    ]
+  },
+  "added_light_centroid_normalized_x": {
+    "25": 0.4991259443752292,
+    "13": 0.17745738862193508,
+    "37": 0.8208129164082325
+  },
+  "cue": "IROBAN • 光キュー 横切るスポット"
+}

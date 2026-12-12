@@ -1,0 +1,9 @@
+{
+  "result": "PASS",
+  "blender": "4.3.2",
+  "reuse_new_materials": 1,
+  "reuse_new_material_exposes_new_control": true,
+  "plain_append_new_material_available": true,
+  "legacy_material_retained": true,
+  "reopen_without_library": true
+}

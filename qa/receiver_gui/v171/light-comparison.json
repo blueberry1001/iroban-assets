@@ -1,0 +1,45 @@
+{
+  "frames": [
+    1,
+    25,
+    49
+  ],
+  "baseline": [
+    {
+      "bright_pixels": 0,
+      "centroid_xy": null
+    },
+    {
+      "bright_pixels": 0,
+      "centroid_xy": null
+    },
+    {
+      "bright_pixels": 0,
+      "centroid_xy": null
+    }
+  ],
+  "release": [
+    {
+      "bright_pixels": 1706,
+      "centroid_xy": [
+        38.844079718640096,
+        111.29191090269637
+      ]
+    },
+    {
+      "bright_pixels": 1704,
+      "centroid_xy": [
+        139.66197183098592,
+        40.67899061032864
+      ]
+    },
+    {
+      "bright_pixels": 1696,
+      "centroid_xy": [
+        240.53596698113208,
+        111.26650943396227
+      ]
+    }
+  ],
+  "camera": "Fixed orthographic camera, same plane, other scene objects hidden in memory."
+}

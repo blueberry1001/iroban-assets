@@ -1,0 +1,96 @@
+{
+  "status": "PASS",
+  "runtime": "Blender 4.3.2 Linux",
+  "display": "isolated Xvfb, Japanese UI",
+  "method": "Native mouse press, drag and release from filtered Asset Browser (Append Reuse).",
+  "drops": [
+    {
+      "id": "001",
+      "kind": "Collection",
+      "asset": "001 瓶肩のストリップ反射",
+      "file_sha256": "11934ca57f3167275e36b25ab1b14ff5658446d2c11bc9687f8591fc21ffd1ed",
+      "filtered": [
+        "001 瓶肩のストリップ反射"
+      ],
+      "drop_target_px": [
+        383,
+        569
+      ],
+      "drop_target_world": [
+        3.9,
+        -2.4,
+        0
+      ],
+      "received_object": "001 瓶肩のストリップ反射",
+      "result": {
+        "type": "EMPTY",
+        "location": [
+          3.889314889907837,
+          -2.416438102722168,
+          0.0
+        ],
+        "rotation_euler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "materials": [],
+        "instance": "001 瓶肩のストリップ反射"
+      },
+      "saved_collection": {
+        "members": 2,
+        "enabled_lights": 2,
+        "geometry_objects": 0
+      },
+      "saved_world_location": [
+        3.889314889907837,
+        -2.416438102722168,
+        0.0
+      ]
+    },
+    {
+      "id": "051",
+      "kind": "Collection",
+      "asset": "051 金継ぎの浅鉢",
+      "file_sha256": "32d8c68292e911421fd1e6bdbe801faf37241933166077e7c3838b43cbbf7ae4",
+      "filtered": [
+        "051 金継ぎの浅鉢"
+      ],
+      "drop_target_px": [
+        318,
+        395
+      ],
+      "drop_target_world": [
+        2.4,
+        1.6,
+        0
+      ],
+      "received_object": "051 金継ぎの浅鉢",
+      "result": {
+        "type": "EMPTY",
+        "location": [
+          2.3934247493743896,
+          1.5879451036453247,
+          0.0
+        ],
+        "rotation_euler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "materials": [],
+        "instance": "051 金継ぎの浅鉢"
+      },
+      "saved_collection": {
+        "members": 5,
+        "enabled_lights": 0,
+        "geometry_objects": 5
+      },
+      "saved_world_location": [
+        2.3934247493743896,
+        1.5879451036453247,
+        0.0
+      ]
+    }
+  ]
+}

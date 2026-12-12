@@ -1,0 +1,1809 @@
+{
+  "status": "PASS",
+  "runtime": "5.2.5 LTS",
+  "platform": "linux",
+  "cases": 100,
+  "method": "Native Append in a fresh existing project for each asset. Material assigned on receiver mesh; collection placed as an instance; object evaluated in the scene. Source copy removed before reopen from another directory. Snapshot includes local geometry, light transforms/energy, or material shader graph, as applicable.",
+  "verified": [
+    {
+      "id": "001",
+      "kind": "Collection",
+      "name": "001 瓶肩のストリップ反射",
+      "file_sha256": "11934ca57f3167275e36b25ab1b14ff5658446d2c11bc9687f8591fc21ffd1ed",
+      "thumbnail": {
+        "size": [
+          256,
+          192
+        ],
+        "sha256": "b9d11ed42192102e789dbc42484e48f1a2254077276d738547871a4aa2aceeb8"
+      },
+      "instanced_objects": 2,
+      "visible_meshes": 0,
+      "enabled_lights": 2,
+      "collection_sha256": "df2f96f51a24dd9ff80f4f253efae1e568eb46703b45b3bf4399faad0813ce4d",
+      "gallery_image_sha256": "c6d4496bac99bcc23acaa44078fe76979be9f5720110c5b3225deea650e73800"
+    },
+    {
+      "id": "002",
+      "kind": "Collection",
+      "name": "002 型押し紙の斜光",
+      "file_sha256": "20e0fc791f31576d1f8cab1724dd0abae8b59abf02cc0a7bb26b103bfa2a7af2",
+      "thumbnail": {
+        "size": [
+          256,
+          192
+        ],
+        "sha256": "234c9eab5b54a378c7c8d861f14fc116f8ea256e0978c1848fb0e8cb3fa36299"
+      },
+      "instanced_objects": 2,
+      "visible_meshes": 0,
+      "enabled_lights": 2,
+      "collection_sha256": "6aefa96ae7380ef5bfaca59c403a222abf19f8a1f1b3f6d9a8f2efc4b80f072b",
+      "gallery_image_sha256": "06094eebdfc6b268c3d17e0aacf08e769423f1073ab85d503fdf0965e08f9bda"
+    },
+    {
+      "id": "003",
+      "kind": "Collection",
+      "name": "003 格子窓の落ち影",
+      "file_sha256": "2beee3b962f0e6ff7483c1108a19fb418ccfa38fbdcb6dce506a2e0596350e8b",
+      "thumbnail": {
+        "size": [
+          256,
+          192
+        ],
+        "sha256": "e86fc256c5261c38c286f8f0636520dba99eaa89971e4103bb2aaf2bf0952916"
+      },
+      "instanced_objects": 10,
+      "visible_meshes": 8,
+      "enabled_lights": 2,
+      "collection_sha256": "a56fdbfb9e82f5e93e3c4b77003b196f6973a73f3b8332548e191062c8c3b8c7",
+      "gallery_image_sha256": "1396dc2da2985dfba84983e848d39a68d007c1be313777407c5881c13695b175"
+    },
+    {
+      "id": "004",
+      "kind": "Collection",
+      "name": "004 黒地の輪郭光",
+      "file_sha256": "782a64fd2898e81b780cee57c6f86ccda3930f945cec8017648b8e28afa7925a",
+      "thumbnail": {
+        "size": [
+          256,
+          192
+        ],
+        "sha256": "94345dc8dbf667ab1c024d83091fa3d22afa00e276ea34d91bb475151f53f78c"
+      },
+      "instanced_objects": 3,
+      "visible_meshes": 0,
+      "enabled_lights": 3,
+      "collection_sha256": "4204bcb4d7774a81a5457889a88a598a50b105054952a2f24bceafa1d6cd57e3",
+      "gallery_image_sha256": "9d2fef891dcd6b469716825bcb40a1961f073033771007989ebcd595fb33ea92"
+    },
+    {
+      "id": "005",
+      "kind": "Collection",
+      "name": "005 真上の拡散光",
+      "file_sha256": "24a39d480baab3f0121d6bbf31f33496d0ccc5d97b2b377d11abf5b2d6690979",
+      "thumbnail": {
+        "size": [
+          256,
+          192
+        ],
+        "sha256": "9d4323eba65936ebbab7f8765b6dea1ddcf71841684b6c0dd83528bd23454abd"
+      },
+      "instanced_objects": 1,
+      "visible_meshes": 0,
+      "enabled_lights": 1,
+      "collection_sha256": "6b42d443d3938baa4834264ce76ed1e307a51ec955cacd7d67ea165facef1dd7",
+      "gallery_image_sha256": "ee3898c79163864c00e49bd62bafbf10abe419b859b0bc2a5f3f2fdf0b5fd1db"
+    },
+    {
+      "id": "006",
+      "kind": "Collection",
+      "name": "006 スポットの光だまり",
+      "file_sha256": "a29ff9fab5a3023cf0ef48cd815aad5459382fd955286de936bf378628b716aa",
+      "thumbnail": {
+        "size": [
+          256,
+          192
+        ],
+        "sha256": "6c29562bcb3fe7429111ffa7c4284c4caed7abcafd6e8ae7c9d354e2df2e3775"
+      },
+      "instanced_objects": 2,
+      "visible_meshes": 0,
+      "enabled_lights": 2,
+      "collection_sha256": "414b7b060b1325889f3bffa9c2f283d276949b3603cd2f00465fdb533d893d49",
+      "gallery_image_sha256": "2483f98eb4aa71ec5dd96f899d5884c2ee0e7d1e18e21faa7355e7399a8e142c"
+    },
+    {
+      "id": "007",
+      "kind": "Collection",
+      "name": "007 左右で割る面光源",
+      "file_sha256": "fb112a3c47130f5866ef9fd1f4f87b58fe16ff22bd0a49fad0aa463708da0cad",
+      "thumbnail": {
+        "size": [
+          256,
+          192
+        ],
+        "sha256": "73038659a79db2a827d54fc226ef11b0561bbae2edca7ab9ad8f5728bcf6b6b8"
+      },
+      "instanced_objects": 2,
+      "visible_meshes": 0,
+      "enabled_lights": 2,
+      "collection_sha256": "300065af18b669c45c5d1486136747f344a44dacab4dc5e0af519f94fb9cb493",
+      "gallery_image_sha256": "7077e8bcbb839546a19879b267fc54a8207af5c29f5b136c9e2650cadfa9ef60"
+    },
+    {
+      "id": "008",
+      "kind": "Collection",
+      "name": "008 暖色の手元灯",
+      "file_sha256": "6a55fd0027681f7e97c6622a40ba9952d7f54fa3f78b4ae85a5d53751f76e144",
+      "thumbnail": {
+        "size": [
+          256,
+          192
+        ],
+        "sha256": "0a618ed788efa39c7af0d0869ca908a14cce2b83f03c50c46b43da4b1c869c38"
+      },
+      "instanced_objects": 6,
+      "visible_meshes": 4,
+      "enabled_lights": 2,
+      "collection_sha256": "80a1ecd340c5d2aa1300155b50a0a0f7a2becb4f64c186d2e1c077797d6c5d2a",
+      "gallery_image_sha256": "889b12bf2dcc8063a3d04457c6188c15f5aae18fc45084b81cd0b95ec71ab1a2"
+    },
+    {
+      "id": "009",
+      "kind": "Collection",
+      "name": "009 透かし蓋の投影",
+      "file_sha256": "f09bed53b1fb63fd11687e9a694c171d179dd46ad40b25313fb0e14a393dd8da",
+      "thumbnail": {
+        "size": [
+          256,
+          192
+        ],
+        "sha256": "e2705482180407e7027de3dabe1430d995a7d6046fe2b2a09877b289875f74ce"
+      },
+      "instanced_objects": 24,
+      "visible_meshes": 22,
+      "enabled_lights": 2,
+      "collection_sha256": "cc0a5018accd2424a6cc258cf29b2ea3aa3b399141010e6e7a947f7a6c47ee39",
+      "gallery_image_sha256": "822b40e9ccd093a1812757bfa7385ecdefda18162b9e130239dc31f6699b6e14"
+    },
+    {
+      "id": "010",
+      "kind": "Collection",
+      "name": "010 鏡面球の反射見本",
+      "file_sha256": "f047f2501bc869d295c14b14918e6501414fe5e9cb6268087e2a89a15a09dfaf",
+      "thumbnail": {
+        "size": [
+          256,
+          192
+        ],
+        "sha256": "447f08ddd737e29692d916aac909bcf4cdf4233defb8f158ced229588028fb47"
+      },
+      "instanced_objects": 2,
+      "visible_meshes": 0,
+      "enabled_lights": 2,
+      "collection_sha256": "df2f96f51a24dd9ff80f4f253efae1e568eb46703b45b3bf4399faad0813ce4d",
+      "gallery_image_sha256": "5a55c3404dde73bdaa54eb413fc69d035984079373e5be94f729d8e64b6bf278"
+    },
+    {
+      "id": "011",
+      "kind": "Collection",
+      "name": "011 回転台の靴型",
+      "file_sha256": "ea37963c8c2c421034c06ddb8e8f24ef23b1cc77ba446e0ce0b76658ad23b94c",
+      "thumbnail": {
+        "size": [
+          256,
+          192
+        ],
+        "sha256": "f241a4a579caec4b9d5a7eb9c7acb82852459c0de93cef592aab107449c40c42"
+      },
+      "instanced_objects": 9,
+      "visible_meshes": 9,
+      "enabled_lights": 0,
+      "collection_sha256": "9340214aa17f943c8409a16113be5cf57e06717d2f9e8b346e21b3e397a8dcfc",
+      "gallery_image_sha256": "6a109e1e452a511b0053120bc355c08157b7e766110f4cc968f202559245e5d0"
+    },
+    {
+      "id": "012",
+      "kind": "Collection",
+      "name": "012 切断模型の断面台",
+      "file_sha256": "7b5739b616084808191c92dad52e9424f3bc2b0476ba1fdc2674edc3b508220b",
+      "thumbnail": {
+        "size": [
+          256,
+          192
+        ],
+        "sha256": "1188fa00c471a939f33132847d6e364c286e05148eb592d9bd3d28b05d075bc0"
+      },
+      "instanced_objects": 10,
+      "visible_meshes": 10,
+      "enabled_lights": 0,
+      "collection_sha256": "5e91d21e972dbd7a5c1380fe30c1c2421479ef639d84a1daff446f8a502a4e19",
+      "gallery_image_sha256": "e3ed1cebc12cf9091e36eaabb809760574e0d7c14823999fe8c052ceb1ca9777"
+    },
+    {
+      "id": "013",
+      "kind": "Collection",
+      "name": "013 小瓶の段違い棚",
+      "file_sha256": "d95f6e77c553774abc9bdb0820718d399f95b0d7f9ca73a987e18dc713d68067",
+      "thumbnail": {
+        "size": [
+          256,
+          192
+        ],
+        "sha256": "6515de4874f0b07fe243383857efeb56a44ddbc282bad731740effd8247cba8b"
+      },
+      "instanced_objects": 9,
+      "visible_meshes": 9,
+      "enabled_lights": 0,
+      "collection_sha256": "d990e43b0d63a256c4d3f12129d17d9a9a339c7cd061779553feb69e71d4296f",
+      "gallery_image_sha256": "897f4818525abf46dac5e90aad29555f6ab03d4d8277275fa5c3ea434dac02ee"
+    },
+    {
+      "id": "014",
+      "kind": "Collection",
+      "name": "014 分解図の浮かし撮り",
+      "file_sha256": "e7903bfc3176aa7fa5b656e7fc78b2468d876d59740c05bbc22f3e81b5e28931",
+      "thumbnail": {
+        "size": [
+          256,
+          192
+        ],
+        "sha256": "b6c22668f4085bfbada981d62a2cba3a6f72a625fe88d0bae4b600ad8a3af02c"
+      },
+      "instanced_objects": 4,
+      "visible_meshes": 4,
+      "enabled_lights": 0,
+      "collection_sha256": "f5df6fe72e6401954c66993dafef9aa644c827a61e62bd0b1c3755f4cb5ca5a2",
+      "gallery_image_sha256": "f2ead8e626a10dee0376e35b2282af5f752a40951e03b53d0d5c748b10b46871"
+    },
+    {
+      "id": "015",
+      "kind": "Collection",
+      "name": "015 吊り下げタグ",
+      "file_sha256": "91fd3462f756faff4af8161de86a327a7c3dc76adbb1c054689fcde5339d683a",
+      "thumbnail": {
+        "size": [
+          256,
+          192
+        ],
+        "sha256": "319726baba7d431c465501e5541fe38b3ec88759add5603129d6dfbb063732e8"
+      },
+      "instanced_objects": 3,
+      "visible_meshes": 3,
+      "enabled_lights": 0,
+      "collection_sha256": "2954978a0beaf77eac42e5bbe05ff846e7f34bdf8c3eb7a07f288919bedafafd",
+      "gallery_image_sha256": "69cac3c14ab117c76c7c26d2b0c7c511919f8fe41cd82e9a9929e61a3b255e32"
+    },
+    {
+      "id": "016",
+      "kind": "Collection",
+      "name": "016 機器の真俯瞰",
+      "file_sha256": "f4df6162ad3e61b5c0befbac9addb00e1008bec048f852ee10bd1a13259b87df",
+      "thumbnail": {
+        "size": [
+          256,
+          192
+        ],
+        "sha256": "660089a7e6fc51ec5edb497a37550ecaa54de587e3309686eb2823390201721d"
+      },
+      "instanced_objects": 9,
+      "visible_meshes": 9,
+      "enabled_lights": 0,
+      "collection_sha256": "79195259e76811239e100bc76776e50c2c05571a4040def1ae4041bce09a1499",
+      "gallery_image_sha256": "9c3aa7f4a7ee2f8e49964bc1e30ffb7f316f8348098aed92c40c0a0b0214bb0b"
+    },
+    {
+      "id": "017",
+      "kind": "Collection",
+      "name": "017 箱の開封カット",
+      "file_sha256": "4f3c09345412550dece559f591f6d6c793aa8e01103f8e3c7c8fab2b30f7e5f7",
+      "thumbnail": {
+        "size": [
+          256,
+          192
+        ],
+        "sha256": "2f11440a550f3bd107666d06f38f8eec04873d81354a7524ed07502cc49c218f"
+      },
+      "instanced_objects": 7,
+      "visible_meshes": 7,
+      "enabled_lights": 0,
+      "collection_sha256": "e8f295d9e13722d358c431be096c07690d77981d858b020416ce1ebe279390c3",
+      "gallery_image_sha256": "1f899facf429455547b99d5d08fbe09d83c57463bdd484bbd02b9ef35e4be5ec"
+    },
+    {
+      "id": "018",
+      "kind": "Collection",
+      "name": "018 水平な吊り棒",
+      "file_sha256": "39af6922259a4e547b16268be34889fb4e432efc0f03e00d7f66fc06e3876cd2",
+      "thumbnail": {
+        "size": [
+          256,
+          192
+        ],
+        "sha256": "f4d16ad522221e383cd038c4ba31bf325f12df78eb6ac50d52d72868f3e0ba90"
+      },
+      "instanced_objects": 6,
+      "visible_meshes": 6,
+      "enabled_lights": 0,
+      "collection_sha256": "dea1af0f0cbbab4012598fa54b29adf0f600672b1f4e0b0a2eb832ccad99406a",
+      "gallery_image_sha256": "4962fcd777e8549905c3f7203cd3a6979c820d5c823a02c4f9a097aee8c56e05"
+    },
+    {
+      "id": "019",
+      "kind": "Collection",
+      "name": "019 接写用の傾斜台",
+      "file_sha256": "1ab95a0ed8f220959022bf9d2b3bd23881fbdd9d949eaeb5bb59294c0237c1e4",
+      "thumbnail": {
+        "size": [
+          256,
+          192
+        ],
+        "sha256": "3263f9e375653b7c3b7a4fdd4d562ec84bcf8e3b53d71081d83811642c27ebc9"
+      },
+      "instanced_objects": 17,
+      "visible_meshes": 17,
+      "enabled_lights": 0,
+      "collection_sha256": "3f4df7d994c0d067b8dab621b8102bc1721069216cd19c6b1f9c01f0261fd455",
+      "gallery_image_sha256": "e926be6d236110977e4cfa24d940ca3d50f8a5c4df645de8a0f7bdf50661cb0d"
+    },
+    {
+      "id": "020",
+      "kind": "Collection",
+      "name": "020 巻き物の寸法写真",
+      "file_sha256": "3fd5f02281b915b0a3d60a654975dd480a2cc8be2517acdae808f4ab6a7b604d",
+      "thumbnail": {
+        "size": [
+          256,
+          192
+        ],
+        "sha256": "4fc2347c12697e168e385d15ca5d6fcc251a90752900434d0a9b5c43d95d7cfd"
+      },
+      "instanced_objects": 3,
+      "visible_meshes": 3,
+      "enabled_lights": 0,
+      "collection_sha256": "086b4d015334433bc083328c6d051bc6b8e41ee6dec96e2a062c1c929417d7f9",
+      "gallery_image_sha256": "23a5195c96395c962eff51f0858e143c84c43ef03a6c87c2076d1c7649459c17"
+    },
+    {
+      "id": "021",
+      "kind": "Collection",
+      "name": "021 縁石と車止め",
+      "file_sha256": "a3eba889ad67075084a4732802b29f785f6c23baa5865637e9cf8aca20881f7f",
+      "thumbnail": {
+        "size": [
+          256,
+          192
+        ],
+        "sha256": "77bfcc6a182d9ec3c106bc421a0be4af3a592d9914d1325b224cedfdaaf78452"
+      },
+      "instanced_objects": 10,
+      "visible_meshes": 10,
+      "enabled_lights": 0,
+      "collection_sha256": "1176c0f5b292a1bd704b514a6634dd40ee3d70ee595c1ecc01446baf9a65106e",
+      "gallery_image_sha256": "6106f2673c273e74cacec7c049de8ca94ab521b3b6d05b04c0f89e15f962ceab"
+    },
+    {
+      "id": "022",
+      "kind": "Collection",
+      "name": "022 雨上がりの敷石",
+      "file_sha256": "3fe58511fad405dd47f3e447a541bdd0bf59928cb8b8abfe8694a9aa543b51c1",
+      "thumbnail": {
+        "size": [
+          256,
+          192
+        ],
+        "sha256": "7a264ffd78eaad6718d2ab8869851838dcf2d4762ac2a131acfa6b5ac5a11e8e"
+      },
+      "instanced_objects": 25,
+      "visible_meshes": 25,
+      "enabled_lights": 0,
+      "collection_sha256": "e798b7cbf9d52950f8cc6ef3b7c1eb0ad3b2ee1972862e9363cbee593481525f",
+      "gallery_image_sha256": "c59d16f22447504c3a3193045b1ca3f4672fc5e4f2b070d272daeb9aa6a6be88"
+    },
+    {
+      "id": "023",
+      "kind": "Collection",
+      "name": "023 木漏れ日のベンチ",
+      "file_sha256": "7bc79ef0600a4746df923adfa2ab312ec174ca63e6c6680de23e0fbab47648ed",
+      "thumbnail": {
+        "size": [
+          256,
+          192
+        ],
+        "sha256": "e55d4dcd7e5728d6a240c4c67e994ef027b279715b6a054a78690f71afe39ea5"
+      },
+      "instanced_objects": 26,
+      "visible_meshes": 26,
+      "enabled_lights": 0,
+      "collection_sha256": "4f86fe669618bd134165bd2707fa2a03f5b6c90afda5d4ced3c0dbdae67ddca5",
+      "gallery_image_sha256": "9f99ba8a11fc08496b96c5f428c26903a2cafe0bcb720fa4cda5468c3b26e3a2"
+    },
+    {
+      "id": "024",
+      "kind": "Collection",
+      "name": "024 砂丘の稜線",
+      "file_sha256": "aaecc7db703c1b4d1f74bcfc9e0ef831394de99991625e8559e9ce7dc981ad5c",
+      "thumbnail": {
+        "size": [
+          256,
+          192
+        ],
+        "sha256": "a87b386c4ef929ace1d2637b524ecbe3c567de9e23f0a40d99de4f55d2c59988"
+      },
+      "instanced_objects": 6,
+      "visible_meshes": 6,
+      "enabled_lights": 0,
+      "collection_sha256": "f52038011fa162717ca470d58d10cb98eefd5aa6fd7b0ad993367bedcc6afe67",
+      "gallery_image_sha256": "8c1b21c4d72f014b1fba6ccd8477b9117ecece4e0c9c43b7ef26328fedfdb4b5"
+    },
+    {
+      "id": "025",
+      "kind": "Collection",
+      "name": "025 桟橋の先端",
+      "file_sha256": "9ccf0c36b079c11439cf11685b329dac8553c326ac60e1f644f86615333db073",
+      "thumbnail": {
+        "size": [
+          256,
+          192
+        ],
+        "sha256": "ac090a0a434d564fd1069e501ea16ea4dd7dcd86395252b269029cbf2f82d05f"
+      },
+      "instanced_objects": 18,
+      "visible_meshes": 18,
+      "enabled_lights": 0,
+      "collection_sha256": "b175775a0c49f08f0f9b3dc85ab46f4bb8ad48bef2fbe5c5e928bfde2d658e64",
+      "gallery_image_sha256": "8837673bf32fa5e547ad5c3b1e52e883c7373dbdc77b97e7fd14c24b59893025"
+    },
+    {
+      "id": "026",
+      "kind": "Collection",
+      "name": "026 屋根付き停留所",
+      "file_sha256": "1b745023a21df9dbf4bb28004a0d090f4fcd467bdc9023c8c0105ceae60dbd43",
+      "thumbnail": {
+        "size": [
+          256,
+          192
+        ],
+        "sha256": "0ca4d9275a26f648f9563f75bdec20e6bf523cdb7ece4616553abf6be84ba464"
+      },
+      "instanced_objects": 7,
+      "visible_meshes": 7,
+      "enabled_lights": 0,
+      "collection_sha256": "c75a25235cc2acd5bca95a580cbd32bff567c48eba9ec16f9dc2237e0761ccc3",
+      "gallery_image_sha256": "4ebad2132fb7a6e7f4fca183da5eb0443a9a577a2b5ad5eaf7aea6735d74b666"
+    },
+    {
+      "id": "027",
+      "kind": "Collection",
+      "name": "027 岩場の道標",
+      "file_sha256": "b675b7ae709008ecfd63d6f5c2e467a7cee860556ee3622b663df0453dc4e6db",
+      "thumbnail": {
+        "size": [
+          256,
+          192
+        ],
+        "sha256": "fb3c58f82cf67bc78b6db38c66b8700ff5098984ef8e6b90bc5e9b5b319ec218"
+      },
+      "instanced_objects": 6,
+      "visible_meshes": 6,
+      "enabled_lights": 0,
+      "collection_sha256": "f0905e49aab5f0802d9121edac5a281bc504c9bde4412938fd2e2dd31cb89001",
+      "gallery_image_sha256": "72eb562ea0d162afc3e69c06facc1146cf3ac62a00a577b217c1c7c9a3a30c78"
+    },
+    {
+      "id": "028",
+      "kind": "Collection",
+      "name": "028 鉢植えの中庭",
+      "file_sha256": "76e72478f302cf48091ff08115e0d258cbe6a163c924cc08193868fb03574a4f",
+      "thumbnail": {
+        "size": [
+          256,
+          192
+        ],
+        "sha256": "077d8533bce156f7cd58d90a3309907eec053f01163164891daefa8da02d3dda"
+      },
+      "instanced_objects": 15,
+      "visible_meshes": 15,
+      "enabled_lights": 0,
+      "collection_sha256": "065b67a88b121d36dc64f911bc76f1d593adb5df5f3da91dcb8bf1407fa4bc8e",
+      "gallery_image_sha256": "edb4db958b4a93d8d2c73b84b1f569e679922099a2f6e5e610bca3ad985a7d0e"
+    },
+    {
+      "id": "029",
+      "kind": "Collection",
+      "name": "029 庇から続く雨樋",
+      "file_sha256": "b9977a47825189f956bf5895340546d9b5e1695d324b509aafb7a62cc62a37db",
+      "thumbnail": {
+        "size": [
+          256,
+          192
+        ],
+        "sha256": "b1b36de93be895149eb3b78221b3b2f114a817d118c4a5223f4d3977a1220f43"
+      },
+      "instanced_objects": 7,
+      "visible_meshes": 7,
+      "enabled_lights": 0,
+      "collection_sha256": "df91ac32da3551aecbfdc723440d69a6be902ad95788b0a029e8b7f2576327e1",
+      "gallery_image_sha256": "38acf803d5910876e4ee5171999195f94ff02f9c92e811fe9808439731048244"
+    },
+    {
+      "id": "030",
+      "kind": "Collection",
+      "name": "030 駐輪ラックの反復",
+      "file_sha256": "89df0532baf5ab406c524f6f21283f96d52a95ef4b575a0c9a95e2ba60f04e1c",
+      "thumbnail": {
+        "size": [
+          256,
+          192
+        ],
+        "sha256": "caabbe0112f580a00ea0ee9bad12d00a28b85c294a14bb29dea67302eb793f3d"
+      },
+      "instanced_objects": 6,
+      "visible_meshes": 6,
+      "enabled_lights": 0,
+      "collection_sha256": "e76ad254ba8b4754be97328c33120ae366e660409fc31f91848094b2d9669e30",
+      "gallery_image_sha256": "165bb089592bc788b9fad1dce64ae3e581c4bff0f0534057b889901dd10888dd"
+    },
+    {
+      "id": "031",
+      "kind": "Collection",
+      "name": "031 角のない背景紙",
+      "file_sha256": "f87addea23bd6b89424e88c0e072bdf0b5c75943de93283163910c1fb0d546c3",
+      "thumbnail": {
+        "size": [
+          256,
+          192
+        ],
+        "sha256": "118f5ea82ff01b546e5a2e29ccb3840478e7cdb562bf67aeb975b7cc6f18060f"
+      },
+      "instanced_objects": 1,
+      "visible_meshes": 1,
+      "enabled_lights": 0,
+      "collection_sha256": "ab575710a66b797a8695dfc64b018c4387b762ac1dc538f7c7b21fe6d666d7fb",
+      "gallery_image_sha256": "709e86d27d66f839c75856069868c3335125169dfe67d4f906a063f474098566"
+    },
+    {
+      "id": "032",
+      "kind": "Collection",
+      "name": "032 折り紙の屏風",
+      "file_sha256": "c79aa23e5ce13fe5ccb2065f1ffc3d7731f71a5bebc15108c1437f5fdfc820ca",
+      "thumbnail": {
+        "size": [
+          256,
+          192
+        ],
+        "sha256": "99228ef0b54460ee226c60ebc59880c1e1d8345ebac69516434295bcdeaa9a9e"
+      },
+      "instanced_objects": 7,
+      "visible_meshes": 7,
+      "enabled_lights": 0,
+      "collection_sha256": "becd99bdd6dd8fb9021f8ab91107626a1cf1438b7a9ea472759219b1288d8cf6",
+      "gallery_image_sha256": "bbc5b6f63f75a165cbbfd4e0839384bfb489a98673d0613ed070f298c95670b4"
+    },
+    {
+      "id": "033",
+      "kind": "Collection",
+      "name": "033 円形の展示窓",
+      "file_sha256": "260473e13f82a101324e0862e7b6fb282241dbfdeb5fa7c542120b8c546ad8c3",
+      "thumbnail": {
+        "size": [
+          256,
+          192
+        ],
+        "sha256": "f43ba7d0f706d9faac21a6422c3fee04dbc0cee4c7ee349bd151d91f1d11c40d"
+      },
+      "instanced_objects": 4,
+      "visible_meshes": 4,
+      "enabled_lights": 0,
+      "collection_sha256": "596a555b602088a6d591a8f5da7caee9fb5bda3c47b1ebdab93ad43dccb6afa8",
+      "gallery_image_sha256": "61852bfbe14d5a28e0cd9c77ec6d7ed6cfb16417923f856b29ce4b9dadbbaaff"
+    },
+    {
+      "id": "034",
+      "kind": "Collection",
+      "name": "034 石柱の間の余白",
+      "file_sha256": "6d20943d4375a92c5191d55525dfe6b8a3ea90ce9880e1cc77a50193d259d24e",
+      "thumbnail": {
+        "size": [
+          256,
+          192
+        ],
+        "sha256": "8f6aac97d7672a40f8042304245dbfd8b73103335915896b2f1021563cef51d1"
+      },
+      "instanced_objects": 8,
+      "visible_meshes": 8,
+      "enabled_lights": 0,
+      "collection_sha256": "24eade02abd4c091e995e9606b849404fffbce37f539ff044c80fae66b38519d",
+      "gallery_image_sha256": "cbe805e1ce7f8f04ff27e1ad6578d2b13d39a3363f7ce96f4a45053005796add"
+    },
+    {
+      "id": "035",
+      "kind": "Collection",
+      "name": "035 浅い三段の踊り場",
+      "file_sha256": "d156eb386b9368b601cabbc669f1d6f4425d49e80bf46ba46685a816ad0de209",
+      "thumbnail": {
+        "size": [
+          256,
+          192
+        ],
+        "sha256": "b5dcd8c6ab2d4fe5df8c353ecd5ff6c970710abf4ddc0c2e8f9c585386ac9102"
+      },
+      "instanced_objects": 6,
+      "visible_meshes": 6,
+      "enabled_lights": 0,
+      "collection_sha256": "65ca742291f07a939a2ecf838fda344f2666746566d2b9374eb2584dcf084c1c",
+      "gallery_image_sha256": "c9a248496cf18fed8b4fefeda33ff3c3d86e583ba5b0a9f017d64ae87bbf5d01"
+    },
+    {
+      "id": "036",
+      "kind": "Collection",
+      "name": "036 長い廊下の消失点",
+      "file_sha256": "03fcf685bc6b9d800bee988f70476f791cd99d74ad54cc026f13f6da2605956c",
+      "thumbnail": {
+        "size": [
+          256,
+          192
+        ],
+        "sha256": "72f6fcff1049ad19c3d6ad12d7bdcd1b8407d155922960b1d8af2b0824e1ebd5"
+      },
+      "instanced_objects": 16,
+      "visible_meshes": 16,
+      "enabled_lights": 0,
+      "collection_sha256": "dddacd1a600abd10cd374b30bbc02d8620b48ab89007c9b9a78a3b51db7fe282",
+      "gallery_image_sha256": "6bdb800df2d9df0f46b42754f687411fbd6a71bdd89d9e9acee577c9b82a5fb3"
+    },
+    {
+      "id": "037",
+      "kind": "Collection",
+      "name": "037 吊り布のひだ",
+      "file_sha256": "431dc911887f86ad9d7039fdccb5a0ff3f5248b1a4df144a548956c5c6c105f6",
+      "thumbnail": {
+        "size": [
+          256,
+          192
+        ],
+        "sha256": "4db3b24e26f9eae44e86f0c35de1dcba958f9a7f320a9787d80b71f2c1300a7d"
+      },
+      "instanced_objects": 3,
+      "visible_meshes": 3,
+      "enabled_lights": 0,
+      "collection_sha256": "adb472d45342264c407e41ae352441973a308fad94b3cc86a7779021ff32a006",
+      "gallery_image_sha256": "58eb24e983b49a4125b9331eed29df1f776603217c1741e1750b1021a8692051"
+    },
+    {
+      "id": "038",
+      "kind": "Collection",
+      "name": "038 有孔ボードの工具壁",
+      "file_sha256": "973e1522b4ee844674bcacc7dd94dbfed4ce39684684ec8beae7791efef347c8",
+      "thumbnail": {
+        "size": [
+          256,
+          192
+        ],
+        "sha256": "c2d3ffdb2a799487b388cc2544129107bc390f99cc9033217d58ccff86ca64e1"
+      },
+      "instanced_objects": 82,
+      "visible_meshes": 82,
+      "enabled_lights": 0,
+      "collection_sha256": "edbf2054a7d3c43595b10169e82243c28ce08077476fac1fdf5ee23e170c559a",
+      "gallery_image_sha256": "54eb8ac9819076e238551aeffe51349e7abe61d6d47c2f21b6fc90c5b435d59d"
+    },
+    {
+      "id": "039",
+      "kind": "Collection",
+      "name": "039 市松のタイル壁",
+      "file_sha256": "2a2b91d167c08de6bfeda3baae2ab7495e0f254b2ea011d752814271b6943f42",
+      "thumbnail": {
+        "size": [
+          256,
+          192
+        ],
+        "sha256": "639168e56913cf21c6912f9effad0c2d659fff902c394036e0b94d1c8ab8b614"
+      },
+      "instanced_objects": 43,
+      "visible_meshes": 43,
+      "enabled_lights": 0,
+      "collection_sha256": "a9f197eb623d5ed73728d2bbd78b1641fbeb43180de6f111c92ae1a949b52b12",
+      "gallery_image_sha256": "7e402b3a1aa4ed8626a8750ecc8ca359ea71411a47693b574a128a85937afe14"
+    },
+    {
+      "id": "040",
+      "kind": "Collection",
+      "name": "040 洞窟状の水平層",
+      "file_sha256": "cc4806a3ee155efe35e8698e6caa060778bfd0e5480b0f7cf847d9b182b32122",
+      "thumbnail": {
+        "size": [
+          256,
+          192
+        ],
+        "sha256": "3949a48308d6ef91e3ef72e03cad980e001c94e0eb912035e797e649e8b63920"
+      },
+      "instanced_objects": 14,
+      "visible_meshes": 14,
+      "enabled_lights": 0,
+      "collection_sha256": "1fcb5595c0abe15f33ade88be372790384474b5bf25c15449dea5326a5ad0f67",
+      "gallery_image_sha256": "3aa486966660a4fd271e93ae0aab5e610d8d1e238584c9dada84779cb8569299"
+    },
+    {
+      "id": "041",
+      "kind": "Collection",
+      "name": "041 ヘアライン金属の押出材",
+      "file_sha256": "680ec88ec14e6c1229e064161211ac297f57312ce2bab21b7e434548898320c1",
+      "thumbnail": {
+        "size": [
+          256,
+          192
+        ],
+        "sha256": "627f421d023de9c3b1e38c1ccb4a8e2aacb0b870db33764927fde3912ebad75d"
+      },
+      "instanced_objects": 52,
+      "visible_meshes": 52,
+      "enabled_lights": 0,
+      "collection_sha256": "a61215a1d121ace26dc588477e5a3cd2b6a05820dc22c71bafd23016622618b5",
+      "gallery_image_sha256": "6a05828ee3d23c78bcbf38342cd85b8b0ff28f9255a32fb5a6ccbd7bf610645a"
+    },
+    {
+      "id": "042",
+      "kind": "Collection",
+      "name": "042 釉薬と高台",
+      "file_sha256": "b26b1a11390414ab6a64fbf757b2d4cbaeb391cb3d19934265dbeeb10e278913",
+      "thumbnail": {
+        "size": [
+          256,
+          192
+        ],
+        "sha256": "da6d94bab760352e85c241230e41fa017fd99482380c05374ac7321785157199"
+      },
+      "instanced_objects": 2,
+      "visible_meshes": 2,
+      "enabled_lights": 0,
+      "collection_sha256": "cd7fc4e30d53bcd8b4570eae135ef012ae56a02e93af44f55e4f35d7b196a168",
+      "gallery_image_sha256": "142de72a729c8197711050603e7f9b021e8b37d06b5f4c73711b222d203adeb9"
+    },
+    {
+      "id": "043",
+      "kind": "Collection",
+      "name": "043 コルクの圧縮粒",
+      "file_sha256": "38bb0aa3a736bcf2757b3fdc56f067b5c7ea2992c3b2189805646671b675dcba",
+      "thumbnail": {
+        "size": [
+          256,
+          192
+        ],
+        "sha256": "f13b66c77137e9ff6ade3360085661606e64caa7493f3fef04174f0726e72286"
+      },
+      "instanced_objects": 68,
+      "visible_meshes": 68,
+      "enabled_lights": 0,
+      "collection_sha256": "8b5b4f6a770024669f6c370356098962e9a9c9da0d9dbea1e4fda5f27902d9d2",
+      "gallery_image_sha256": "df95e9da660c63645b0ebe3d703a08acf062115fd932459aa5e431b1fd981a94"
+    },
+    {
+      "id": "044",
+      "kind": "Collection",
+      "name": "044 織り目のサンプル",
+      "file_sha256": "a809d125c99a949f4cb93ae10ca409fc3646d3f413f7635cf36d68ab192824e2",
+      "thumbnail": {
+        "size": [
+          256,
+          192
+        ],
+        "sha256": "c306e728bcc3196933b4b74761c3949fd72350e59d9948e1ed3ec6a98a38e101"
+      },
+      "instanced_objects": 272,
+      "visible_meshes": 272,
+      "enabled_lights": 0,
+      "collection_sha256": "48b1314dbca5a84b1f32ced33b8443e942f1944bd43268cda9513f7e4aa86a62",
+      "gallery_image_sha256": "a91fe827fa55366df2c1bbb8b70aea9159bfb78eb88b09c2a088d62cd427f656"
+    },
+    {
+      "id": "045",
+      "kind": "Collection",
+      "name": "045 リブゴムのグリップ",
+      "file_sha256": "9f6fa1c334ffcf0660ab217315b4c4e16d796b7b169e730dff50fc896f422cba",
+      "thumbnail": {
+        "size": [
+          256,
+          192
+        ],
+        "sha256": "935e810d8db7b48a4aaa6cea150451d216836d7d6bbc26f791f235b6a5e49a5c"
+      },
+      "instanced_objects": 19,
+      "visible_meshes": 19,
+      "enabled_lights": 0,
+      "collection_sha256": "39cb76b3dd6c05669ad8ca1c2feb3685a0ac5f08516a362dc89ee894f070e949",
+      "gallery_image_sha256": "adb780c6ec9306c87f56a1070fa42a2f2297da3f91185e658e5a45538c87cc76"
+    },
+    {
+      "id": "046",
+      "kind": "Collection",
+      "name": "046 木口の年輪",
+      "file_sha256": "9ed3d0fccee69dac9565a7e1c0973e20f8d730b121428260f4a07993ba548d95",
+      "thumbnail": {
+        "size": [
+          256,
+          192
+        ],
+        "sha256": "6e7e9c17a9c1c0b71a7cbb9c9fdb97f05bfb03e19b400148438bbfbebc4de0f5"
+      },
+      "instanced_objects": 10,
+      "visible_meshes": 10,
+      "enabled_lights": 0,
+      "collection_sha256": "4e9732870881163a3bc2679174d52dffa686ad3e838cc1c7247650a7ce3f83db",
+      "gallery_image_sha256": "1296b9b9b0810b1d830d57c7faaebc516daa5a48e53098e8594dac744eb4e2ca"
+    },
+    {
+      "id": "047",
+      "kind": "Collection",
+      "name": "047 打ち出し銅板",
+      "file_sha256": "46fd4019eb9affb22d57fd91ff1b794ec007cc17af95ea4a214e6e7e97e391b1",
+      "thumbnail": {
+        "size": [
+          256,
+          192
+        ],
+        "sha256": "6c1553ac2f4c9685a2e0c7df947baaafcf0554e9fc8be23d5bafb8c6086790f5"
+      },
+      "instanced_objects": 58,
+      "visible_meshes": 58,
+      "enabled_lights": 0,
+      "collection_sha256": "ad80a0cfe73bd93810fc51b4946d4b98d1f71eb4fd553f652e5624af55066707",
+      "gallery_image_sha256": "5b185c1a41a7a90607d18ae42418b7ef22685eca40b61b17b37666efac51530e"
+    },
+    {
+      "id": "048",
+      "kind": "Collection",
+      "name": "048 厚紙の蛇腹断面",
+      "file_sha256": "7b595ad142292d81695f5fc5e78877411a2eb3e7f07596843eba369540d977fc",
+      "thumbnail": {
+        "size": [
+          256,
+          192
+        ],
+        "sha256": "20c65153912eb535302e66ca6982ac1222a4fbf9621019d7a912a4cbc0180cb1"
+      },
+      "instanced_objects": 18,
+      "visible_meshes": 18,
+      "enabled_lights": 0,
+      "collection_sha256": "22e14188de62bab0ebdef4dfdc59142e4444417bc67774685d1650a0faa27df2",
+      "gallery_image_sha256": "932a7996e3673873ee0016334015b9d5318e5583050c393d418acc09b1c43f0e"
+    },
+    {
+      "id": "049",
+      "kind": "Collection",
+      "name": "049 革縁のステッチ",
+      "file_sha256": "8099752cb74921688a8b4d5eaee5c7757adb76a524173c91611eb37e8bf1e978",
+      "thumbnail": {
+        "size": [
+          256,
+          192
+        ],
+        "sha256": "8d3343fc8ab4def54faeed43526a45d59c1128f2d973249eded2adc3507a2a6f"
+      },
+      "instanced_objects": 31,
+      "visible_meshes": 31,
+      "enabled_lights": 0,
+      "collection_sha256": "cbcc9a25fb658da6939133c99e0a922799484f18993e707cc1205696a5dd110f",
+      "gallery_image_sha256": "b10e375d7757547e668b392e80b655d2cb77a9f5c9753724610010fd83c5fc91"
+    },
+    {
+      "id": "050",
+      "kind": "Collection",
+      "name": "050 骨材の研ぎ出し",
+      "file_sha256": "894a521cac754575c699cfe55e43d383947492237de61a6c40f576c49e5c5629",
+      "thumbnail": {
+        "size": [
+          256,
+          192
+        ],
+        "sha256": "e10bcbdf63b4e44567f6eef95dc60c8c562e74f0eb6d3a7f977ae0b0862a6052"
+      },
+      "instanced_objects": 121,
+      "visible_meshes": 121,
+      "enabled_lights": 0,
+      "collection_sha256": "e788e96ac428cb265b9c6d3b0bc09a73249b37af87be2c1f9262a99c418d58d6",
+      "gallery_image_sha256": "806cae0771aa97cfd6a9cb98f280b748c60b704d64c44bc5df898cb1625750e7"
+    },
+    {
+      "id": "051",
+      "kind": "Collection",
+      "name": "051 金継ぎの浅鉢",
+      "file_sha256": "32d8c68292e911421fd1e6bdbe801faf37241933166077e7c3838b43cbbf7ae4",
+      "thumbnail": {
+        "size": [
+          256,
+          202
+        ],
+        "sha256": "ad465654d27b87bd19375dc86d14a9210420ab9fcc12a11c5dbf86c96d6a6d22"
+      },
+      "instanced_objects": 9,
+      "visible_meshes": 9,
+      "enabled_lights": 0,
+      "collection_sha256": "a1295e020bbbb289932c6a5001d93f0467692b5084e9ecdb3d7c5e6eca44542d",
+      "gallery_image_sha256": "f0fad4ca7aceb3d04809f2731463faa265181f501fca02b07aa17c368c7b9e18"
+    },
+    {
+      "id": "052",
+      "kind": "Collection",
+      "name": "052 狐の面",
+      "file_sha256": "ee1ab30a3a13fedcec49834fc6c61169ea19aa041ff57fdc8b3524cddebba7d6",
+      "thumbnail": {
+        "size": [
+          256,
+          202
+        ],
+        "sha256": "58479a32136b853c511c19a485ff38de82ada09101a5ca77780a8fd7ed0b54a0"
+      },
+      "instanced_objects": 20,
+      "visible_meshes": 20,
+      "enabled_lights": 0,
+      "collection_sha256": "cb14d46268537ec94cfa33ca99d81f11a2af2ada23c4923fd5bb06cbbceb0502",
+      "gallery_image_sha256": "73be21021ac9c00bacbd714d7294d488279cd9386caea6a020c01b87a478f6e3"
+    },
+    {
+      "id": "053",
+      "kind": "Collection",
+      "name": "053 いわしの缶詰",
+      "file_sha256": "9b6a8401a8bf9263f91e048554625596d9c04ed27bf20fec0bfeccca652c3a87",
+      "thumbnail": {
+        "size": [
+          256,
+          202
+        ],
+        "sha256": "efb1ef9e1758629f405bbb9a56d462a7360c3d47a7233c2f0eb587f7d5a517ce"
+      },
+      "instanced_objects": 36,
+      "visible_meshes": 36,
+      "enabled_lights": 0,
+      "collection_sha256": "1891b0b5002fc5a4df6c50f4ba40a0593e9c26ba4f8ff14f02ac8372714f3817",
+      "gallery_image_sha256": "25a3b4ad111079d5209efb3eefee0406b415c6d4289f85d6be866f8a74055c77"
+    },
+    {
+      "id": "054",
+      "kind": "Collection",
+      "name": "054 琺瑯のポット",
+      "file_sha256": "b4b77cd1eee375c5953e7b7ae50c407b8593403a93ff47235a39069f224660d5",
+      "thumbnail": {
+        "size": [
+          256,
+          202
+        ],
+        "sha256": "c55b1c086a8f7f759dea9aa762fdca7c9f5f4e9eb38211d05d9c412cad8b647c"
+      },
+      "instanced_objects": 10,
+      "visible_meshes": 10,
+      "enabled_lights": 0,
+      "collection_sha256": "fb0415bd261210bacbf520fe8e240a819b7292652848aa1fc4ef51519adff4bb",
+      "gallery_image_sha256": "392cd05dd95ac322435957a1cb1cb8a02785f33e883076ab54d9e53db74a894e"
+    },
+    {
+      "id": "055",
+      "kind": "Collection",
+      "name": "055 木柄の角印",
+      "file_sha256": "9615006eb62e1ed22bc675cc9698070dbf2f42ac072f60f10f3d1992f2aab265",
+      "thumbnail": {
+        "size": [
+          256,
+          202
+        ],
+        "sha256": "87a526f727878513fb8e7e3daced39aeb50c5e22f7d69e95dc733bda48ffcb68"
+      },
+      "instanced_objects": 8,
+      "visible_meshes": 8,
+      "enabled_lights": 0,
+      "collection_sha256": "14eb84249b0873a2ba190cf9dde04740a39c45ea164cd59c6e8395a717b83d14",
+      "gallery_image_sha256": "770ce8bf0aced5651a42143cdc46d5d462734e263db0f42c9f6b7d3790650a91"
+    },
+    {
+      "id": "056",
+      "kind": "Collection",
+      "name": "056 重ね庇の行灯",
+      "file_sha256": "79fdd7c852ffe539abbd694dabf9abb73103a5cd3bd79360a332db1df481a757",
+      "thumbnail": {
+        "size": [
+          256,
+          202
+        ],
+        "sha256": "10ee9881b666da5e2d9d116d797012e18a676e2e7317d3d9570b94b7b0e8fa2a"
+      },
+      "instanced_objects": 19,
+      "visible_meshes": 19,
+      "enabled_lights": 0,
+      "collection_sha256": "617090dda33f4517b6915df41ffa252b826f76b4705a7aaba0a81c11ba909cea",
+      "gallery_image_sha256": "ed22589f3a465194bb54d8daba186a1db5b55fe97b67ceeccedca5da5a7a5778"
+    },
+    {
+      "id": "057",
+      "kind": "Collection",
+      "name": "057 折り扇",
+      "file_sha256": "140797b969ef97ff2d55d31f94436543085315081296701369c3851480390423",
+      "thumbnail": {
+        "size": [
+          256,
+          202
+        ],
+        "sha256": "4eb395996de10b4579e3fbab5dbaba57c0ea859dfe0f4fc723fc1f9a3f46e351"
+      },
+      "instanced_objects": 34,
+      "visible_meshes": 34,
+      "enabled_lights": 0,
+      "collection_sha256": "dae062cc461829bccba8e936a592ff7b31f7da9c03ac9c5aa06fc5b93d1c8a83",
+      "gallery_image_sha256": "f12788880b9dd77766e7427353f7f1ce8beb980244a51e24595a19f313591191"
+    },
+    {
+      "id": "058",
+      "kind": "Collection",
+      "name": "058 山印のマッチ箱",
+      "file_sha256": "1b1d59ca286b295364b3db52e8064e54f166aa2db1a27c95a737869dbdc989d3",
+      "thumbnail": {
+        "size": [
+          256,
+          202
+        ],
+        "sha256": "e63c24b5e9c72989c682ed6a5cefd78d0d4e5ab5fff2da21ed7e02b3aa314214"
+      },
+      "instanced_objects": 16,
+      "visible_meshes": 16,
+      "enabled_lights": 0,
+      "collection_sha256": "b7a73e835283b01a3283ba02ffc0691c021113e1bea4f61718a1cd85ac09d3c7",
+      "gallery_image_sha256": "7b4a1073d2456e915115784b00eb1c04b6d6e9303b3b28ecd803f72b364bf8d6"
+    },
+    {
+      "id": "059",
+      "kind": "Collection",
+      "name": "059 虎柄の土鈴",
+      "file_sha256": "6991dfd82cedeb180c69a901cf230de8e2dd9b56be4a4857ca60cd9d4f50a9e2",
+      "thumbnail": {
+        "size": [
+          256,
+          202
+        ],
+        "sha256": "df842a30f3c4d1e9adefc3dd393b2892349d1e2f53cdfa2da330dbe68f99fa48"
+      },
+      "instanced_objects": 19,
+      "visible_meshes": 19,
+      "enabled_lights": 0,
+      "collection_sha256": "3fcbdfb43e73bd4cbce9ef8ba2bf56516b2e6ea7406740914861a0bfd060834b",
+      "gallery_image_sha256": "4e2c11370b17f74c911b3946ef9ee641c38ba450cc5479b08035ee8d95eab785"
+    },
+    {
+      "id": "060",
+      "kind": "Collection",
+      "name": "060 山折りの牛乳パック",
+      "file_sha256": "e17f73cd3fa3c8f4de4566a618b8113849bbd3911ddc4166e5e97455c0fa3a77",
+      "thumbnail": {
+        "size": [
+          256,
+          202
+        ],
+        "sha256": "1df8f644170cf56e76d6f5c7a314c457b5f0a32b2d867da86c86ebac84b273c7"
+      },
+      "instanced_objects": 7,
+      "visible_meshes": 7,
+      "enabled_lights": 0,
+      "collection_sha256": "c433c009061bbe4d93ed61f38ad33f502ae8584fdc1e5a4e755aa5fc57aff5df",
+      "gallery_image_sha256": "3795b6ded78836b24d5be9d217ca84073ec3093f2334dde8affc0adcc134d400"
+    },
+    {
+      "id": "061",
+      "kind": "Collection",
+      "name": "061 切り紙の砕け波",
+      "file_sha256": "4fb349055e60a3a2c78216ac21a3056798eb21e5c4f40e4195ee4bd75218b7d0",
+      "thumbnail": {
+        "size": [
+          256,
+          202
+        ],
+        "sha256": "b659285f3b04dba3a2b58452e20470b9e68982f57687408f18c58ddb16da5780"
+      },
+      "instanced_objects": 4,
+      "visible_meshes": 4,
+      "enabled_lights": 0,
+      "collection_sha256": "c447cc755d282ab4eba26b9f6c71b4af3056b89a78dd280add4bf87da97060f3",
+      "gallery_image_sha256": "51d9f0ec39a7bdfa606feee39188c1290f3714c53b26e330cd3da0f06e1936b1"
+    },
+    {
+      "id": "062",
+      "kind": "Collection",
+      "name": "062 レバー式改札鋏",
+      "file_sha256": "a7d46be6e3910834365bc20265d42d1cad6d929a56cc5abae891555b2c1ac060",
+      "thumbnail": {
+        "size": [
+          256,
+          202
+        ],
+        "sha256": "f6bd7d4d616fc653a9dd08e1c1b661a66c593afca26be5d4f7f9bbfd3bd8ca9e"
+      },
+      "instanced_objects": 6,
+      "visible_meshes": 6,
+      "enabled_lights": 0,
+      "collection_sha256": "2fdd4a0acbf6dfe85d05e1e2d9e0c6996b0ef8d1d5e7e7cc26680d3d36887b25",
+      "gallery_image_sha256": "1c6d8718ed317546e0596643a95cbe2cde7ae63203a1373fed4de7bb2ae5b20b"
+    },
+    {
+      "id": "063",
+      "kind": "Collection",
+      "name": "063 烏賊の凧",
+      "file_sha256": "ade5b866428640f33c18b943e760af604aacd01354cf95ca8b463217ec32c0fc",
+      "thumbnail": {
+        "size": [
+          256,
+          202
+        ],
+        "sha256": "475af4c7ba3aaf51674d8f083f49d07bcedb04e56fd970770e4190a7fada0117"
+      },
+      "instanced_objects": 21,
+      "visible_meshes": 21,
+      "enabled_lights": 0,
+      "collection_sha256": "62e8893ed1be21b83159d74e748d9c0f549e46a1479c31a3be28451380ff68e4",
+      "gallery_image_sha256": "61b48f255f7aeb4261d3afb98af4e4a8083ef2ce6790196d2747cd7788417712"
+    },
+    {
+      "id": "064",
+      "kind": "Collection",
+      "name": "064 柑橘の輪切り皿",
+      "file_sha256": "791e51ad7daaca269141678c54500765d46935e04cd0a43cb4bc8a22a238a008",
+      "thumbnail": {
+        "size": [
+          256,
+          202
+        ],
+        "sha256": "98366f0c3af18d66e3c1601e5e1b12eaa1b36db7a66cd56bb06c004505c732a0"
+      },
+      "instanced_objects": 25,
+      "visible_meshes": 25,
+      "enabled_lights": 0,
+      "collection_sha256": "1709b76efe203772c53e62fb1be568116cd38cca0390aba031a7adc93c594bfe",
+      "gallery_image_sha256": "564dc2bc7127c2cb1dc03dcc667901c4d3388375f474fc2927345b112d2f45d9"
+    },
+    {
+      "id": "065",
+      "kind": "Collection",
+      "name": "065 山並みの書き割り",
+      "file_sha256": "acb6fc3211ab927ce86f8224d225c7a94ea1fc029a64cc029260a79dc2a55f63",
+      "thumbnail": {
+        "size": [
+          256,
+          202
+        ],
+        "sha256": "b47e6d9eb04d72614791aae71300f161a89e58ff5498830034f85f05a16f686a"
+      },
+      "instanced_objects": 5,
+      "visible_meshes": 5,
+      "enabled_lights": 0,
+      "collection_sha256": "fba00e2ab4f9204d10a814f25b37424deb32627ffbdf03b18feffffbcf93aca4",
+      "gallery_image_sha256": "d12c4a0d65eedad7ba1bf63844d22bbf585530e5884b9662aa38c4a1161915be"
+    },
+    {
+      "id": "066",
+      "kind": "Collection",
+      "name": "066 燕の刺繡ワッペン",
+      "file_sha256": "99c7c0a8c49d8adf2bcd983a963e5d8bbd6c6c9dcb5eadc4a24c4345eca827ae",
+      "thumbnail": {
+        "size": [
+          256,
+          202
+        ],
+        "sha256": "81fdffc6e45bd829d7efeace720314fa3d03e61c0105889ef523cb075012d29b"
+      },
+      "instanced_objects": 22,
+      "visible_meshes": 22,
+      "enabled_lights": 0,
+      "collection_sha256": "2cf8c5f061c82580eff2d692a085d5744aac22c5e4228fa05813cec50fcd3c95",
+      "gallery_image_sha256": "10b2005268e5a37b94fe60b469cb56cc1ebdc76625b58dbcbcd16ca58019f5df"
+    },
+    {
+      "id": "067",
+      "kind": "Collection",
+      "name": "067 紙の風車",
+      "file_sha256": "51eb380bd688bd7678cc92ad18f7fdc84bcab47d3992f16b064f258182763ff6",
+      "thumbnail": {
+        "size": [
+          256,
+          202
+        ],
+        "sha256": "a1d02f822c05b089293687005214a78ab8ed7cafdebf6905dba7202885a19670"
+      },
+      "instanced_objects": 8,
+      "visible_meshes": 7,
+      "enabled_lights": 0,
+      "collection_sha256": "38a8da6428b9177e6da7e87ec0cd2b58630d7aba7083c118d5eaa0801d790075",
+      "gallery_image_sha256": "9f136e7c0e2951d72b60df83410950bc0cc70bc0f73eed202b2ceb5b6fe36633"
+    },
+    {
+      "id": "068",
+      "kind": "Collection",
+      "name": "068 順送りドミノ",
+      "file_sha256": "e84266005f397acd6b055c6e13cb49b4f889208a0fa6f1ede3527d82f5d0cf49",
+      "thumbnail": {
+        "size": [
+          256,
+          202
+        ],
+        "sha256": "8218c295a4af0f362690cee2c0c2513cb945c36d788fb2848f4914ad2b76b560"
+      },
+      "instanced_objects": 24,
+      "visible_meshes": 18,
+      "enabled_lights": 0,
+      "collection_sha256": "b5b7bf5693e84169fc08e6dcfbaf7c2f1a4b40b078e5706a5528ebdb5398c89a",
+      "gallery_image_sha256": "934f93e598d41f1f2e88a0f08a41327eb3543bbe2dd2a867601b45ff3416ea39"
+    },
+    {
+      "id": "069",
+      "kind": "Collection",
+      "name": "069 振り子の位相列",
+      "file_sha256": "598bb98558ca465867532b69ab877a0a00da814396c90caa085228e9f10fbcdf",
+      "thumbnail": {
+        "size": [
+          256,
+          202
+        ],
+        "sha256": "bf5e558ad4693b9f268d9d9a55ca8e77b8aff5b9d3bdcf6e313fbc9a08c568a1"
+      },
+      "instanced_objects": 17,
+      "visible_meshes": 12,
+      "enabled_lights": 0,
+      "collection_sha256": "00ea5c5d6f4a7d3303c50abc943bed82ed2f26f3e5c850323337998e6b5ccf8b",
+      "gallery_image_sha256": "915a16ad0fe40c15f9e46cc7506de6e935b544431083801bbdb843851b372e2a"
+    },
+    {
+      "id": "070",
+      "kind": "Collection",
+      "name": "070 絞り羽根の開閉",
+      "file_sha256": "dccd8b6cdba60def4045d7862e6534739ff04964c031daaf642211bfc8f1cb4a",
+      "thumbnail": {
+        "size": [
+          256,
+          202
+        ],
+        "sha256": "26d6297598c3c9c5a4b86e70fb4b14bf9fb5643ef9b099bd7af17e719e2aae15"
+      },
+      "instanced_objects": 17,
+      "visible_meshes": 9,
+      "enabled_lights": 0,
+      "collection_sha256": "7c47ffd4fd12f75ea809630e795cf9e601264b90e20f2a7f79054b9c32efbb40",
+      "gallery_image_sha256": "c38fa612c26f7f1e88a598f909652fbf7deb552a6ed35436fa29afcf1a6e5971"
+    },
+    {
+      "id": "071",
+      "kind": "Collection",
+      "name": "071 縦ブラインドの反転",
+      "file_sha256": "d8caed0c90758d18b171d7eccfbb3e179d3f1a09526287060a9eabc38cca4f28",
+      "thumbnail": {
+        "size": [
+          256,
+          202
+        ],
+        "sha256": "72c6b2441c7d97363f6f299fd31573c50c6120150014f1d293ce23e67537157e"
+      },
+      "instanced_objects": 11,
+      "visible_meshes": 11,
+      "enabled_lights": 0,
+      "collection_sha256": "9f9c8c273fd1b49b81a2a0cb49c2a949d1e52c936149d236afb564b31bfdb791",
+      "gallery_image_sha256": "5491421904e302372ef72334941c9698b15e769c54201a7074126cfedcb55cde"
+    },
+    {
+      "id": "072",
+      "kind": "Collection",
+      "name": "072 釣り合いの余振",
+      "file_sha256": "63938c333faa0465fdba7f544503d6294c28f532da1287e4065b90497f0025be",
+      "thumbnail": {
+        "size": [
+          256,
+          202
+        ],
+        "sha256": "1b72988cfe20d181d7cebbfac8903ebd70df4dbdbbacd9688f1f9d7a312f0d8f"
+      },
+      "instanced_objects": 9,
+      "visible_meshes": 8,
+      "enabled_lights": 0,
+      "collection_sha256": "0eac099b70449730f397304a8da7568d71a7711d0715ce36717bf647843c2423",
+      "gallery_image_sha256": "5463ee84a2714830ed194db6e4c86b4cffc6b51d5330dc0864e1dd37fac124f1"
+    },
+    {
+      "id": "073",
+      "kind": "Collection",
+      "name": "073 両開きの緞帳",
+      "file_sha256": "ee1ea86e0e627c776c6b6050947a06fb25903d4f66fd9e847d06893a95398346",
+      "thumbnail": {
+        "size": [
+          256,
+          202
+        ],
+        "sha256": "59e103ed8288793c3436a825d734f6ffffe3a5f9d1e136b902e3b9c387f76834"
+      },
+      "instanced_objects": 13,
+      "visible_meshes": 13,
+      "enabled_lights": 0,
+      "collection_sha256": "7bc0c3f0ef22b9cff41e6e179fc51048905d886561cb9695f00c6cf6ea54a8e4",
+      "gallery_image_sha256": "be0faa6af04a90f6d765f43127d5f7e61a42ef5f300cd50709e2563ee482caed"
+    },
+    {
+      "id": "074",
+      "kind": "Collection",
+      "name": "074 小さな回転木馬",
+      "file_sha256": "bd270db91886aac781a1fa4230fe32e6ced6edc95c129328e08284b67c741305",
+      "thumbnail": {
+        "size": [
+          256,
+          202
+        ],
+        "sha256": "135f551229ed296890a207443bddc7205d3c61abd0bb249c1860ce4ce8633e2b"
+      },
+      "instanced_objects": 14,
+      "visible_meshes": 13,
+      "enabled_lights": 0,
+      "collection_sha256": "a17c06f4f5e02f66ef0f346e5050007c610d065e5a918f2aee878a67263b816a",
+      "gallery_image_sha256": "bc8d9df48407c84d4f4b225633450bba9322685a27061d72c4e3bce8a6c06b8e"
+    },
+    {
+      "id": "075",
+      "kind": "Collection",
+      "name": "075 木箱のメトロノーム",
+      "file_sha256": "b54daa196afb2dc5f3a807e6bd790074993e3cada7f4d84da55d9a679e903bcf",
+      "thumbnail": {
+        "size": [
+          256,
+          202
+        ],
+        "sha256": "ce24e0c667a5ad13541f9e2f452091fc840a2443976b86d0cb7c4fb315bc0028"
+      },
+      "instanced_objects": 5,
+      "visible_meshes": 4,
+      "enabled_lights": 0,
+      "collection_sha256": "bc43fd625882194fc87f96afb8d737a7061f9110663eabfed2f4b086dea8b7d3",
+      "gallery_image_sha256": "97c7f4cd64353444289d66ab59e0d0be5ac87633721c443e68b6b94c8dfcdf9f"
+    },
+    {
+      "id": "076",
+      "kind": "Collection",
+      "name": "076 荷物を送るローラー",
+      "file_sha256": "27ec64479f0a278591d9875ccd3ca35828d4e13112e4e2873f378a03feb2cb4c",
+      "thumbnail": {
+        "size": [
+          256,
+          202
+        ],
+        "sha256": "f1d6c20c804fedb87534a7555cad125c3d754912c57db41015e696b006b2722e"
+      },
+      "instanced_objects": 12,
+      "visible_meshes": 12,
+      "enabled_lights": 0,
+      "collection_sha256": "703b4e19936a43f784de891394f13e217d67a067fdd9f63d189a26ed12a5ce8a",
+      "gallery_image_sha256": "acd776fcd25a79978fda30402d2b2105314233503c2b1b15fefd111d40fd5a37"
+    },
+    {
+      "id": "077",
+      "kind": "Collection",
+      "name": "077 針で送る時間",
+      "file_sha256": "cecf410c6c41f52e7529c400dc1f3bea62d88ac7f5b58c799820fa38c876c645",
+      "thumbnail": {
+        "size": [
+          256,
+          202
+        ],
+        "sha256": "1646893d3df02f7838607ff9b373aabc4ac65d3adab1481128802245e5f6f0e8"
+      },
+      "instanced_objects": 30,
+      "visible_meshes": 28,
+      "enabled_lights": 0,
+      "collection_sha256": "ea241d2b2aca79d50d53a7e2beae8adbeefe92fa958925e5e68827f17e32180f",
+      "gallery_image_sha256": "307dbce1ebe03864ee1633279e4f9204c6d4e7485dd3551b8c586f3566e64d57"
+    },
+    {
+      "id": "078",
+      "kind": "Collection",
+      "name": "078 巡回灯の光点",
+      "file_sha256": "3cbcf330cf330fcb5c44a516adda09ce09a72a81bcf0afda1b199b8df8b3fe21",
+      "thumbnail": {
+        "size": [
+          256,
+          202
+        ],
+        "sha256": "41bccc4205d052d565b07746f5448bf84da693e3177f052b29a2f8d794a7a5c1"
+      },
+      "instanced_objects": 11,
+      "visible_meshes": 11,
+      "enabled_lights": 0,
+      "collection_sha256": "68d24fe7fe32aad5f549218a97c405f1236d3b189ff443886a9006aa09008c7e",
+      "gallery_image_sha256": "d7f68d4db0dbc50b8a3b2f701aa0ba6396374cb43702d5e3936c3ea88e94d27b"
+    },
+    {
+      "id": "079",
+      "kind": "Collection",
+      "name": "079 ページを繰る束",
+      "file_sha256": "8d85ee81f02f9e4e4b7860a80428e988849d366d7ece83e85de7e787b0bf99dc",
+      "thumbnail": {
+        "size": [
+          256,
+          202
+        ],
+        "sha256": "2c4ee282c2179e84f4a4b0201058406f9925a05507651138187c450284128971"
+      },
+      "instanced_objects": 14,
+      "visible_meshes": 8,
+      "enabled_lights": 0,
+      "collection_sha256": "3e6d576c6cec80d751a8cce0ce8fdf21789056a4447428d4498c4176d432c154",
+      "gallery_image_sha256": "4d4715b9b338ca8a74f80d6869a165d897aed1c9c9f59ce2ac8f61fdbe88bfb4"
+    },
+    {
+      "id": "080",
+      "kind": "Collection",
+      "name": "080 ばねの押し戻し",
+      "file_sha256": "6e727d709775e6f3c762e562e131d53b859cec06c9c7b4048848903c778e53be",
+      "thumbnail": {
+        "size": [
+          256,
+          202
+        ],
+        "sha256": "7e14380a67ba7c1c9356d113d23d8971634c7a14dbb8ff3a105e9c49ffe01d2d"
+      },
+      "instanced_objects": 4,
+      "visible_meshes": 4,
+      "enabled_lights": 0,
+      "collection_sha256": "e2ed5ed07b39f821ca1fcec94fd9dbe88a401d5733910568300a42afef9df583",
+      "gallery_image_sha256": "c573572a9c2d52521df64ed5a5daee84d9ca99336b4a562935f32a739013b967"
+    },
+    {
+      "id": "081",
+      "kind": "Collection",
+      "name": "081 フィルムリール",
+      "file_sha256": "ba064a0eb7922d62bf8a9368c4e9a4dff17cb2da41f7205d42f6cdd8ca88e749",
+      "thumbnail": {
+        "size": [
+          256,
+          202
+        ],
+        "sha256": "808f09d8003266e32e36dd49480dad3bdc9ca1dccd9cb3f878400de57391c170"
+      },
+      "instanced_objects": 11,
+      "visible_meshes": 10,
+      "enabled_lights": 0,
+      "collection_sha256": "b183f209f36c354416b79a978ed9d9984929b783a4a6eb1de2424868a7b1dd65",
+      "gallery_image_sha256": "feb342e61a7ba31e7e47330e80d9eb956fd27c529650dff52e6d482c501a8174"
+    },
+    {
+      "id": "082",
+      "kind": "Collection",
+      "name": "082 跳ね玉のリズム",
+      "file_sha256": "581dccfa1235abce26a62b85d74a567a7e9b178b6761672aadb2fc88fa06bea2",
+      "thumbnail": {
+        "size": [
+          256,
+          202
+        ],
+        "sha256": "d19faefc826d4a0cb10e67359dbc544720b3c4439b9b17ba64e68e07d848ff33"
+      },
+      "instanced_objects": 13,
+      "visible_meshes": 13,
+      "enabled_lights": 0,
+      "collection_sha256": "33eb7dc6d2e586a91bbda6f4ed464571c8df860e90465d36afd5828eb86d2604",
+      "gallery_image_sha256": "ca025972cf52ba50f8c1bd15dd86c2a469603fbde4c40164b096402308e88b82"
+    },
+    {
+      "id": "083",
+      "kind": "Collection",
+      "name": "083 竹籠の魚籠",
+      "file_sha256": "93ec3a20775b68dadf0fdf8a28b2aa309db60d31754dadfab3e1f9cb2d174125",
+      "thumbnail": {
+        "size": [
+          256,
+          202
+        ],
+        "sha256": "5e07e766af9d254b4ad987d22bd78b2e0febd73df3edb7f229faecac46a9b8ba"
+      },
+      "instanced_objects": 2,
+      "visible_meshes": 2,
+      "enabled_lights": 0,
+      "collection_sha256": "75031dd3df6a47f259b8d6ff66e51754851ca70fe693b9e627b76ddac56f2cb9",
+      "gallery_image_sha256": "4ae7e8d5981cca357b2b4be3a14fb0db42bcc62d786e113139d54d1af14123b2"
+    },
+    {
+      "id": "084",
+      "kind": "Collection",
+      "name": "084 等高線の島",
+      "file_sha256": "b983d4c7272836c0081b437011e982dd226b7ec31cf47cfae3aefef9a7a1789a",
+      "thumbnail": {
+        "size": [
+          256,
+          202
+        ],
+        "sha256": "440bb72eddfe6e49ca907892a0af9c0f9136bcfd57a2d6607e0c56a66bfd25b4"
+      },
+      "instanced_objects": 2,
+      "visible_meshes": 2,
+      "enabled_lights": 0,
+      "collection_sha256": "6a20aae23d6a48a5578731db34294bc51f1c3ac47540b1b4f57a54346f8a990b",
+      "gallery_image_sha256": "b2db6e76fd70da82e529995ee1ccea643a5e6b1b8f936da5c7476af4540abb0d"
+    },
+    {
+      "id": "085",
+      "kind": "Collection",
+      "name": "085 編み込みコード",
+      "file_sha256": "233e3c503863ff862a822377e56c8fbe2b4ad62edf8ac4d049463cb04fa29b80",
+      "thumbnail": {
+        "size": [
+          256,
+          202
+        ],
+        "sha256": "560d0da9ff8de0954a2c02ca12096bbe69e70cf28a3662c045c9fce23ad5032e"
+      },
+      "instanced_objects": 4,
+      "visible_meshes": 4,
+      "enabled_lights": 0,
+      "collection_sha256": "8ed598a5fe7c427e484b4fc8c10379dff798f24c05dd6646dd6e995127143e3e",
+      "gallery_image_sha256": "2d5ef82331a9ed4c2b687e563dc86b340042a5d0f792dabba07b87d979342f81"
+    },
+    {
+      "id": "086",
+      "kind": "Collection",
+      "name": "086 温室の骨組み",
+      "file_sha256": "72af54eb59300ce7e0ef2069cc7f80a23677454349bc07d17e49911667ff4abf",
+      "thumbnail": {
+        "size": [
+          256,
+          202
+        ],
+        "sha256": "01739946fb02fa4f8b6c1ab83046133e0f028975de8350852aa771bf191c82ea"
+      },
+      "instanced_objects": 2,
+      "visible_meshes": 2,
+      "enabled_lights": 0,
+      "collection_sha256": "100dfed4ba3286d73e3cd9ffcec5e633dcebc5f0d1b8d947c38e4e744ee16c4a",
+      "gallery_image_sha256": "3cb123e01be1c2faba4cc36314df8c7c87339dcc1ac012ccf717b8a2f404e2e5"
+    },
+    {
+      "id": "087",
+      "kind": "Collection",
+      "name": "087 枝分かれ珊瑚",
+      "file_sha256": "c816f8b091c13d96c323366af5f3992c2eed6df705023901cc95fbbf751275ea",
+      "thumbnail": {
+        "size": [
+          256,
+          202
+        ],
+        "sha256": "f09633e3be8f07b285b6764f267705c4f8f3d81570219d8fc4921d98d28a0817"
+      },
+      "instanced_objects": 18,
+      "visible_meshes": 18,
+      "enabled_lights": 0,
+      "collection_sha256": "a75329fe6e30afb4024d0781c6bcdaf12d3dae23e318fc9865af42af8fa064be",
+      "gallery_image_sha256": "6fc1d5ad6f1a9f9451e256075363f98aa3ea84e953d55c944e628fb4b93ca243"
+    },
+    {
+      "id": "088",
+      "kind": "Collection",
+      "name": "088 捻り骨の気球",
+      "file_sha256": "9e57630d52f827c7ec7929ef6cf8df5cd8e458911596bd3aad9fc6d59f65ca18",
+      "thumbnail": {
+        "size": [
+          256,
+          202
+        ],
+        "sha256": "fd9391abae46e1f947ff48cb1ed2f20008a93447295956e7d03a46a41c270421"
+      },
+      "instanced_objects": 3,
+      "visible_meshes": 3,
+      "enabled_lights": 0,
+      "collection_sha256": "fef2d7d8883823a3120e742e308a71b956fec4bab9bee957cecbcfafca9838e0",
+      "gallery_image_sha256": "f005d70c6018e82a65e1b2390898b418273511143b51d2d1914042c273d5a44b"
+    },
+    {
+      "id": "089",
+      "kind": "Collection",
+      "name": "089 螺旋階段の踏板",
+      "file_sha256": "5d2bc3e1b20c142e4c8955789649f7b527ae342c0968bb49bc6633835c15203f",
+      "thumbnail": {
+        "size": [
+          256,
+          202
+        ],
+        "sha256": "e83ffb998d5d2a35e95c78ca979a395612442d3e850c113648f54c52c5f0d9b4"
+      },
+      "instanced_objects": 19,
+      "visible_meshes": 18,
+      "enabled_lights": 0,
+      "collection_sha256": "1c90239447a968f41b872da861ff282e55d63a27b13a4244ed2922a681fe49e7",
+      "gallery_image_sha256": "9d13bf7a253ccca65a7bf090bf5c06302521cf310c900de206beb70c4f1d8c59"
+    },
+    {
+      "id": "090",
+      "kind": "Collection",
+      "name": "090 卓上木琴",
+      "file_sha256": "288803888d1cc5f3092fc7f40f2a728405d7e7fadfdd7fdd16cc46ad465e9955",
+      "thumbnail": {
+        "size": [
+          256,
+          202
+        ],
+        "sha256": "b8447effc7ed8666513ecf1f3d0c0a642119a1b1fb90fe7022d3d88a31e3987e"
+      },
+      "instanced_objects": 22,
+      "visible_meshes": 21,
+      "enabled_lights": 0,
+      "collection_sha256": "acaadf4a3bfda4ea5601f1dc594dc012e8350ac2bbcd9c1b8949e132ad6d8be7",
+      "gallery_image_sha256": "b52c2ab17723c3e38debee4fb6cf84a4a7bfa4e34854725d61fa293f2e551f89"
+    },
+    {
+      "id": "091",
+      "kind": "Collection",
+      "name": "091 柱状の岩群",
+      "file_sha256": "9033fa535efdcad2932d2823b68ab843ef94bfce193fd47b9ab45e10daf5fe2e",
+      "thumbnail": {
+        "size": [
+          256,
+          202
+        ],
+        "sha256": "c20c4467c69e3f2b147456bc34f0d9589229f77e90fa88ac79af18249c293e92"
+      },
+      "instanced_objects": 13,
+      "visible_meshes": 12,
+      "enabled_lights": 0,
+      "collection_sha256": "dd47d006084d398d0132688e85d839a0f5df6a1d58d9bb1e409f60208be7c8ee",
+      "gallery_image_sha256": "232fb2c051670e62658638130634c36a6ae9f07ef310aa2121c1a49e2092af18"
+    },
+    {
+      "id": "092",
+      "kind": "Collection",
+      "name": "092 螺旋状の種盤",
+      "file_sha256": "d5425c45f24f5fdd44bdbcfff5b16de896dc4cf555c54a51829017eac1bca452",
+      "thumbnail": {
+        "size": [
+          256,
+          202
+        ],
+        "sha256": "6e9bffd82bdc95ca3d28890a7f51a887199e46c01ed57a040e52c00b024d4ac1"
+      },
+      "instanced_objects": 77,
+      "visible_meshes": 76,
+      "enabled_lights": 0,
+      "collection_sha256": "4d6125d4461feaa3778f224a573a3d3d0944e7c6be02a1d918fa023743a43319",
+      "gallery_image_sha256": "61b8a8292d14d5b2f05290fb85ea79325ee679065ce1c77c5ddc7102502bde95"
+    },
+    {
+      "id": "093",
+      "kind": "Collection",
+      "name": "093 要石のアーチ",
+      "file_sha256": "c2e5326b65b6979b6445a828563e2163d65d48d3f9ca86959b97738a8b28179f",
+      "thumbnail": {
+        "size": [
+          256,
+          202
+        ],
+        "sha256": "cba5a1320464d38955efc2cf7334a4fdac7dee5aa8afabf6d823573b27a96f94"
+      },
+      "instanced_objects": 15,
+      "visible_meshes": 14,
+      "enabled_lights": 0,
+      "collection_sha256": "11d72a78c74c7470d8acd84958237314744c0100d264bb88f19e79df6d293f07",
+      "gallery_image_sha256": "0618c86212063a31555170421d09d30c548594666392b37230b7caf762c3767e"
+    },
+    {
+      "id": "094",
+      "kind": "Collection",
+      "name": "094 束見本の扇開き",
+      "file_sha256": "61a0b0d5527897db53f1bace04fc1c62ed0aae711b4715b49fabcc2499ac3025",
+      "thumbnail": {
+        "size": [
+          256,
+          202
+        ],
+        "sha256": "c7cd117fecda56233db7fb338dccca954e03dfd2016be0f23c3297e89d1c5ac5"
+      },
+      "instanced_objects": 13,
+      "visible_meshes": 12,
+      "enabled_lights": 0,
+      "collection_sha256": "fa266fe1e6fc6e597f8e3d131c529f094b31a669a4183676f6cbd6150952bb39",
+      "gallery_image_sha256": "58485e840f2d3af62d64debab9ac776e4d5525c400a1857537784c4fb66168b1"
+    },
+    {
+      "id": "095",
+      "kind": "Collection",
+      "name": "095 縦襞の花器",
+      "file_sha256": "e38a204488ae2072abb5f451d6a89867d956f7c4aabeb4b7e123df461319dbd0",
+      "thumbnail": {
+        "size": [
+          256,
+          202
+        ],
+        "sha256": "30f23f3b2d080a1c3912678bb739d6cbb04d2f73b38214c52ab2890b9752fa21"
+      },
+      "instanced_objects": 3,
+      "visible_meshes": 3,
+      "enabled_lights": 0,
+      "collection_sha256": "046f9f7c3ef55b49577c6ec8a6d5b6bf70ba1027a650fbfb6da01dafba503bde",
+      "gallery_image_sha256": "9d7bb978da73bc08c7169a1777c74c7478432fb7d750f614f8daf3ad2cb96370"
+    },
+    {
+      "id": "096",
+      "kind": "Collection",
+      "name": "096 放射肋の貝殻",
+      "file_sha256": "702571420af85be30e39db4aa6acf72c48206171521e97530782a1bc4ebbce33",
+      "thumbnail": {
+        "size": [
+          256,
+          202
+        ],
+        "sha256": "fbb089eb8bbabc36d084056deded982f314bfedf32cb3fc32b39e6c26b9a7bab"
+      },
+      "instanced_objects": 1,
+      "visible_meshes": 1,
+      "enabled_lights": 0,
+      "collection_sha256": "361cc4b4337d9099fbf00404a972d620a8e8acc1561b852cdf54e2eac6a4e0b9",
+      "gallery_image_sha256": "fd57be73c7612039a301df0ef4b4dc73c5404338d600f855809bce6eed4d18b6"
+    },
+    {
+      "id": "097",
+      "kind": "Collection",
+      "name": "097 半ひねりの帯",
+      "file_sha256": "b5cef5024d732361fdb1bd29ef94657b4be798164b50506b2d320b746963e1cf",
+      "thumbnail": {
+        "size": [
+          256,
+          202
+        ],
+        "sha256": "f9f30e560a229399c52d3d11b4ea1a32a5bae1af1605065fd3add8cf34ee5ca3"
+      },
+      "instanced_objects": 1,
+      "visible_meshes": 1,
+      "enabled_lights": 0,
+      "collection_sha256": "dc0a3c1a1acd766e447a25e4cf1ac3cd70530d9252516c9dfc0174832505745f",
+      "gallery_image_sha256": "be950f21c913b79031e7b7725210cf94ed2f211680dba38d1adf7fbdcab65c4e"
+    },
+    {
+      "id": "098",
+      "kind": "Collection",
+      "name": "098 鞍形の天幕",
+      "file_sha256": "e39e1d6e8f6363f37cef782260f0f3634faf3773c4a62d31dd180f0b9f32a75b",
+      "thumbnail": {
+        "size": [
+          256,
+          202
+        ],
+        "sha256": "474a223058099812bbddb52e1842901772cbb597872fd02250b50ac8db919508"
+      },
+      "instanced_objects": 5,
+      "visible_meshes": 5,
+      "enabled_lights": 0,
+      "collection_sha256": "9b54436dc219f31f08b6ec86ddcfdb7608cb5c6f273b045597ada06cbffded9d",
+      "gallery_image_sha256": "1ef78cbcb2bb811eeb2142d61bddc536e0a2e07dee4b30e2b396578a0db2e26e"
+    },
+    {
+      "id": "099",
+      "kind": "Collection",
+      "name": "099 節のある莢",
+      "file_sha256": "be729b68679d3f9aa8c9d5352f54806806d0758ecb5b4030105357c709a591fa",
+      "thumbnail": {
+        "size": [
+          256,
+          202
+        ],
+        "sha256": "cc087b2f86d05aff35f121ba4e1b2f4ff57e901ef32085e60c32b0c8258a5a07"
+      },
+      "instanced_objects": 3,
+      "visible_meshes": 3,
+      "enabled_lights": 0,
+      "collection_sha256": "202fa8370295d397bad695654f24d6472ca41b53b9f7c5d4cf54471f1e2882ee",
+      "gallery_image_sha256": "55b9e725d4cf3f6bb61d0b683899cb8718adbcbbcf8ad1cdccafc6c4f8f3aaa7"
+    },
+    {
+      "id": "100",
+      "kind": "Collection",
+      "name": "100 花弁縁の小皿",
+      "file_sha256": "a4d03eef18660da3d93769971ba389cfecccc8cd1ec4a373d5493d987a2f6b07",
+      "thumbnail": {
+        "size": [
+          256,
+          202
+        ],
+        "sha256": "2050daf1ba69d1d55caa611ee1215321e2ef88e582761b01b713b0bb7d390ceb"
+      },
+      "instanced_objects": 2,
+      "visible_meshes": 2,
+      "enabled_lights": 0,
+      "collection_sha256": "8024e252c262dbc61b98cb48f2546d4dbbab02cf779b218a284ea997276b17a3",
+      "gallery_image_sha256": "d83836fff4349992cdcbdb4fb4cfcdd5e26992b09acbfad25c06d549db4f94f5"
+    }
+  ]
+}

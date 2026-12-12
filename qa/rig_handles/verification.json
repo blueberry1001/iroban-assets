@@ -1,0 +1,42 @@
+{
+  "result": "PASS",
+  "blender": "4.3.2",
+  "file": "IROBAN-Assets.blend",
+  "source_sha256": "62cd569200c6e4fad99aef365f0d0b7fff012d8a24a8e9522222adc3445999ab",
+  "handles": [
+    {
+      "object_asset": "IROBAN • 照明ハンドル 01 朝刷り",
+      "collection": "IROBAN • 光 01 朝刷り",
+      "appended_object_count": 3,
+      "scene_objects_after_append": [
+        "IROBAN • 照明ハンドル 01 朝刷り"
+      ],
+      "evaluated_lights": [
+        "主光｜左上",
+        "補助光｜右手前"
+      ],
+      "reloaded_without_source": true,
+      "rigid_move_and_spin": true,
+      "spin_degrees": 125,
+      "changed_fraction": 0.6892122395833333,
+      "centre_patch_changed_fraction": 0.9627586206896551
+    },
+    {
+      "object_asset": "IROBAN • 照明ハンドル 02 夕刷り",
+      "collection": "IROBAN • 光 02 夕刷り",
+      "appended_object_count": 3,
+      "scene_objects_after_append": [
+        "IROBAN • 照明ハンドル 02 夕刷り"
+      ],
+      "evaluated_lights": [
+        "夕刷り｜右奥の斜光",
+        "夕刷り｜手前の補助光"
+      ],
+      "reloaded_without_source": true,
+      "rigid_move_and_spin": true,
+      "spin_degrees": 125,
+      "changed_fraction": 0.525234375,
+      "centre_patch_changed_fraction": 0.9831347962382445
+    }
+  ]
+}

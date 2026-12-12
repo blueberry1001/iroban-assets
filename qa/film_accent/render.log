@@ -1,0 +1,38 @@
+EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
+EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
+Blender 4.3.2
+Read blend: "[local-path]"
+Fra:9 Mem:50.39M (Peak 50.39M) | Time:00:05.84 | Rendering 1 / 5 samples
+Fra:9 Mem:50.39M (Peak 50.39M) | Time:00:09.19 | Rendering 5 / 5 samples
+Saved: '[local-path]'
+Time: 00:09.23 (Saving: 00:00.03)
+
+Fra:9 Mem:50.40M (Peak 50.40M) | Time:00:05.90 | Rendering 1 / 5 samples
+Fra:9 Mem:50.40M (Peak 50.40M) | Time:00:08.89 | Rendering 5 / 5 samples
+Saved: '[local-path]'
+Time: 00:08.91 (Saving: 00:00.01)
+
+Fra:9 Mem:50.37M (Peak 50.37M) | Time:00:03.05 | Rendering 1 / 5 samples
+Fra:9 Mem:50.37M (Peak 50.37M) | Time:00:04.93 | Rendering 5 / 5 samples
+Saved: '[local-path]'
+Time: 00:04.94 (Saving: 00:00.00)
+
+Fra:9 Mem:50.39M (Peak 50.39M) | Time:00:03.16 | Rendering 1 / 5 samples
+Fra:9 Mem:50.39M (Peak 50.39M) | Time:00:04.81 | Rendering 5 / 5 samples
+Saved: '[local-path]'
+Time: 00:04.85 (Saving: 00:00.03)
+
+Fra:9 Mem:50.40M (Peak 50.40M) | Time:00:02.04 | Rendering 1 / 5 samples
+Fra:9 Mem:50.40M (Peak 50.40M) | Time:00:03.70 | Rendering 5 / 5 samples
+Saved: '[local-path]'
+Time: 00:03.71 (Saving: 00:00.00)
+
+Fra:9 Mem:60.70M (Peak 60.70M) | Time:00:09.57 | Rendering 1 / 5 samples
+Fra:9 Mem:60.70M (Peak 60.70M) | Time:00:13.87 | Rendering 5 / 5 samples
+Saved: '[local-path]'
+Time: 00:14.00 (Saving: 00:00.11)
+
+Info: Saved "shot.blend"
+PASS IROBAN • 扇の集中線 [local-path]
+
+Blender quit

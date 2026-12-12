@@ -1,0 +1,28 @@
+EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
+EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
+Blender 4.3.2
+Read blend: "[local-path]"
+Fra:1 Mem:50.43M (Peak 50.52M) | Time:00:14.02 | Rendering 1 / 8 samples
+Fra:1 Mem:50.43M (Peak 50.52M) | Time:00:28.58 | Rendering 8 / 8 samples
+Saved: '[local-path]'
+Time: 00:28.80 (Saving: 00:00.18)
+
+Fra:1 Mem:50.45M (Peak 50.45M) | Time:00:06.71 | Rendering 1 / 8 samples
+Fra:1 Mem:50.45M (Peak 50.45M) | Time:00:14.54 | Rendering 8 / 8 samples
+Saved: '[local-path]'
+Time: 00:14.64 (Saving: 00:00.03)
+
+Fra:1 Mem:50.45M (Peak 50.45M) | Time:00:10.88 | Rendering 1 / 8 samples
+Fra:1 Mem:50.45M (Peak 50.45M) | Time:00:18.08 | Rendering 8 / 8 samples
+Saved: '[local-path]'
+Time: 00:18.10 (Saving: 00:00.01)
+
+Fra:1 Mem:50.45M (Peak 50.45M) | Time:00:05.40 | Rendering 1 / 8 samples
+Fra:1 Mem:50.45M (Peak 50.45M) | Time:00:14.45 | Rendering 8 / 8 samples
+Saved: '[local-path]'
+Time: 00:14.50 (Saving: 00:00.04)
+
+Extensions: writing cache failed ([Errno 30] Read-only file system: '[local-path]').
+{'result': 'PASS', 'blender': '4.3.2', 'source_sha256': '6b156ca17ab64daf11013390e6f56091d73443118150c8529681676ef47978f0', 'asset_preview_dimensions': {'IROBAN • 01 翡翠': (256, 256), 'IROBAN • 02 山吹': (256, 256), 'IROBAN • 03 薄暮': (256, 256), 'IROBAN • 04 網点': (256, 256), 'IROBAN • 光 01 朝刷り': (256, 256), 'IROBAN • 光 02 夕刷り': (256, 256), 'IROBAN • ノブ配列': (256, 256), 'IROBAN • 二色刷り': (256, 256), 'IROBAN • 影の網点': (256, 256), 'IROBAN • 成形ノブ': (256, 256)}, 'asset_catalogs': {'IROBAN • 01 翡翠': 'マテリアル', 'IROBAN • 02 山吹': 'マテリアル', 'IROBAN • 03 薄暮': 'マテリアル', 'IROBAN • 04 網点': 'マテリアル', 'IROBAN • 光 01 朝刷り': '照明', 'IROBAN • 光 02 夕刷り': '照明', 'IROBAN • ノブ配列': '形状', 'IROBAN • 二色刷り': 'シェーダー', 'IROBAN • 影の網点': 'シェーダー', 'IROBAN • 成形ノブ': '形状'}, 'color_max_abs_delta': 0.0, 'mask_mean_default': 0.5282437205314636, 'mask_mean_wide_shadow': 0.22393590211868286}
+
+Blender quit

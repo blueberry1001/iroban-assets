@@ -1,0 +1,452 @@
+[
+  {
+    "id": "051",
+    "source_scene_sha256": "0b790aad0360d379096f5ed16f7973144a489c3586cd484d93523eb1c56ee078",
+    "scene_sha256": "5bcc14da007d19d57ee15e26441c026973a30b6ffe88d92c2473ccc56912f7ea",
+    "original_png_sha256": "19cba0269ad5490715127f7623c9d563d551a6925f6f64b6fafd96557fb964f5",
+    "asset": "051 金継ぎの浅鉢",
+    "subjects": 5,
+    "frame": 1
+  },
+  {
+    "id": "052",
+    "source_scene_sha256": "93a6ec7e00660eea965ecbb1026eb4a160ee3d63207ba38ad41f7d343a8834c7",
+    "scene_sha256": "c62faac7ee73976ddff386259854cdb1723ce34639dfca46c1f3e7251428bbbd",
+    "original_png_sha256": "e86796d28378e13463321b40fae85fe900978167517070223a225c7132512b7f",
+    "asset": "052 狐の面",
+    "subjects": 12,
+    "frame": 1
+  },
+  {
+    "id": "053",
+    "source_scene_sha256": "aca6ab5f5fc0d88feb04e808c60e5bbe6c411b1b06cdd6bd49cef16f5b5259f6",
+    "scene_sha256": "9d75ba39510e6bc49bba70c2596e320a722c94387ee10151f02618239121d4d7",
+    "original_png_sha256": "a5c494217fac7b506d13af051fcab8f7abbeefb887d588c213d824b2b9543638",
+    "asset": "053 いわしの缶詰",
+    "subjects": 24,
+    "frame": 1
+  },
+  {
+    "id": "054",
+    "source_scene_sha256": "f6afe9196fd0833e7becaa0ab9b3489696ccfaf1c64ef407aaf605b4b78b98f2",
+    "scene_sha256": "68b4ad05c1aa44c83b6d7b6c92aed26ddf823155e7afc52c80e44755b813e91c",
+    "original_png_sha256": "4cdadafbcb315295ef0e940ac17e7cc52d31d7e3de5284cd7e4b01cffd2b0a7e",
+    "asset": "054 琺瑯のポット",
+    "subjects": 7,
+    "frame": 1
+  },
+  {
+    "id": "055",
+    "source_scene_sha256": "7ce4fa18824aa41fc24430c8458cec9116de9d3d9f6ac1336f20879758e3b7ae",
+    "scene_sha256": "78d7e26e0995c97c88f8e09a8d2019ae5bcc895ee2cd3738fd311281015890c5",
+    "original_png_sha256": "111b63536cdc7259502d731ffc7f9431a609c95aaa1e60fb6614b0f78cc25f6d",
+    "asset": "055 木柄の角印",
+    "subjects": 6,
+    "frame": 1
+  },
+  {
+    "id": "056",
+    "source_scene_sha256": "a81539b468a58e536f0bb5abbf53f2e7a4d080a0a932267600009371a0decbbd",
+    "scene_sha256": "d0a0900e749a2829851ce32811b760176c3814fe515d1e314a52e026234c6978",
+    "original_png_sha256": "03045fbe91f95654240854e8a68c3a92fc2e4251d3abbae86f3bcd44320dccb9",
+    "asset": "056 重ね庇の行灯",
+    "subjects": 19,
+    "frame": 1
+  },
+  {
+    "id": "057",
+    "source_scene_sha256": "cdcd9929de8b15f749f2ba5e18679a6452f3d60db32f6e4bf405925f3d351965",
+    "scene_sha256": "5564c5da18b6613422a119356f9a13caf165348ae4cede0d0dd97029ce02d1f9",
+    "original_png_sha256": "48f85427d38bfc6e49b842c1cd4a26925bc3eb56682bca5e6cb47005925faf66",
+    "asset": "057 折り扇",
+    "subjects": 23,
+    "frame": 1
+  },
+  {
+    "id": "058",
+    "source_scene_sha256": "2f6008e551c6c00075ddaad202a484ebf9d5540d94dbbb59eebef6e029c08c96",
+    "scene_sha256": "7d69f8a20f4796f702d426f035268242601914742b9736ee627d85358a515ab3",
+    "original_png_sha256": "7df92eb2d375c77bafe5795a9439dc9cf459fb1b075f7ddd5f364332000bf090",
+    "asset": "058 山印のマッチ箱",
+    "subjects": 16,
+    "frame": 1
+  },
+  {
+    "id": "059",
+    "source_scene_sha256": "9a8396c289f25186a3be5d015bbea1ce9ae3ead643b7960dcac46f446de3343e",
+    "scene_sha256": "715c2e2a08c013ba69e9bec4a1612e53d2de8ee3f450ff204324a4c9281c651d",
+    "original_png_sha256": "c2206a5032cd2a685acadfd678034f1519dbacab2db83db316e3bd1ce1e23502",
+    "asset": "059 虎柄の土鈴",
+    "subjects": 11,
+    "frame": 1
+  },
+  {
+    "id": "060",
+    "source_scene_sha256": "07982028b189a612e62d9865d33b634b67832b288ed189a6aaac209fe8187999",
+    "scene_sha256": "ca6773f04f0ce7f11e4af9e8927b4159cac60a63f8697250d32925e5a86c6075",
+    "original_png_sha256": "5acc9886a92ed15a176dcbc932a5295b37f1fab6d9b0030c173bf6563a07b8b3",
+    "asset": "060 山折りの牛乳パック",
+    "subjects": 7,
+    "frame": 1
+  },
+  {
+    "id": "061",
+    "source_scene_sha256": "69c3b28bb1c54bf400f0ab9b5e6556ca5176975d5e556bee24bc7f7d0f6bc8de",
+    "scene_sha256": "b06241eddfeeafa6da5660f31f009d0800e6c4c929088d7c83d0eccbc079372a",
+    "original_png_sha256": "a2c236391de35352ed29a6695d4f8d019a2090150f3373699822f0023a61565a",
+    "asset": "061 切り紙の砕け波",
+    "subjects": 4,
+    "frame": 1
+  },
+  {
+    "id": "062",
+    "source_scene_sha256": "55c3c97f3fc0606bd6bfc77791b001ef7fc4e56649598970ffdf7df2062ddba7",
+    "scene_sha256": "274e70dc8a59ad6224e48e39a975c1c9ba44f0f26df40148cf1c04f1c2886627",
+    "original_png_sha256": "8f3d2c8ba25719f0d172c7e4b10b13cf44656a25a4f938a55fc945402a0b1727",
+    "asset": "062 レバー式改札鋏",
+    "subjects": 6,
+    "frame": 1
+  },
+  {
+    "id": "063",
+    "source_scene_sha256": "618b1d0fe0e1ca2c68f7c2cab3589adb9de41829e59c0b6af9ef322888594610",
+    "scene_sha256": "2a251eed249f52d944d6b4f9f388ee7528094468e6a300f08b5c5804d5a62786",
+    "original_png_sha256": "41248888b26f6b49bba023dcabb926c5f8d67b2cbcb9e0473e82a837e7190bf7",
+    "asset": "063 烏賊の凧",
+    "subjects": 13,
+    "frame": 1
+  },
+  {
+    "id": "064",
+    "source_scene_sha256": "ff1cc8a7ac8c599c5e9d4189ebcd159a2bbc466abceea558f3ef29e731b27413",
+    "scene_sha256": "eceddc574ea95b23c443c4f25e714bb0d79bfa6335c4e7c4466fed2784ebc95a",
+    "original_png_sha256": "1a27ba5a9b195e758386f66bff3787150730236aaf162f532638793e0c5e9b9d",
+    "asset": "064 柑橘の輪切り皿",
+    "subjects": 17,
+    "frame": 1
+  },
+  {
+    "id": "065",
+    "source_scene_sha256": "f8e52cf3c4c0fd31fd4bb6bf11459c18df71b7e110aafb61acbca11f89da9c21",
+    "scene_sha256": "98515079b5b47c3b98800de9580d3852906e2f0eb240ff24279a4c267a083dff",
+    "original_png_sha256": "6f77fd52377fb9509b9638c2c342666c2b56d516ec20c8bc7ec561e23203cff3",
+    "asset": "065 山並みの書き割り",
+    "subjects": 5,
+    "frame": 1
+  },
+  {
+    "id": "066",
+    "source_scene_sha256": "42ef81cab5bf80de60964212b039cc940686f3c97a21325c0a4ba5083042efd8",
+    "scene_sha256": "b9681499ef81855a3945aba0219601d0eb13d365d8235297af08145d2726a9a0",
+    "original_png_sha256": "2cc3484bbdbaeee79ef8111588329103fda2d816da96f7fbd18e94f4a5637575",
+    "asset": "066 燕の刺繡ワッペン",
+    "subjects": 12,
+    "frame": 1
+  },
+  {
+    "id": "067",
+    "source_scene_sha256": "04bd16b5faeca7c1afba1ec58fa3a8f9c25fae60ef530b050b0182be7fdc19e9",
+    "scene_sha256": "002c774d7cd93d4907fb4d0b9c3c6addb9bc7cdca00410ed59c216937d5fd8d0",
+    "original_png_sha256": "d72eabd7104f0162584b603d70db3345ad8c3891be853b458c2ff4375cb58608",
+    "asset": "067 紙の風車",
+    "subjects": 8,
+    "frame": 16
+  },
+  {
+    "id": "068",
+    "source_scene_sha256": "c880f4e2f23d1829b183e24e105ebd02dbe9f13d9b2e865d192257726dd432d0",
+    "scene_sha256": "c0cdead3cb1141f232dafc4901c8d58ff3d29e33e54b518b74e632b6f5c4d6cb",
+    "original_png_sha256": "b8cff7df3acae169e8e47ba5a39132f602ff13231b37eef6473a1aff65fc3ea5",
+    "asset": "068 順送りドミノ",
+    "subjects": 24,
+    "frame": 16
+  },
+  {
+    "id": "069",
+    "source_scene_sha256": "db26a68d1bfd59481b123577a8859db101bd8c7bb53582bce9daab32ef2d0b14",
+    "scene_sha256": "835181ca28ead37b49aff8bcb8085e365d62125dca1763e58fbdd1248d1909f9",
+    "original_png_sha256": "cd55519aa9e7f13e56d07d875f20ac9fbc30525e0063cc2681d9605594306f6a",
+    "asset": "069 振り子の位相列",
+    "subjects": 17,
+    "frame": 16
+  },
+  {
+    "id": "070",
+    "source_scene_sha256": "e41cc90171194e47d13168b2a24d463c7357231235a49c8d4e0326c62b713420",
+    "scene_sha256": "ff4b25d5e59fe9c0c691033bbfc0f25ded085e300d3945310d6754a8325d0238",
+    "original_png_sha256": "53f0f4e163a9196fec8f4dda68f66fc813615f1cf2076a9233134e34ea8c5c25",
+    "asset": "070 絞り羽根の開閉",
+    "subjects": 16,
+    "frame": 16
+  },
+  {
+    "id": "071",
+    "source_scene_sha256": "6f2b6cfa46a48c02fd7b78e633a62077f0eb08a362b6687067947eabcf375929",
+    "scene_sha256": "aa3c4828b2c364e251c54c53d35cbd8f84677ee97af58a4abd1981ca5ea39c61",
+    "original_png_sha256": "9e60a7ba3c8fb418fed25b6e9adcf3d093fa4b5ec24021673393aa3234da3319",
+    "asset": "071 縦ブラインドの反転",
+    "subjects": 11,
+    "frame": 16
+  },
+  {
+    "id": "072",
+    "source_scene_sha256": "024aeba00064a9ceac45d030defbb1a5a4664eccc3754f8bbe9f6b35a58f51ab",
+    "scene_sha256": "7692e795a589c84dd10465471b7f9e043b1b3289837b62af40803d8e4396fa95",
+    "original_png_sha256": "4b79b2e772cd7bf14d3119e8d82ee255b8e30f1a93753f2af8aa6d5d9070eeee",
+    "asset": "072 釣り合いの余振",
+    "subjects": 9,
+    "frame": 16
+  },
+  {
+    "id": "073",
+    "source_scene_sha256": "92c08e89a97264676368499bf6870f03eca3ea5459a6e1ba27bb6c2af9f6a508",
+    "scene_sha256": "6705ba5e6503c8a51114d5bcf8a0233bfe32cd13b21510586d417f56606f3132",
+    "original_png_sha256": "9583c0e6eb6c81473e1ffbf1e3317c7625aef9eab50a7ec0b095e119e1d95f98",
+    "asset": "073 両開きの緞帳",
+    "subjects": 13,
+    "frame": 16
+  },
+  {
+    "id": "074",
+    "source_scene_sha256": "246cbd17f570320f1185ed2598bc8bd771c6d4da3a1c12cdc55e2e14c0c93429",
+    "scene_sha256": "f1379ee3f9bbc4b795c9cf0b8dafee59ba79041400f8fed9c23142dd2fd9f73b",
+    "original_png_sha256": "786118ae4ba1f7a48a30a7a75153f9fceb985c9e565ff8472f24bde5b48be780",
+    "asset": "074 小さな回転木馬",
+    "subjects": 14,
+    "frame": 16
+  },
+  {
+    "id": "075",
+    "source_scene_sha256": "58e5d634be0f46714555fc6b09b67c2420ee2b9e5924be41f71f82d1efaba87f",
+    "scene_sha256": "c1d446b0eb307468b39032654b303bba67c4cbe54731de770df639418e1cdcaa",
+    "original_png_sha256": "e6907bead28d17c3841125abfc931c5eb318d045df5d216dd9de6e739a5b1448",
+    "asset": "075 木箱のメトロノーム",
+    "subjects": 5,
+    "frame": 16
+  },
+  {
+    "id": "076",
+    "source_scene_sha256": "8ec8459ad3f89ea4bcee805021adfa6989e285d414e5fd43541b4ba381dd8358",
+    "scene_sha256": "23bc34f8120c715d7bbc68cbcf54997c51ea054c1644957c1b60f24c68d5571a",
+    "original_png_sha256": "fdd5012235be8699ac59341177e42ab382176ed8503836bd0fcf80fe6240cdfb",
+    "asset": "076 荷物を送るローラー",
+    "subjects": 12,
+    "frame": 16
+  },
+  {
+    "id": "077",
+    "source_scene_sha256": "7dd58c59c443e6efb3e619caafb73230281ebf57f47caff9bc586b6694cc1583",
+    "scene_sha256": "06145708fd688dee4774c83d4e09b16f63fdefb473f9d4ca3b088e9fd2de7342",
+    "original_png_sha256": "ebb01bfb62e1df0f4bdd9681d5fdebff781ff1a8d5f9d6dcccdace0c67fe0748",
+    "asset": "077 針で送る時間",
+    "subjects": 18,
+    "frame": 16
+  },
+  {
+    "id": "078",
+    "source_scene_sha256": "7a142d6a0bd58f843d2f220fc18a4f3c6c263ca760fd8f5e157088b30a1a5c3e",
+    "scene_sha256": "a7f1a2dc922e5f9c159739c395c426db54c33e7341a6ff38e9c13aeb33b409da",
+    "original_png_sha256": "00527d241471badff09d5486549c72cabb1ba6f00234dade038fa053c65d31f7",
+    "asset": "078 巡回灯の光点",
+    "subjects": 10,
+    "frame": 16
+  },
+  {
+    "id": "079",
+    "source_scene_sha256": "12675e444f7630d4d8ad9745e5fe6e19bd3349fa9b09001ced72caff8280173f",
+    "scene_sha256": "4f01946cee28265f5954cabf1a342d44ac1e32372a19ffe0cb63c1e5d7bcadb9",
+    "original_png_sha256": "137115c28489ecbe797402c7b400fae6217d57738796e941719b8fdd20c218a1",
+    "asset": "079 ページを繰る束",
+    "subjects": 14,
+    "frame": 16
+  },
+  {
+    "id": "080",
+    "source_scene_sha256": "0d18ea98d973623241121edc727299e2d2084a7f240808b75ec17aeb3c6f7003",
+    "scene_sha256": "9c58f687adf616cf9cb6611e5e76fbe2ddf4c5e16e90a94ad4ef6c4090436d2f",
+    "original_png_sha256": "41129a9b8e50f8d2215f03da4c80cea9edf32e8a581344f06ac52253ffa71435",
+    "asset": "080 ばねの押し戻し",
+    "subjects": 3,
+    "frame": 16
+  },
+  {
+    "id": "081",
+    "source_scene_sha256": "c4a0380d433c56d5f290e987d135649c3e37428ef0ce7e30c73c7ec66a2b5fb9",
+    "scene_sha256": "3560c41c4f0cd63143561ba284d747ade4ff1e34aea350e7abbe225c9261eae8",
+    "original_png_sha256": "5196fa9962df4651893f26ec7505a409f8b51022ce4c2a6e640b04bdbac2396f",
+    "asset": "081 フィルムリール",
+    "subjects": 10,
+    "frame": 16
+  },
+  {
+    "id": "082",
+    "source_scene_sha256": "89e99465fb38181df918a32b093d27ee67779b0d861565929324615e2caeaa44",
+    "scene_sha256": "b3399bcf50c6684ca6b8ffac723cad3e0c1c55eb6a6f1195e28dbf16cba11b80",
+    "original_png_sha256": "03c7729299d03df38b07be6982a2567cbf52c4844c8d59bd5a1315e2b0ac3782",
+    "asset": "082 跳ね玉のリズム",
+    "subjects": 13,
+    "frame": 16
+  },
+  {
+    "id": "083",
+    "source_scene_sha256": "05dff090866ccecb08dd5d421604e42a08de4ba338be5c15ea67efd723174c5f",
+    "scene_sha256": "a07609680c59eb138f045e44ab0162524b1a4cceaf7327a33917e79980778b45",
+    "original_png_sha256": "b2d9dc136cbc0ba432e1e077d5daea2d0d2fa7e09cb9105b1f3213f386b48f5a",
+    "asset": "083 竹籠の魚籠",
+    "subjects": 1,
+    "frame": 1
+  },
+  {
+    "id": "084",
+    "source_scene_sha256": "f2bbfc07b1afc65fd6e4f78331ba8101e4bfa69e32442ba7501e11d7432b3273",
+    "scene_sha256": "b154cc81325a26d0bf934eb465c164bc54fd26daf5353a1ca8537b07f999dc77",
+    "original_png_sha256": "f8b21b7b531dccf7436984e7a083ba22e06b9ce35e9d4491486fc818e00f6a3e",
+    "asset": "084 等高線の島",
+    "subjects": 1,
+    "frame": 1
+  },
+  {
+    "id": "085",
+    "source_scene_sha256": "0493273ad21274d9d386aba8d032a33639bc7c2d9edcffa408216086228a9f1a",
+    "scene_sha256": "be35eb96e28d564521ad6aced0ca49e0c4e924abc93607844a9750dbb2152fb9",
+    "original_png_sha256": "68df83472fd9a4c3ca64bfe309fdff14b5cdcf31b89c0be103b0503735ba486b",
+    "asset": "085 編み込みコード",
+    "subjects": 3,
+    "frame": 1
+  },
+  {
+    "id": "086",
+    "source_scene_sha256": "1d0b3a9a61b7033895988940b95b774f8ee85d00b21dd77221e758273d21714a",
+    "scene_sha256": "b9d66d88a97bcb529403cd58c49f9b0b474e9b6b8864a8897e2ee59bc9860eb3",
+    "original_png_sha256": "deebc9043df94345c9838ff7ea9336d2da83eb0ef5cbf6a99b04cc1a08f88416",
+    "asset": "086 温室の骨組み",
+    "subjects": 1,
+    "frame": 1
+  },
+  {
+    "id": "087",
+    "source_scene_sha256": "d86284ebdbdb42f7ad0e14df0283d2f825bc2b3728d5e771854377a06a027bca",
+    "scene_sha256": "1b0c39ca806ceb6fe51edb631db52aceb46e501b36cf7db134388826d0a58814",
+    "original_png_sha256": "658193b84a726295f39483814879b27a98358311da79a3673f016a9393326c8b",
+    "asset": "087 枝分かれ珊瑚",
+    "subjects": 17,
+    "frame": 1
+  },
+  {
+    "id": "088",
+    "source_scene_sha256": "cb3c96815f994cbae185cbfdea91160e1309de5baa6b5851faa7da92c23781dd",
+    "scene_sha256": "217f92eea7e8e85e8e1ec513eb84c96f759716d44955bd6280aa54c54082e024",
+    "original_png_sha256": "103db9d18000e72de04a71e0e74c38c1261cda4fa91b67e71ecaf52a28525a53",
+    "asset": "088 捻り骨の気球",
+    "subjects": 2,
+    "frame": 1
+  },
+  {
+    "id": "089",
+    "source_scene_sha256": "5df6064fee55d4f9db1a0803cfc03227e4c3d670bc7f5fa09e6fbb37c6b28c3d",
+    "scene_sha256": "843aeaaa1dd55f373d969ecf3014668b6417faa93256bceade674e139df547b7",
+    "original_png_sha256": "a0138189558c0228b4fb017f07a90330de5c214414b43f0632b03b29ebec324b",
+    "asset": "089 螺旋階段の踏板",
+    "subjects": 2,
+    "frame": 1
+  },
+  {
+    "id": "090",
+    "source_scene_sha256": "e6b4b590ce867b3dcf6e859c99c6ba2a1195ea2969d031c4ab85e3d9324cf77d",
+    "scene_sha256": "0700230d37b38704534f02ca1d28455bc6f8ff3dbd88732b217e366046248342",
+    "original_png_sha256": "c8469d1adba3cd812101f6e7359b6135922b24124802665674dbe1adb3ce37c0",
+    "asset": "090 卓上木琴",
+    "subjects": 12,
+    "frame": 1
+  },
+  {
+    "id": "091",
+    "source_scene_sha256": "f875edf684323b985f2e0393f3661034ab539e849b157c5369a935ddfbd27b21",
+    "scene_sha256": "c1646fdbfac4ec31ad5b552df1ad87f4f34bf410cd2de5a8bf9a9696af28e4c5",
+    "original_png_sha256": "72a6c3de7552cc2b4ea79db6a5b88ace83da9505b0813b07b512e07b77392930",
+    "asset": "091 柱状の岩群",
+    "subjects": 2,
+    "frame": 1
+  },
+  {
+    "id": "092",
+    "source_scene_sha256": "9a64fefd421c9a1eb05b5f8a5f9f5452fffdb7ac70cf861bba5bd107fdc31ca8",
+    "scene_sha256": "708cf7e99396cb0d0b290b3bdc3da076e27a10b5537ad9c53494007da1aa921d",
+    "original_png_sha256": "6555d41c097a8c176cef737fe049c7dd5d4b187eacfac5ba9e438ad6482b6122",
+    "asset": "092 螺旋状の種盤",
+    "subjects": 2,
+    "frame": 1
+  },
+  {
+    "id": "093",
+    "source_scene_sha256": "738a5fcd41a59ae2b0ea05bcf8b314e2a047f3cb5a56be43df6e297d0c03da50",
+    "scene_sha256": "74093ecb0be4cab25b20d3c9aa5028050e239329e470b6f6063122e67b464382",
+    "original_png_sha256": "da88be6441ded31ab5bb52fc9015dc774ef6b2b23476f322655075118e90e048",
+    "asset": "093 要石のアーチ",
+    "subjects": 3,
+    "frame": 1
+  },
+  {
+    "id": "094",
+    "source_scene_sha256": "f36232df64bbd76332c86f784dccea3e98f89a5e1f7f7ce185abf8f801e6da52",
+    "scene_sha256": "37e7080a46b73e8433e8fe1aac563e55670c409cf8a1b6a87d2f44c64c19b458",
+    "original_png_sha256": "30929af9dbb8ea219ae78ccba5324c8cafaaa0aae7bb436e1e1f62e0758f7445",
+    "asset": "094 束見本の扇開き",
+    "subjects": 2,
+    "frame": 1
+  },
+  {
+    "id": "095",
+    "source_scene_sha256": "6a01568f53f576ab36aa2b02d0eccc0a1840b3c3e40547ba6a57143a40c9b525",
+    "scene_sha256": "73341aa54c8f1b452ee9527cb525cd621346982287b91a78625cb0a14cdb20b1",
+    "original_png_sha256": "5e93c0406323b2d4cd8b2dc4f70b64a1c1ebb7a898cc2584e6412b4815555909",
+    "asset": "095 縦襞の花器",
+    "subjects": 2,
+    "frame": 1
+  },
+  {
+    "id": "096",
+    "source_scene_sha256": "4d263988939fee6921c638b24a72c276878d6fa76666cfd4195f93b7c7c73a7c",
+    "scene_sha256": "0481929baced33d32bcbb86fbe02a870042f50fa2a4bbd6e10c6f83f8cad00d8",
+    "original_png_sha256": "4900023e2699ed410475798817e743478dcd2491a43caaffc64d019c26eaad78",
+    "asset": "096 放射肋の貝殻",
+    "subjects": 1,
+    "frame": 1
+  },
+  {
+    "id": "097",
+    "source_scene_sha256": "0b31dd393206562d38c4ac90f1bb29b007d86482ffa34a6d8b739dafad932ade",
+    "scene_sha256": "a9e7032bfbb7e5feb8f31d1430c58261ae7e062e4691f1f8198b75cc1ddcc67c",
+    "original_png_sha256": "5a13b8fe075cfcb69c3e64e71eab6357231b9cec9069745286307983b1b51c0f",
+    "asset": "097 半ひねりの帯",
+    "subjects": 1,
+    "frame": 1
+  },
+  {
+    "id": "098",
+    "source_scene_sha256": "41e9bb5649bf8b79f0b778873272747307c42180ade046986897db18be61e71b",
+    "scene_sha256": "34126090a86579b93ac7dcb145a6725b5cf1cf9f1714f3764d12f03ff63e6610",
+    "original_png_sha256": "ceed3fad2f355038507f0e92b6e43c246488483096c62ddc89ded483087ca00c",
+    "asset": "098 鞍形の天幕",
+    "subjects": 5,
+    "frame": 1
+  },
+  {
+    "id": "099",
+    "source_scene_sha256": "ba67bb7c5ed05c5be712f27f00199ab71ddff01cc7ce711344724f5946ab2be5",
+    "scene_sha256": "5cb88c66044c381330b166a36da2b8b8ab11995b538341ceb6b2ee3f386771ff",
+    "original_png_sha256": "7ccea1c4cf5afd0733e4db52484ab25ba7f6ebf04ea455b7d6c8e80d3c53375d",
+    "asset": "099 節のある莢",
+    "subjects": 2,
+    "frame": 1
+  },
+  {
+    "id": "100",
+    "source_scene_sha256": "dd455e5bc0368abd3b50ee65d06bf04b41bd4e5686a4a5ec9e3b2cfcb9e20c4e",
+    "scene_sha256": "0667ba71717498229c63aa930617311ffd97c06a02f39f3495479c0a67928846",
+    "original_png_sha256": "441dca466d324d45a5029d64053a3c2bbd264eca7af9b3bff9229c715e9a2ec1",
+    "asset": "100 花弁縁の小皿",
+    "subjects": 2,
+    "frame": 1
+  }
+]

@@ -1,0 +1,103 @@
+{
+  "seed_7": [
+    {
+      "lobes": 9,
+      "relative_depth": 0.2670079544777167,
+      "lower_to_upper_radius": 0.9244023596240262
+    },
+    {
+      "lobes": 8,
+      "relative_depth": 0.4357401235487385,
+      "lower_to_upper_radius": 0.9194516977214245
+    },
+    {
+      "lobes": 16,
+      "relative_depth": 0.3236647666465639,
+      "lower_to_upper_radius": 0.8578401149933971
+    },
+    {
+      "lobes": 15,
+      "relative_depth": 0.2597484607008295,
+      "lower_to_upper_radius": 1.2674014771062876
+    },
+    {
+      "lobes": 15,
+      "relative_depth": 0.3247237209508672,
+      "lower_to_upper_radius": 1.2413944218616406
+    }
+  ],
+  "seed_19": [
+    {
+      "lobes": 12,
+      "relative_depth": 0.3826028036911496,
+      "lower_to_upper_radius": 1.2710921460702598
+    },
+    {
+      "lobes": 5,
+      "relative_depth": 0.33305936314015727,
+      "lower_to_upper_radius": 0.9751183264021451
+    },
+    {
+      "lobes": 9,
+      "relative_depth": 0.07716627299802213,
+      "lower_to_upper_radius": 1.185819154563642
+    },
+    {
+      "lobes": 5,
+      "relative_depth": 0.31934997813032734,
+      "lower_to_upper_radius": 1.1148001399152732
+    },
+    {
+      "lobes": 14,
+      "relative_depth": 0.2508349599943855,
+      "lower_to_upper_radius": 0.8621570938169955
+    }
+  ],
+  "variation_zero": [
+    {
+      "lobes": 10,
+      "relative_depth": 0.24999996008540049,
+      "lower_to_upper_radius": 1.0703123564293042
+    },
+    {
+      "lobes": 10,
+      "relative_depth": 0.2499999479435224,
+      "lower_to_upper_radius": 1.0703123564292671
+    },
+    {
+      "lobes": 10,
+      "relative_depth": 0.24999997546514233,
+      "lower_to_upper_radius": 1.0703123564300352
+    },
+    {
+      "lobes": 10,
+      "relative_depth": 0.24999997546514233,
+      "lower_to_upper_radius": 1.0703123564300352
+    },
+    {
+      "lobes": 10,
+      "relative_depth": 0.2500006181028913,
+      "lower_to_upper_radius": 1.0703123564302435
+    }
+  ],
+  "prefix_preserved_exactly": true,
+  "same_seed_reproduced_exactly": true,
+  "same_shape_at_zero": true,
+  "unchanged_local_shape_when_spacing_changes": true,
+  "cap_count": 8,
+  "vertices_per_knob": 6048,
+  "polygons_per_knob": 5762,
+  "polygons_at_limit": 46096,
+  "result": "PASS",
+  "blender": "4.3.2",
+  "source_sha256": "6b156ca17ab64daf11013390e6f56091d73443118150c8529681676ef47978f0",
+  "independently_appended": "IROBAN • ノブ配列",
+  "exposed_inputs": [
+    "個数",
+    "間隔",
+    "シード",
+    "形のばらつき",
+    "マテリアル"
+  ],
+  "assigned_material": "IROBAN • 01 翡翠"
+}

@@ -1,0 +1,39 @@
+{
+  "result": "PASS",
+  "blender": "4.3.2",
+  "source_sha256": "8480d8bcfd12cd343b6a950e912ef89aed405a67623d9ec0cb7ff3f001eb2058",
+  "operation": "Japanese Asset Browser physical mouse drop and modifier density keyboard edit",
+  "floor_target": [
+    2.4,
+    1.6,
+    0
+  ],
+  "object_translation": [
+    2.3934247493743896,
+    1.5879451036453247,
+    0.0
+  ],
+  "mesh_floor_bounds": [
+    [
+      0.05822920799255371,
+      -0.5581649541854858,
+      0.0
+    ],
+    [
+      4.596157073974609,
+      4.402613162994385,
+      0.1080000102519989
+    ]
+  ],
+  "default_density": 0.6399999856948853,
+  "edited_density": 0.03999999910593033,
+  "vertices_before_after": [
+    1232,
+    77
+  ],
+  "reopened_ids": [
+    0
+  ],
+  "donor_folder_removed_before_reopen": true,
+  "linked_libraries": 0
+}

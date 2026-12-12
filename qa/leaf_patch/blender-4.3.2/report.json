@@ -1,0 +1,198 @@
+{
+  "blender": "4.3.2",
+  "baseline_sha256": "21eb0329bf456d8b975c139cb5f07ac9784b91611e661964b2e617022911e579",
+  "release_sha256": "8480d8bcfd12cd343b6a950e912ef89aed405a67623d9ec0cb7ff3f001eb2058",
+  "unchanged_18_assets": [
+    "IROBAN • 01 翡翠",
+    "IROBAN • 02 山吹",
+    "IROBAN • 03 薄暮",
+    "IROBAN • 04 網点",
+    "IROBAN • ノブ配列",
+    "IROBAN • 二色刷り",
+    "IROBAN • 光 01 朝刷り",
+    "IROBAN • 光 02 夕刷り",
+    "IROBAN • 光キュー 横切るスポット",
+    "IROBAN • 影の網点",
+    "IROBAN • 成形ノブ",
+    "IROBAN • 扇の集中線",
+    "IROBAN • 照射ターゲット 横切るスポット",
+    "IROBAN • 照明ハンドル 01 朝刷り",
+    "IROBAN • 照明ハンドル 02 夕刷り",
+    "IROBAN • 配置用 01 花形ノブ",
+    "IROBAN • 配置用 02 ノブ列",
+    "IROBAN • 配置用 05 扇の集中線"
+  ],
+  "compared": [
+    "ID type",
+    "catalog UUID and path and label",
+    "256x256 preview full pixel hash"
+  ],
+  "added_assets": {
+    "IROBAN • 葉のパッチ": [
+      "NodeTree",
+      "c67d3465-3ba1-56fe-bd7a-d4e0b81541be",
+      [
+        "色版/形状",
+        "形状"
+      ],
+      "98dcecc025f456e6416dd19f7385e8e4f7985250a9545ff6207f17da0a18d92a"
+    ],
+    "IROBAN • 配置用 06 葉のパッチ": [
+      "Object",
+      "46dcce10-2ce5-5922-bb28-2cf443fd984c",
+      [
+        "色版/配置用",
+        "配置用"
+      ],
+      "98dcecc025f456e6416dd19f7385e8e4f7985250a9545ff6207f17da0a18d92a"
+    ]
+  },
+  "routes": {
+    "object": {
+      "asset": "IROBAN • 配置用 06 葉のパッチ",
+      "materials_applied": [
+        "IROBAN • 01 翡翠",
+        "IROBAN • 02 山吹"
+      ],
+      "receiver_preexisting_objects_unchanged": true,
+      "source_unavailable_on_reopen": true,
+      "linked_ids_after_reopen": 0,
+      "seed7_mesh_sha256": "7782f3b1317544dc2b3f46301a8de85e22fc33b25d11fe361fbd288949568310",
+      "seed19_mesh_sha256": "0336afebe1f42839488264ac4a9e3639af165ab7eaa149e93e7071dcd9cea7e7",
+      "seed_reproduced_after_reopen": true,
+      "different_seed_width_profiles_out_of_16": 16,
+      "base_and_tip_fixed_across_seed": true,
+      "eevee_material_comparison": {
+        "resolution": [
+          256,
+          256
+        ],
+        "opaque_common_pixels": 4551,
+        "mean_abs_linear_rgb_difference": 0.2003527283668518
+      },
+      "dimensional_controls": {
+        "length_read_from_all_root_to_tip_pairs": 1.05,
+        "width_multiplier_all_16": 2,
+        "zero_crown_max_abs_z": 0.0,
+        "patch_width_multiplier_on_base_coordinates": 2
+      },
+      "zero_variation": {
+        "largest_point_spread_chord_units": 3.3113691544350843e-07,
+        "largest_width_ratio_spread": 1.2833128875122668e-06,
+        "cross_section_count": 17
+      },
+      "variation_0_8": {
+        "largest_point_spread_chord_units": 0.46636220067739487,
+        "largest_width_ratio_spread": 0.4043560671474589,
+        "cross_section_count": 17
+      },
+      "zero_density_vertices_faces": [
+        0,
+        0
+      ],
+      "density_count_vertices_faces": [
+        [
+          0.04,
+          1,
+          77,
+          64
+        ],
+        [
+          0.16,
+          4,
+          308,
+          256
+        ],
+        [
+          0.36,
+          9,
+          693,
+          576
+        ],
+        [
+          0.64,
+          16,
+          1232,
+          1024
+        ],
+        [
+          1.0,
+          25,
+          1925,
+          1600
+        ]
+      ],
+      "existing_leaves_exactly_preserved": true
+    },
+    "standalone_group": {
+      "asset": "Standalone leaf host",
+      "materials_applied": [
+        "IROBAN • 01 翡翠",
+        "IROBAN • 02 山吹"
+      ],
+      "receiver_preexisting_objects_unchanged": true,
+      "source_unavailable_on_reopen": true,
+      "linked_ids_after_reopen": 0,
+      "seed7_mesh_sha256": "7782f3b1317544dc2b3f46301a8de85e22fc33b25d11fe361fbd288949568310",
+      "seed19_mesh_sha256": "0336afebe1f42839488264ac4a9e3639af165ab7eaa149e93e7071dcd9cea7e7",
+      "seed_reproduced_after_reopen": true,
+      "different_seed_width_profiles_out_of_16": 16,
+      "base_and_tip_fixed_across_seed": true,
+      "eevee_material_comparison": null,
+      "dimensional_controls": {
+        "length_read_from_all_root_to_tip_pairs": 1.05,
+        "width_multiplier_all_16": 2,
+        "zero_crown_max_abs_z": 0.0,
+        "patch_width_multiplier_on_base_coordinates": 2
+      },
+      "zero_variation": {
+        "largest_point_spread_chord_units": 3.3113691544350843e-07,
+        "largest_width_ratio_spread": 1.2833128875122668e-06,
+        "cross_section_count": 17
+      },
+      "variation_0_8": {
+        "largest_point_spread_chord_units": 0.46636220067739487,
+        "largest_width_ratio_spread": 0.4043560671474589,
+        "cross_section_count": 17
+      },
+      "zero_density_vertices_faces": [
+        0,
+        0
+      ],
+      "density_count_vertices_faces": [
+        [
+          0.04,
+          1,
+          77,
+          64
+        ],
+        [
+          0.16,
+          4,
+          308,
+          256
+        ],
+        [
+          0.36,
+          9,
+          693,
+          576
+        ],
+        [
+          0.64,
+          16,
+          1232,
+          1024
+        ],
+        [
+          1.0,
+          25,
+          1925,
+          1600
+        ]
+      ],
+      "existing_leaves_exactly_preserved": true
+    }
+  },
+  "result": "PASS"
+}

@@ -1,0 +1,2609 @@
+{
+  "status": "PASS",
+  "runtime": "4.3.2",
+  "platform": "linux",
+  "cases": 100,
+  "method": "Native Append in a fresh existing project for each asset. Material assigned on receiver mesh; collection placed as an instance; object evaluated in the scene. Source copy removed before reopen from another directory. Snapshot includes local geometry, light transforms/energy, or material shader graph, as applicable.",
+  "verified": [
+    {
+      "id": "001",
+      "kind": "Material",
+      "name": "001 絹の綾",
+      "file_sha256": "d61ef87836102591c9ed0c9c3a2ec88a9dfb974765889badab95e2ee6bf9a62e",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "0f45dcdc695a4d18af57d484badd3974a73ea25c9cccaeea8e65827c772b17aa",
+        "gallery_rgb_mae_8bit": 1.1928
+      },
+      "nodes": 9,
+      "links": 10,
+      "shader_sha256": "4149fe144eaae5bafd36e165e44604801084f3dc6438098c0b75076e798569ea",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "d348d55fd0fcef17dd100f4d5b7355c73faaa4d88049fa5d7999ca5c06c8f755"
+    },
+    {
+      "id": "002",
+      "kind": "Material",
+      "name": "002 刺し子の破線",
+      "file_sha256": "e75165c899c8bb84e9501e0f9b43b9d8ad9a09e790012dde86e0cd2df3d5e434",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "14f46bb121e79a34ede66c3096ffb87fd19168123e02fad65f2e79006aeed049",
+        "gallery_rgb_mae_8bit": 1.2739
+      },
+      "nodes": 13,
+      "links": 15,
+      "shader_sha256": "64d3cadc4ba76a67ffb4df62b8936847b9acf2fccf4cf9e9c4d76393a42fea1e",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "f9708fb46b718f15fc975821f236d22b69e532b36db3ab84696911692d5d5c9e"
+    },
+    {
+      "id": "003",
+      "kind": "Material",
+      "name": "003 平織りの麻",
+      "file_sha256": "f0485da921fc9fa96b2f87e85cb58dbbee9466092d10a642f5277a0af17505cf",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "0e337800d203f3e37a078385b40a87c64b06518d31c5247b5f6ff223a55a2625",
+        "gallery_rgb_mae_8bit": 1.1976
+      },
+      "nodes": 11,
+      "links": 13,
+      "shader_sha256": "bb697cb0a48bcc3c0cd5aa6c9840c37454da0ee1cc2e59f25ae191b144d78b50",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "85e58b00ab2048c0309f667eab6926b4605c333704845195431644b9f082617e"
+    },
+    {
+      "id": "004",
+      "kind": "Material",
+      "name": "004 積層合板の木端",
+      "file_sha256": "c83726c4e543243af178c65d5f39a2a4867526b87a8e85337cbe59aef53e44ea",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "2d453123e3c403c28ab90350520b52d3c5dc224d8afad1e195e0898860941f4c",
+        "gallery_rgb_mae_8bit": 1.3176
+      },
+      "nodes": 6,
+      "links": 6,
+      "shader_sha256": "c5f5113fb03b3c1802e151e6b7a69cb039d27f648ab30eacab3b4f32fa6987e8",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "d5cec84c376c149368a1f6355786ef4da0dec73d1958c8f633647d96962332a0"
+    },
+    {
+      "id": "005",
+      "kind": "Material",
+      "name": "005 輪切りの年輪",
+      "file_sha256": "5cf855cdef86e89b108761118e55b30026f03bd15e110529508c53c71507f8ef",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "12d7f2503ee217befd476c6cd19a8f1b1070e97459591b7428d1ddcf02d146a2",
+        "gallery_rgb_mae_8bit": 1.3071
+      },
+      "nodes": 7,
+      "links": 7,
+      "shader_sha256": "6e3e24bfd1dc908895d1a844df7b04c777b4b130789e32352755b15b017f07df",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "3033e7d4f459086c8f2c3b2cbfc8349f9d253f96e2cf83c754aa11ffab3450db"
+    },
+    {
+      "id": "006",
+      "kind": "Material",
+      "name": "006 ゆらぐ板目",
+      "file_sha256": "7680dd22fed939998d4f1107e4e5fbc2b5335701cbc06c2c2af0c84cfbac8814",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "af9e51d09be50b729dd0e375b0f733fecc12f4acc429c89f5057b4b8bd56fea3",
+        "gallery_rgb_mae_8bit": 1.4171
+      },
+      "nodes": 7,
+      "links": 7,
+      "shader_sha256": "45c611a24cd4f72955a7bc832cd3b78adb665737f82324f3103f884a7f7aec8f",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "d35dc51051183c73440a3a14eb44657be9838cdb3c63eab7830a06af55592a37"
+    },
+    {
+      "id": "007",
+      "kind": "Material",
+      "name": "007 青磁の貫入",
+      "file_sha256": "3a3ebd71d29a227a2f156945fe3e911e2c12d7df8f09e22e0bd70f03a9defca5",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "789e758df500561f00b6f802398b918eb8c15b5718de279e17d8fdac83be7584",
+        "gallery_rgb_mae_8bit": 1.2347
+      },
+      "nodes": 6,
+      "links": 6,
+      "shader_sha256": "931f2f4676165f76eea7037a6c346ced4a166ac359f2b40f862e88c7dde65e28",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "fd7efb4fcabbb7aace4b4653d933af70f9eeed1172706ee14fff64b521036868"
+    },
+    {
+      "id": "008",
+      "kind": "Material",
+      "name": "008 飴釉の流れ",
+      "file_sha256": "69052b4ee5463f3f6b5002390a91bac80d9350e2a2418f724ab75f20c6261535",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "b5aedb44699d3c6cc6568911a3a087c3f4a0a5fd3a15e3fff1150550b446f8ce",
+        "gallery_rgb_mae_8bit": 1.3041
+      },
+      "nodes": 13,
+      "links": 17,
+      "shader_sha256": "70f3dc67aa9b41b045d67398c62619c15d1bcf8d89477621a2593099f5efe8eb",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "5aadf0e02cbd423b7fa108db95e15854ee993a92cf1ab1d4d137af19f22c3a7f"
+    },
+    {
+      "id": "009",
+      "kind": "Material",
+      "name": "009 短冊彫りの器肌",
+      "file_sha256": "715a67f0ac44140d94a3481935d990798afe06f922aee6051e5bb0575bcb92ac",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "7ac85e48779cd99d3db71692500400f514f217f1f8fa553927dd8021b862fdcf",
+        "gallery_rgb_mae_8bit": 1.3028
+      },
+      "nodes": 7,
+      "links": 7,
+      "shader_sha256": "4bc066d3ab609da89f762c8a3181cf057b8147605e09a3f6936e7ddbfee0190f",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "98c329f1d647709319f2c5b20fc5eaa7be9c241cb2c527dd5fbe1c33e6db8664"
+    },
+    {
+      "id": "010",
+      "kind": "Material",
+      "name": "010 鉄粉の化粧土",
+      "file_sha256": "b8990d0018574977f93a1bca2d756b9c80e089c9601843cd0d8e15466fe840fb",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "ac4d0fd090086e630de326483cb14b6c23650e90f54fcb07cad366d1f478b0f6",
+        "gallery_rgb_mae_8bit": 1.214
+      },
+      "nodes": 9,
+      "links": 10,
+      "shader_sha256": "c9bd4e242d169d46366585d98a8e44ad1dfc651bd488dd17f1fddf2fa8a7dbd3",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "c4949f58226af8809b1e8c6eb672857aae51e2500afb7bdcd6e78009d1f6000d"
+    },
+    {
+      "id": "011",
+      "kind": "Material",
+      "name": "011 鎚目の銅",
+      "file_sha256": "646bbab8e0562e0f677e99c2bb5cdeffba5e822d888d2ebb71304ef1705900a1",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "9aed76c577674334463eb798bc4dacf09dc3997d6f40f5aab9881c314751bded",
+        "gallery_rgb_mae_8bit": 1.3349
+      },
+      "nodes": 7,
+      "links": 7,
+      "shader_sha256": "2fcd82982a95a980225291e6265ba450db8911ae58f6e23fbec184bd733168c9",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "ad0d7782af70596fb51c48ee3c0301908ff6c2426f5f3d51045584b37449e6e6"
+    },
+    {
+      "id": "012",
+      "kind": "Material",
+      "name": "012 一方向の研磨鋼",
+      "file_sha256": "154910bf539802ea34dbab4ad2edc94f8f9e545e52d1ae9f3829de29d0c12f94",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "326a89806408292db0b4fee17bd6f052f49090a8bf3005de8fef211187983f2a",
+        "gallery_rgb_mae_8bit": 1.255
+      },
+      "nodes": 8,
+      "links": 9,
+      "shader_sha256": "525778f250d7089f7d72bad73293b9b851384c4a5b977fb1638112d6cc95217e",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "0bbf9f0639178ebd8a3c8aab58392894bcc1c96eb60ff88baf1cca5afc9daa2f"
+    },
+    {
+      "id": "013",
+      "kind": "Material",
+      "name": "013 旋盤の送り目",
+      "file_sha256": "ca7c710e6d0c45b7a99d57bb0d072e95b51813982425a5509d0d1cca98f337c6",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "f244e48fc66c49e0aa2b71a649208dca4b5135f5b95b984172778a0bdccef74f",
+        "gallery_rgb_mae_8bit": 1.2434
+      },
+      "nodes": 8,
+      "links": 9,
+      "shader_sha256": "ac72724d46bf3f4779b6314f8e63fc87e6bd53f2fc80049f83b787fce8b5474e",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "d8b702f95676a4ba5b4e90b1ace22eda4d29ec3df4774b6cdc850431a580f13b"
+    },
+    {
+      "id": "014",
+      "kind": "Material",
+      "name": "014 緑青の銅板",
+      "file_sha256": "aad5aa88f80588c420be95d3847babadbf0145bd4c8679643f9564398d62dfbd",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "3e7401e98e75014db56ea4a078afe04025b1597ef8eb2d52d784c5b5b91c8edf",
+        "gallery_rgb_mae_8bit": 1.4362
+      },
+      "nodes": 10,
+      "links": 13,
+      "shader_sha256": "6e3323cc85d1585a4e8d206737d9350e29c1ac9e6233d76852319219c5920aad",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "0a6f97b49b106400b501107defc56f6f67a5797aae6a0d803360d3031be1aef4"
+    },
+    {
+      "id": "015",
+      "kind": "Material",
+      "name": "015 菱形の滑り止め",
+      "file_sha256": "4b728309230a2e9684fadebd6b49b9b93923ebeb06478521da3deea080c57fda",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "e1333364a793a854060f96bf8e95a1534ff2a040f4b4e3e4ba8029bac56f4cf7",
+        "gallery_rgb_mae_8bit": 1.304
+      },
+      "nodes": 10,
+      "links": 11,
+      "shader_sha256": "c22a9d4b8e59c2651691dd2202430e8211e638b184d230fd85af8f4e0b4150aa",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "659897681a8f06853db6da3a9451f9255dd147df3e7a87e10ed27228fa926439"
+    },
+    {
+      "id": "016",
+      "kind": "Material",
+      "name": "016 成形ゴムの縦リブ",
+      "file_sha256": "d3526674718d3a0b0dd4a271bf5a3b047b86ece9031a8971131f2be0a7a593ed",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "d3bcaf2511adb5804cf590e5956a5e9ade4265ac4d775bbf7339705cae457272",
+        "gallery_rgb_mae_8bit": 1.249
+      },
+      "nodes": 11,
+      "links": 12,
+      "shader_sha256": "61c9e52a69cc08e5c9cad996d780898145e31ad207aec7b6c6ae0c30efc11e67",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "46368a6327c71e1c85597d1c01bc466a41aa83ed46f38315c47e97cc79d8a3db"
+    },
+    {
+      "id": "017",
+      "kind": "Material",
+      "name": "017 圧縮コルク",
+      "file_sha256": "8c1dc16c85891d86a1b547d1fb4ecd5ab27a1b2c006da7b23e4d6b484e045100",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "b81f4ab09ebd4aa03721c47fc1706582662bda4ee0375d4369966ad2b183bc30",
+        "gallery_rgb_mae_8bit": 1.3926
+      },
+      "nodes": 9,
+      "links": 10,
+      "shader_sha256": "cc2c9788d4fbdea95412c936aa0b06dd7a6e58a0c53cdc253c70d9d49e2d6812",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "d6d02adda37a00e53f636ba6b1851e886617ad1baef986d60d1be985e9c50d70"
+    },
+    {
+      "id": "018",
+      "kind": "Material",
+      "name": "018 大粒のテラゾー",
+      "file_sha256": "206a867fc68d78ecc95a444b7f5c6e383f3c7d3c78fc18a3f2aa70993abdcd18",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "6f37a28710f00ddfb62be5f2fe47fa80a8e03253d5040e949b516bc7bf32c7c2",
+        "gallery_rgb_mae_8bit": 1.3454
+      },
+      "nodes": 9,
+      "links": 10,
+      "shader_sha256": "47197a7a957173e09b2e9de71ff941e39d22c91d42a87b18541f93022f2fc930",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "6f39ce5739ae6ecccf942cf5ab1d75140c09db0c61e12ce487f0e10063a729bf"
+    },
+    {
+      "id": "019",
+      "kind": "Material",
+      "name": "019 墨流しの大理石",
+      "file_sha256": "77c0aeb37703dfab655ae1037e1f85c0872f833b9d870f45d6b4638e79450b45",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "1b6a617688b96b4876ad18d1471b8b41de0f4d7515d1f96da401ede2ee204f37",
+        "gallery_rgb_mae_8bit": 1.3221
+      },
+      "nodes": 7,
+      "links": 7,
+      "shader_sha256": "60c3ee690bce5a823f605676bcc25e172833cad70cc5dfd409e6f7f67c9fca4e",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "abe81e4fd67413335bc728ac9f8caa4cac8b9d1b4c069eac119b38df22adb74a"
+    },
+    {
+      "id": "020",
+      "kind": "Material",
+      "name": "020 層の剝がれた粘板岩",
+      "file_sha256": "83d5f01ae5449c42e06db3c4c0dc5445dd5267de62cb221fa57247106dbd99b1",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "a233c850c01a28a802bc518d11d65ccd88678d8bfe7bfd085c4388bd0f47f46c",
+        "gallery_rgb_mae_8bit": 1.2365
+      },
+      "nodes": 9,
+      "links": 10,
+      "shader_sha256": "c61acdff65f6538357d998f6bf63f14e8882eb4083c21065a5c60181e72cffd3",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "0f2ce69394211d9ce657045354bd056c51e755b67d2790cb7617a449158952e7"
+    },
+    {
+      "id": "021",
+      "kind": "Material",
+      "name": "021 乳白の蝋",
+      "file_sha256": "38370b00f92907161046318ba709247a0e2cb4c49d00f1f36f6421a4f3d0b39f",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "c97e946f9b1db0e3112ae028d3d84183229ee4994d627c98ffad125de73dce4e",
+        "gallery_rgb_mae_8bit": 1.3118
+      },
+      "nodes": 5,
+      "links": 4,
+      "shader_sha256": "26e93d914f8b73ae98fca7ff6e4a1dc4487052712533ecb4c0de822825d54dec",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "f383858c918711054a3fd77684168da127aee2ff7c5f2e852c0924a850001ccb"
+    },
+    {
+      "id": "022",
+      "kind": "Material",
+      "name": "022 網点の二色刷り",
+      "file_sha256": "dd332c5f24d5143a75f3e8767186d86daa69fa4e27fab104379101c1d38a97f8",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "145e56de6fa572897c8493b29fba13d12aef66fc3433c0646d4dc6c03f6eaab4",
+        "gallery_rgb_mae_8bit": 1.3938
+      },
+      "nodes": 10,
+      "links": 11,
+      "shader_sha256": "33182fe7c944062c53255fefeab70465f7e33bd3559c4a0d0c54080b9b84284a",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "573e4d67d3436febf260a697fc3fafb47b62818f035d1122562efdc04c2f7477"
+    },
+    {
+      "id": "023",
+      "kind": "Material",
+      "name": "023 段ボールの片面段",
+      "file_sha256": "7ca66f3ea0de3556f3a3d9caf6880e674ea125ac0094ff13cbf0781f7dcafe32",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "35ee2e92ed8d283a68a60b5aba85b43282c9a16ed04b905c615a9abd6640da2a",
+        "gallery_rgb_mae_8bit": 1.2406
+      },
+      "nodes": 9,
+      "links": 10,
+      "shader_sha256": "9caa410dd2dae144dcbfd1bd6ff7b59f9334716c5be14ccde2f4271573167ce8",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "a34fec20fb57852044a858b29699f2f7091689343a4c258adc4f4cbc00124ca3"
+    },
+    {
+      "id": "024",
+      "kind": "Material",
+      "name": "024 溶接ビード",
+      "file_sha256": "0781014badfd904599bf49a3c1195a680813a0a82c6ada6d6e4777452d6c97f3",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "cbdfd08909a7132179f2c4dc10e7dcb290dc67df38a1aa25dfac9f337cd7049e",
+        "gallery_rgb_mae_8bit": 1.2979
+      },
+      "nodes": 11,
+      "links": 12,
+      "shader_sha256": "fbdc4035a1920133dfea6d3ae951783b146e0e20d51faf3bdd85655f2f5df766",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "282f5bdf975e317d6bec813b2728816651454a51f313f519b161b28ecc772aa7"
+    },
+    {
+      "id": "025",
+      "kind": "Material",
+      "name": "025 欠けた焼付塗装",
+      "file_sha256": "df54cd5e9b04b061e83fa68c89b9c423bc10344491a32055a671a6ab2db17ff3",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "940b7f49091f6a29c1b6b318c82f556aa3104ed05a8b38c6f4fc363e661790b9",
+        "gallery_rgb_mae_8bit": 1.3192
+      },
+      "nodes": 9,
+      "links": 11,
+      "shader_sha256": "d9f5283c4540290afcb7616e9dabac6a88d982a33fae67043b95c24f57b3fd62",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "dfc82e42b2ff7bd0b00a244685c289910c77b9c4d791c15faaca40f21c01a20d"
+    },
+    {
+      "id": "026",
+      "kind": "Collection",
+      "name": "026 北窓の大面光",
+      "file_sha256": "d49d9673802a524fc9dab075e9576ecc8e04c47ef0eb3eab38f6a4d41c4f2593",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "afe54c44cad712eb3325391045b15bf1aed4075d3e8c05dd537d064bd700b3f9",
+        "gallery_rgb_mae_8bit": 1.1889
+      },
+      "lights": 2,
+      "objects": 2,
+      "rig_sha256": "ff6a1b77f7e0f0a5bf20bc15574663b3c9d59820a77e39d4e40419e4c42a8114",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "8a85fbb41999f3dbf82dd81f215eb818a4c9687bc028c23e1b3a2e7a6cfa8698"
+    },
+    {
+      "id": "027",
+      "kind": "Collection",
+      "name": "027 輪郭を割る片明かり",
+      "file_sha256": "56bf4379dc47e54c75d041898a6f6987ed0d74e4b63b304c1279f3c226cc8197",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "0aa84e72e459592ba75df96e21e24f9295e2b829fe22da643c7eb227267f11c9",
+        "gallery_rgb_mae_8bit": 1.1817
+      },
+      "lights": 2,
+      "objects": 2,
+      "rig_sha256": "f6368e7463dd1c67e5d6bfcab93cd2a665b0a04f007d094660d03338eafaf963",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "91f6eb7e6cefc308a87f936fcbb345d1ab6b42dacd587354432397ab960370e8"
+    },
+    {
+      "id": "028",
+      "kind": "Collection",
+      "name": "028 鼻下に落ちる蝶影",
+      "file_sha256": "ba3c813bf5e4d1a2dac9283a843579f3d7ae1f73f0ed9c9eec6ea63cb2424f2b",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "535d647245524f8b6ddf1edd9b760a0b7c0dc87ccef90490c5af12dddaf2cd64",
+        "gallery_rgb_mae_8bit": 1.1671
+      },
+      "lights": 2,
+      "objects": 2,
+      "rig_sha256": "808a0ad2bb321e472e90032293c9bb8b8d2dcecd1feb92d0ac3aaca91a68def3",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "4fb655aa71b2585de2e44c780eb4d739d49b083a4c6630b840a1da1f93db748d"
+    },
+    {
+      "id": "029",
+      "kind": "Collection",
+      "name": "029 黒地の二本縁",
+      "file_sha256": "b83d09a9c1129386c481f76bdb9769c335d522fa847530825018c45bbdac247b",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "553b6f3ccb41ab3d2562d8491c9a44db7eeb4956f16e66aed94cce069a535d21",
+        "gallery_rgb_mae_8bit": 1.2338
+      },
+      "lights": 3,
+      "objects": 3,
+      "rig_sha256": "fef0ef1c2a72df5ae4de6ef0c7fffc93dd0767b5d755d5e3bef41ab54195083d",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "8f2e1dfe9d8e363a9c94ee947d729d7bee687d849d8c8426445f08a45e3765e8"
+    },
+    {
+      "id": "030",
+      "kind": "Collection",
+      "name": "030 天井の紗幕",
+      "file_sha256": "c41f1a7712fd9dfeb4c15f07a019b7c79dc5c6f783a999a9a01731902c8d2a75",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "6b10fd82e0ba036f42f5c5b3570b2828e09d7258af1cd69d99218b39a2a598ed",
+        "gallery_rgb_mae_8bit": 1.1495
+      },
+      "lights": 1,
+      "objects": 1,
+      "rig_sha256": "f18f2d541db1e2af15848ae1136cc19292dea7d43479a041d5849b263c6937ca",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "26bd8fc68c060f08eb2a88e3ea18db82476613ec399f12330135c732bf7d94c1"
+    },
+    {
+      "id": "031",
+      "kind": "Collection",
+      "name": "031 地平線の長い影",
+      "file_sha256": "8684e3f6146c649794c4c3873d1e37c9de7cdf83a7b135fe8e003a0d68d649cd",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "82db60534e85d3f378ae00d1a5fd1e0b0dd8d81542e5ea449c0029b09e2aeddf",
+        "gallery_rgb_mae_8bit": 1.1738
+      },
+      "lights": 2,
+      "objects": 2,
+      "rig_sha256": "562a7906b7d2589370702cbc0366f909305decfcec793a188a5bbf2593637cd2",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "a6779c201fec991afde6dd424c7759a0916b2d854ff484b6619f786277400f19"
+    },
+    {
+      "id": "032",
+      "kind": "Collection",
+      "name": "032 円舞台の追い明かり",
+      "file_sha256": "0bb3501b14ddb3dc2aaaea1f5c8294869db2d64529ba4c34dd1a0577848fc096",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "54688f2ef0e3b4e0e0840c8161d77aeca5be8fe5d6b7f44a13f2a291617014cd",
+        "gallery_rgb_mae_8bit": 1.2303
+      },
+      "lights": 2,
+      "objects": 2,
+      "rig_sha256": "66dd34fd9fc97eaeb7a1a935ad76272a0ad59582eef59a350778e1f1715e4270",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "c94c030e9ab2a70f5227bc7c0ec96efecb5cebc3cc727c4d369f8f7029b5723d"
+    },
+    {
+      "id": "033",
+      "kind": "Collection",
+      "name": "033 斜交する二色の舞台",
+      "file_sha256": "66345598573ed6e005c7cbf18d4508a792c59c471f5e1d48a46783843716e684",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "92e1dfa7c1a5c36f1696c27eaf451803bab0f77422a3c4a24eb80e79089cc4f5",
+        "gallery_rgb_mae_8bit": 1.5376
+      },
+      "lights": 2,
+      "objects": 2,
+      "rig_sha256": "8cc30f2982ddea0c4023cf9b05c079b3abff39f1d13579136fd1340536483b50",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "62f93e37cd5ccf56c8ee5c0ae63d1ebe2f7ab1aa865300eb5ef0c69bcca50fc7"
+    },
+    {
+      "id": "034",
+      "kind": "Collection",
+      "name": "034 床に抜ける逆光",
+      "file_sha256": "f015ef7d3d057c6c981625fe49c47221616a3f98675bffd39a297c2d4481d289",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "e23e07c41141e0758dc1cfdfbd6c27bfdc5abf2313d3f31927870548ba1c9401",
+        "gallery_rgb_mae_8bit": 1.2725
+      },
+      "lights": 3,
+      "objects": 3,
+      "rig_sha256": "34a4e95ab91831d6229df298d3e9a10f16e2f75ec3fb233e5604ee58b10d4f73",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "d50aa80b1bf40ff9da59a35104c9b2dee53df6f3d74482cf3263cc94aad2e37d"
+    },
+    {
+      "id": "035",
+      "kind": "Collection",
+      "name": "035 上下の貝殻光",
+      "file_sha256": "89c26f380b8c0ff1908d49ebbca368433d3c8f0253d1375aa5d534c858029e98",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "a02454c274377f59b52472bb5548b979d061f425db7f6ff42741dd795091520d",
+        "gallery_rgb_mae_8bit": 1.1724
+      },
+      "lights": 2,
+      "objects": 2,
+      "rig_sha256": "b630db0312f8e2ad5fba073ef2fd98b809eac219820489368b6a0f7ecb120edb",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "461f7186c7d4a25dd51e3410a6e3d09f12001bd6f060e6896bc418608a770c76"
+    },
+    {
+      "id": "036",
+      "kind": "Collection",
+      "name": "036 漆器の縦写り",
+      "file_sha256": "7bc7f1ddf6eee06af50f0fde963bdad0178e2fff7ad418e9d20ddeb78f8c93ea",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "8622474c70ab3fd6b6029540a2d380539e6fba9cad9ff85b9eb74420c469edc7",
+        "gallery_rgb_mae_8bit": 1.1696
+      },
+      "lights": 2,
+      "objects": 2,
+      "rig_sha256": "4f995d2971b1f3d4c52f1844800b964bb3146c86d5077e7335e4f00f7c75e977",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "f279a8c227865e3a0f5edaedae4e04288a43e183a7957c5d18a777cbafe263ad"
+    },
+    {
+      "id": "037",
+      "kind": "Collection",
+      "name": "037 作業机の三連管",
+      "file_sha256": "a54695e41e68342b336d87ab791ddd595061d8f958b7d7c8aeee29d18a63f360",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "18d527e18300afc116f1e8c3ad8adacc2de6e9ef44789194e9caf4bd016198a7",
+        "gallery_rgb_mae_8bit": 1.1182
+      },
+      "lights": 3,
+      "objects": 3,
+      "rig_sha256": "2a306e6bd53801bd8ae6090571a28372b13359f1b075d5eaf9640b566ecf783a",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "c94849fe81b9dc7ef94b41e39616cb8d62c15e6cdff8cdad4b5c9835403da2f7"
+    },
+    {
+      "id": "038",
+      "kind": "Collection",
+      "name": "038 回廊の光だまり",
+      "file_sha256": "c77051dad4d4f015d58c38378419389112c8cacf46ee0fa8945e331e9e41c0f9",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "228e425aee38bb8232b801278355c8199eca409366b45f88a5134e93bad83635",
+        "gallery_rgb_mae_8bit": 1.3067
+      },
+      "lights": 3,
+      "objects": 3,
+      "rig_sha256": "92c5a80d1f2ddd51552eac17af269808a231049a55a042b325390883e393e1b4",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "86cfec9a65b1c3d2adea51ffb825b508f8f3baa3006c7f2011ba08ec516c3855"
+    },
+    {
+      "id": "039",
+      "kind": "Collection",
+      "name": "039 舞台端のフットライト",
+      "file_sha256": "9f836737132671484b899d73b5a5ea295ff0496e04893ce8c607e322153dddb7",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "a37a2011ef4a1bce8ebb407a1dadfede70aa0a88569e9734a3b897acbc406bff",
+        "gallery_rgb_mae_8bit": 1.3423
+      },
+      "lights": 4,
+      "objects": 4,
+      "rig_sha256": "9e5ad724666d4c7fa65ded22f86cb76b4529711eba8eaf058c2f40ee47ea4980",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "7a98465386a170ae6d482131015f65053e51b8ca322a80a0c3557a433f5875e5"
+    },
+    {
+      "id": "040",
+      "kind": "Collection",
+      "name": "040 ずれた二重影",
+      "file_sha256": "544b867eb9d70a9024e28f0bf7b79514e86fdcf68337d542850aeb3c5255a348",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "f16603b7a22b3488a5abe19b77342a06f54a8947edf5bbd6e838102884f755b7",
+        "gallery_rgb_mae_8bit": 1.205
+      },
+      "lights": 2,
+      "objects": 2,
+      "rig_sha256": "8cfecbc2f8f34786b0cfb63bf25796127bee7e0b22b74bc7545d740cd0c4aef4",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "d99d11656fd85322989f92756211adb04da1e2fc617616831d0e47eca9bf6461"
+    },
+    {
+      "id": "041",
+      "kind": "Collection",
+      "name": "041 十字桟の角窓",
+      "file_sha256": "5aec1ebe3b81b552dad1a2f78febf362d734d17e022516a009c481df39b807eb",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "554bb9056fb2b9c3a6385cc6e29ad16192680372ab9c98031cd3f5d97109fd47",
+        "gallery_rgb_mae_8bit": 1.2939
+      },
+      "lights": 2,
+      "objects": 3,
+      "rig_sha256": "458cf2e71f92cbf2b0a2e502d33bcbf16f157beef27f1758e5f79663e5b1f5b3",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "35e7ad27ba2d7375b9559c66d6e91f652f1672f4fee02cf7c7c1a69867552950"
+    },
+    {
+      "id": "042",
+      "kind": "Collection",
+      "name": "042 ブラインドの水平影",
+      "file_sha256": "8e2a533c21a980992ea97695a4ef51f56125a591cf7f5f40f7bad3494b636ee2",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "8eba72805c21d037a840da0d97c7fdbaab055f06d4ca31fa005b7e6da36b2c59",
+        "gallery_rgb_mae_8bit": 1.3186
+      },
+      "lights": 2,
+      "objects": 3,
+      "rig_sha256": "4791b657616ef07fba246c4204a7d88a56ce640abb9ec8b8f861f9430a1b6677",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "a23b8dfc59d7f5f4058c210b3582b012ffb1de4c4288d1fb518e96361208a708"
+    },
+    {
+      "id": "043",
+      "kind": "Collection",
+      "name": "043 斜めルーバーの太い影",
+      "file_sha256": "636aa86bdc0d640878863aeef0d3e6811271fcf902466bbc3e0412c47aa8fbd7",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "85f80547ed36149ad963cb279e5ef3732041f2721ca3c1466386bc5de1b0905f",
+        "gallery_rgb_mae_8bit": 1.301
+      },
+      "lights": 2,
+      "objects": 3,
+      "rig_sha256": "2358763819328a768dd4b487449769ea9e59b2d802eb61b41f745eec3d718b03",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "ced84be1637a676731e17002aeaa2697773c81d6d56059c518d327689705c71e"
+    },
+    {
+      "id": "044",
+      "kind": "Collection",
+      "name": "044 格子戸からの三筋",
+      "file_sha256": "eef900cb3f913111caad5073a069f7ac316418cf34791048179cbb5329b0a433",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "54b52050225af0dcb36e042217f0bbf6ab44ebb6e6b671bbccac2c69d8f07d12",
+        "gallery_rgb_mae_8bit": 1.3459
+      },
+      "lights": 2,
+      "objects": 3,
+      "rig_sha256": "8a65fce80eecdd82ade20db966ebdb2e22a2961c66d45aa815255fa5de0641ab",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "56e034239d9f167147149a93f235ca57804788be6e1e37ea90634c4ce5c59508"
+    },
+    {
+      "id": "045",
+      "kind": "Collection",
+      "name": "045 枝越しの木漏れ日",
+      "file_sha256": "25f9a933ef6ecbacfe9a3e1db409080a73affeade05b578edae2e2e7640293bc",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "b65fd800df784ae0f7fbe4af37711f6681f775309e47d70a1b42492b71915563",
+        "gallery_rgb_mae_8bit": 1.2811
+      },
+      "lights": 2,
+      "objects": 3,
+      "rig_sha256": "dd5fbbd8473bf644ef6fbf3d16a459ed3b79d3870adcdcb3f55693ce9423cd25",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "e879a1907ab1603be090b62a87adaaad49a945ed3f2eb24f39052814ecc2ca69"
+    },
+    {
+      "id": "046",
+      "kind": "Collection",
+      "name": "046 有孔板の丸い光点",
+      "file_sha256": "cf513cc24b333fa683cd6b6fe14662fd5efcbc331e61ee73d8a49aff0cf2ffc1",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "d42a901c4d2ee089407c05f81b22c65be976d406fa1f46e7ce5c8308da7383b9",
+        "gallery_rgb_mae_8bit": 1.3318
+      },
+      "lights": 2,
+      "objects": 3,
+      "rig_sha256": "ed2d03a3907a4e2892bd01d3d600553950da463bcd57af03287e4f7247d14b76",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "643a797edc2ed38061d5606126e540ff0b2a80e25c74f23d14d1bebf19b6c529"
+    },
+    {
+      "id": "047",
+      "kind": "Collection",
+      "name": "047 半開きの扉",
+      "file_sha256": "0d8ba065bf50767fcdf517fc3bc6d9e004c34eb8196f4b9ce00c9a8bccb8e8f6",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "4eb7604ba5780fd2c370793814b1c5e3cb0c950bcb1658ac123c05bff6d924ea",
+        "gallery_rgb_mae_8bit": 1.3094
+      },
+      "lights": 2,
+      "objects": 3,
+      "rig_sha256": "368724e7f699ee045a0a28e865b6154fda2623f22a16608b5cf820776aabf80b",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "049c424fca020288abd3b3324b2fdb35858b05f65174a1055315d472af3e0ce2"
+    },
+    {
+      "id": "048",
+      "kind": "Collection",
+      "name": "048 土間からの反照",
+      "file_sha256": "72ebbdcc24871b8e5c63394aef34df64c8ee2ae1fa68466c262552512b0e87fa",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "a1e3a975fe10d11601babe66a2bbedbd411dabded800772217487e929b293c62",
+        "gallery_rgb_mae_8bit": 1.2196
+      },
+      "lights": 2,
+      "objects": 2,
+      "rig_sha256": "34e6c32c949858045d04ef4f174dabd9577880e9646d702154c33e457736871b",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "7261151c8a4aca7e883bf040785005e25fa3dd096028cde1f6dfbf6ae29f6d8f"
+    },
+    {
+      "id": "049",
+      "kind": "Collection",
+      "name": "049 弧を描くアーチ窓",
+      "file_sha256": "694f683bb153aaf1c48cce90abf98980d228934630308249ba9a80e8ea7d7be2",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "81ce5550cf3c9c82afc4fcc9e20b876eabc327c28fd244592425abb99a4617f2",
+        "gallery_rgb_mae_8bit": 1.2767
+      },
+      "lights": 2,
+      "objects": 3,
+      "rig_sha256": "001c8d7e5778b6667a9acedd8af4df84f8a0e223dc0fe75e688582074b2a0eeb",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "dac5e1b5fa537eab17d12ff96f1287124393f513e674646b61bc3a395dae2455"
+    },
+    {
+      "id": "050",
+      "kind": "Collection",
+      "name": "050 卓上ランタンの近接光",
+      "file_sha256": "d493dd3596fe78c4080badacb8f6ef61763dbe5e27453715ada05f73ad2c8113",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "eb488090897140c43ef6dc72323b5541dbaf10eeca5afcfcfbc19f2ff538c08a",
+        "gallery_rgb_mae_8bit": 1.2068
+      },
+      "lights": 2,
+      "objects": 2,
+      "rig_sha256": "2d7b3c31c2c547656c003b9d424fb58971cac9baaa5f612803d4735712a7eaab",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "516f5ef00583a7a6200966cd509f87970a5bf135b6a826edabee224f4bac316f"
+    },
+    {
+      "id": "051",
+      "kind": "Object",
+      "name": "051 二溝プーリー",
+      "file_sha256": "666d3e51d3e328f04dc1d88b85bcc2433e414f96f71ec796262dd799e16e214c",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "8a0a1ad02d5ae1c99c6e404bef261997daade7efa5df36493435f05eaf1ad3df",
+        "gallery_rgb_mae_8bit": 1.3386
+      },
+      "vertices": 8384,
+      "faces": 8384,
+      "positions_sha256": "9d346105218b4aa0c684c3c10dda694635247a65ec2ed4582f18455ee1a7dbce",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "8dabae0c998a2a72471eb4de4b2c3d29cd95ed4c03ed4ecffb043c46e3f4ae24"
+    },
+    {
+      "id": "052",
+      "kind": "Object",
+      "name": "052 櫛形ヒートシンク",
+      "file_sha256": "c0adadb165ad02b0cc33ef07fef7051d0d0f6958b6a72c41c9b089a47c63a82a",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "ad0e69c483f156ac658e859675ce262e61518b1273d5dc39c10c7a6374c63aaa",
+        "gallery_rgb_mae_8bit": 1.3286
+      },
+      "vertices": 3320,
+      "faces": 3384,
+      "positions_sha256": "906a68083c66db86bd7b66873552871047142490a8215d377e7660f3b136207a",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "e33d1c7812bd7f9d9a67988080e1e5a540aeb43ea98dd802abb006f57918fdc6"
+    },
+    {
+      "id": "053",
+      "kind": "Object",
+      "name": "053 自在キャスター",
+      "file_sha256": "33f856a10a0315d34d00273a88a11963ce0b56bc291f2d88f488ef2f60e18de4",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "fdbb472560e54b78a646363794ff629d6373d89018babe8be329682fee3abaa8",
+        "gallery_rgb_mae_8bit": 1.2333
+      },
+      "vertices": 4842,
+      "faces": 5006,
+      "positions_sha256": "cbb31d18c94437a7830b0877acb5066011dd82635df9b845f8e59b253dc50d69",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "86cf07a46922cedf60288751cf8beedd0e8ebb57bbc280e0e435ea5ff5070aa0"
+    },
+    {
+      "id": "054",
+      "kind": "Object",
+      "name": "054 三連ローラーガイド",
+      "file_sha256": "96df219e07782c3246e5c0e7eb0ba5c4beaf58f0306d5b275dd39d2424a1aa4f",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "8b333fbb694d15122da3537c54f2d09d37129c403de9710bd07d2f8197c2f8a5",
+        "gallery_rgb_mae_8bit": 1.3225
+      },
+      "vertices": 5586,
+      "faces": 5982,
+      "positions_sha256": "819c125970d154af5f3e49563ad4c467e121d48718192fd074568f37d8bb5b37",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "64eb025bb584011eb006d8e5cd39200deb51ab010ebaa100eee9fa3342bcc468"
+    },
+    {
+      "id": "055",
+      "kind": "Object",
+      "name": "055 フランジ付きエルボ",
+      "file_sha256": "981bfd32951e6e2c24071e76e30d0f5a7e3c20a4863cb264df156b6de3d1a620",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "c68dc4da3943382398aec7768d4b344652f33dd395080b3548f97100f65aff9a",
+        "gallery_rgb_mae_8bit": 1.2552
+      },
+      "vertices": 6280,
+      "faces": 6400,
+      "positions_sha256": "49b93285a013018f324af5168ade7e873b60341e0c4f392a35d7601b852ba3b5",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "0f59793ce679933af7ca814009e30ce0250174db8b0c7d2ca279c14c6133ba35"
+    },
+    {
+      "id": "056",
+      "kind": "Object",
+      "name": "056 微動送りねじ",
+      "file_sha256": "3fc63686510bb91e15da7925631cd56cb437b934005043425f81c42434376574",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "ea38da032e6765fc7fb434a34262bf5015e3b81b59eb58d3e0cd143ee824d707",
+        "gallery_rgb_mae_8bit": 1.2229
+      },
+      "vertices": 12728,
+      "faces": 12926,
+      "positions_sha256": "74a1ddcb24e0b20b6201f1526ea1ac09b89ec28e91140b41456121737d4d5fda",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "2d36c451d877f780c2ef1662a1f84514dd0a46553cf69672ed72f9eae5e2672b"
+    },
+    {
+      "id": "057",
+      "kind": "Object",
+      "name": "057 台座付き軸受",
+      "file_sha256": "688bd45a69f34ddec6f2337c8397defe158ad49fbcf23b99507d3287ab32715c",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "2e52a57b96fe2c3a2ce4db59a4b6e566d7969de7671313a2514a0839d157a7d5",
+        "gallery_rgb_mae_8bit": 1.3095
+      },
+      "vertices": 3910,
+      "faces": 3946,
+      "positions_sha256": "d34671ba1d196f2130e4ae5f1a20bfbe2b303af9d2999e16ff1b4425950e968e",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "20b598a82465542cdc87b4fbb746df931e93483c4ccb86133cdb14a0aeb179bc"
+    },
+    {
+      "id": "058",
+      "kind": "Object",
+      "name": "058 握り付き手回し輪",
+      "file_sha256": "c4c8c6c4dcf7f66367d53bbeb33ae617e183e5cd1de596304e88941108c01fb0",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "b5c42a533b708313c3f03b8b56cf3ad71cb0eda463b53e779e47fde742b00cc6",
+        "gallery_rgb_mae_8bit": 1.2886
+      },
+      "vertices": 4644,
+      "faces": 4760,
+      "positions_sha256": "0936c203c296f4e71e2514188b287776d83e5360670192c497f2f43e8c067d40",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "58c119b560528cd70979f3885236bc31db177fc2224cd46158948450ec7a66b5"
+    },
+    {
+      "id": "059",
+      "kind": "Object",
+      "name": "059 引寄せラッチ",
+      "file_sha256": "268a7822500dd5a330c97c5a73ce93f7266d4fccbf95c502dfa472c1b6127d35",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "963e8fa857f2768bb56c23c3a45022ea1298ce99362de4d6acb9d46eb1b06236",
+        "gallery_rgb_mae_8bit": 1.353
+      },
+      "vertices": 3498,
+      "faces": 3745,
+      "positions_sha256": "aa90bf3034c11b038fa87bf36ee5befcb9138cf204f23777352276d90f7da1f1",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "e387023a6edeabad4dcee49c174da946230327bff734fa75edf0a517ea9bcc5b"
+    },
+    {
+      "id": "060",
+      "kind": "Object",
+      "name": "060 リブ付き足踏みペダル",
+      "file_sha256": "9ea24c7808c32a689ab839b92f394d02370795587f1b634e6e7b668e62a13e56",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "f00c7ccd2587f7979cd6cf606fe9cf62369cd388a94cb8e379f11f4b848da910",
+        "gallery_rgb_mae_8bit": 1.3629
+      },
+      "vertices": 1466,
+      "faces": 1534,
+      "positions_sha256": "eb55c39a45ad060f6fd41b29377d71d36787d053dee098918075e1a2a3b4f8a2",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "4ed6816ee4a8513db285500a083520a379a7e39d6ce88a891b21eacb7cdf6b7b"
+    },
+    {
+      "id": "061",
+      "kind": "Object",
+      "name": "061 外壁ルーバー",
+      "file_sha256": "a831b0418aa5a886c6e0bc07a5fd1bff6f3c5837f3cda0c262c091fb7e38c044",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "b772c6c6683262289b273edb483dc13dcb4c45afe7e0d8a5b1be99e3800bf625",
+        "gallery_rgb_mae_8bit": 1.3798
+      },
+      "vertices": 1248,
+      "faces": 1274,
+      "positions_sha256": "6150e62a85b13a805d56ee73ddec2309b1fb4dcf0712a0d61494f53df16cea5f",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "848b0da89806dcd244d7c5468f4948efaac259fedd13c0cf7717a57a8baa8347"
+    },
+    {
+      "id": "062",
+      "kind": "Object",
+      "name": "062 迫石のアーチ",
+      "file_sha256": "abd6e1e2f16eeee90e68cbf3005516c36afaa8a78166c7343691036f4c54555c",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "8552bd73ec9987476a3ba2695a73f8adc2452f3a2a8c75b4131d929ab01cf9c9",
+        "gallery_rgb_mae_8bit": 1.2499
+      },
+      "vertices": 1808,
+      "faces": 1820,
+      "positions_sha256": "3d3794c4ac12887930760dd7fcc8051c1d9a97fa63cf95d01ab1aee820b60f6c",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "3441682bb70bad5ea1681af601dfb0fd12c6b6aed8db1e3f48b8f7016ded7cf3"
+    },
+    {
+      "id": "063",
+      "kind": "Object",
+      "name": "063 螺旋階段ユニット",
+      "file_sha256": "e35ff580e656b21f6ff0665e410adb76c0f4e2ceb83f9f27e65b587cb840bfd1",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "e05fd70d149dc982c284368088c9459fc1c822494b6f65de268e1f3aadce2104",
+        "gallery_rgb_mae_8bit": 1.2381
+      },
+      "vertices": 5896,
+      "faces": 6336,
+      "positions_sha256": "99c456e382b39cd0f6d5c6816eb43a88ba09bcde693a9b34ac20471d85435595",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "3b21042c71b14fc68807ed8fe015afe71ee70bba3d2c62373bfe7b7c04f9d866"
+    },
+    {
+      "id": "064",
+      "kind": "Object",
+      "name": "064 箱トラス梁",
+      "file_sha256": "8c45e5185cb899914034628ce055235030a66ec5a4b466d829e2881f62533042",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "b779b339e1a117a97a55738fa7c426c558f3d2fee90eef9a96b06dcdff998bdd",
+        "gallery_rgb_mae_8bit": 1.3281
+      },
+      "vertices": 7936,
+      "faces": 7940,
+      "positions_sha256": "69a32b40f86a6cd45442d8dc168d65748c16453ec04c3afdbd0340b1d56c7d4f",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "78a6d52f1055e9993ff8939f3bf45c047c18a8c09dc48859e4ce97d4f70b9750"
+    },
+    {
+      "id": "065",
+      "kind": "Object",
+      "name": "065 桟付き波瓦",
+      "file_sha256": "e94685bcf40398411667bc828d66c73209eb4e79f7ae0eb36a5d39ca6d55069a",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "eb7f05a1bf0e4f70a8c3e19bd398454fa36bc164bb4a7b3cb2a21c01f0e32acc",
+        "gallery_rgb_mae_8bit": 1.2136
+      },
+      "vertices": 1808,
+      "faces": 1662,
+      "positions_sha256": "4f6421631c1264453c35cbd24be82bb34f649b652afde1fdc48d990971b941f6",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "391cbfac0902ea0e4958808fe7b2126f3cacce5acd6813c7a4f052c8ac25ebc2"
+    },
+    {
+      "id": "066",
+      "kind": "Object",
+      "name": "066 菱組子の建具",
+      "file_sha256": "0dab32fd0ca9974a9ea618b0332a27762985f22a63836c5384c9d31725c22885",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "8aa3a26aca415ddcee0658665ba485cace25958c903e1d4b4966c634b161515b",
+        "gallery_rgb_mae_8bit": 1.3915
+      },
+      "vertices": 2112,
+      "faces": 2156,
+      "positions_sha256": "b872de7f8bb132b0c9361e0821089707997b7813686de148fe4318d95e77c594",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "6054dd303a11716834f4cc5f55d709afda23bc529ebf2863b8123734a6a7caa4"
+    },
+    {
+      "id": "067",
+      "kind": "Object",
+      "name": "067 三節の鎖樋",
+      "file_sha256": "ef4fc6e7874cddb9af32fe8c1a0b59ce84ba11d70bf142a503d59bb6c86d7768",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "bb82d17c18bb3ae35bc5d4a48b48fe07a1f33aaea7b2946c682364d5331cfbfc",
+        "gallery_rgb_mae_8bit": 1.2337
+      },
+      "vertices": 18480,
+      "faces": 18486,
+      "positions_sha256": "b428052fd249efc4035fa1e477e90d6a4b6190fcab36805901c7d7f87a70aac0",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "09f34c1c71e6d540fe9d0f1761a8d23e66d3e2134d13fa5702d4fabd8d95e256"
+    },
+    {
+      "id": "068",
+      "kind": "Object",
+      "name": "068 タービン換気塔",
+      "file_sha256": "1c4de6b24f8fbe69f2b5692bd521680f9a91e27ea2a95b88c6ffca64ac030214",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "3f53165cd7e1d07a0bbfc49550525d4e4233d5fea282b03e313b5176e44aa922",
+        "gallery_rgb_mae_8bit": 1.2607
+      },
+      "vertices": 5126,
+      "faces": 5324,
+      "positions_sha256": "3feda6bcc6e99bbe98591b633705de7420cefacc17648ca7f264f76aaefbd8d5",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "c44780b00c7a3ba7484c89151895470b2bca8554c27648d371f06bce1a9721f5"
+    },
+    {
+      "id": "069",
+      "kind": "Object",
+      "name": "069 木の持送り",
+      "file_sha256": "bb897d35ea599770e045c0c3f5856b5b5a73545da8605ce39507f9f14d56c4f2",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "56a34e81f150cafc960d623cf748fe3a44fd4b8cb208d1ee7a7224eb5688f0ad",
+        "gallery_rgb_mae_8bit": 1.2381
+      },
+      "vertices": 1140,
+      "faces": 1231,
+      "positions_sha256": "ceef96f5581cbf8f376dfffa5297881b165697c7ac29621b9587b6aa7b017501",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "e24ed92297a781669c073be4246a70e2c1e95c13e8c1b60ab50f2c95d19941c8"
+    },
+    {
+      "id": "070",
+      "kind": "Object",
+      "name": "070 八角の頂華",
+      "file_sha256": "98130d3ed1b8dad1ce414ecbaef786b763ccbe620d0bdb5e8be4f9a9fedcca5f",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "3f0abdcb5e32863f0a423fb03ce1f8ce4b7d05e780ee33f357da11f7d4156b1f",
+        "gallery_rgb_mae_8bit": 1.1981
+      },
+      "vertices": 1878,
+      "faces": 1946,
+      "positions_sha256": "3f51dd91798ac7d551acf42ea4fd4057782f68b5a31728bea53d05f3975950d6",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "1588fa83fab1fd55f11a5ad701fd90994493d242bd625ebbfdd933cd88eca873"
+    },
+    {
+      "id": "071",
+      "kind": "Object",
+      "name": "071 把手付き透かし籠",
+      "file_sha256": "2c0287f2923059c06ba9cae51b537d5c65e0fe87eac2d5bdba2f0a15796003fe",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "3fce5e53422776283a5b65515361cac4e118d862c239c6de1795c839ec56d84b",
+        "gallery_rgb_mae_8bit": 1.2979
+      },
+      "vertices": 23190,
+      "faces": 23382,
+      "positions_sha256": "5d45026fceeddb1cd4f9934de16b7bbbb61a5cfdbfa199ef46b1fb01b0c1017d",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "105831c1811b748f69b0d5972f16a28da048be76e95d7ae258b18d0fe53a1734"
+    },
+    {
+      "id": "072",
+      "kind": "Object",
+      "name": "072 卓上イーゼル",
+      "file_sha256": "443b41c44ee7aec3bed0d6c0e4ee709484a17c5bc01cd38e931e5e5a5aeda29b",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "f3a9e6795bfc2cedffece012fbfb88eae81d7c70b9e227ab61e9fa8596d6b83a",
+        "gallery_rgb_mae_8bit": 1.2253
+      },
+      "vertices": 1058,
+      "faces": 1118,
+      "positions_sha256": "01135c304fb0d4fac1ac7015e48976c3d5566fc0b5998f8f9733777a2a351bd2",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "b863165b921c4eee6a6b9cb1053eb089969e2196cb16354b90ba90872b42fc8e"
+    },
+    {
+      "id": "073",
+      "kind": "Object",
+      "name": "073 工房のCクランプ",
+      "file_sha256": "8f63177727b21013087820ed5ced94ebe1c3344f99d65f5c2a8e19bf31c10d75",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "8d9df0c80e471bf32cce2af1660fd1812779ac48120645518e57fa997b8560bb",
+        "gallery_rgb_mae_8bit": 1.2394
+      },
+      "vertices": 11434,
+      "faces": 11751,
+      "positions_sha256": "cb7408f4026a6de9bd9e79bf703551706ac2abe011bfaeb174fcee7d0c78c0f3",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "07855e4084fe788dd8a2eafe9e8c918e325cc3608cfeed5f2c6bb812aa45e0ec"
+    },
+    {
+      "id": "074",
+      "kind": "Object",
+      "name": "074 格子の角行灯",
+      "file_sha256": "587d08d662a6b76ef6e864c56dc59a8abd2d30dd093317015c09ccdb195e3a15",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "db13fee16709c4fe368e6ac8d9b809ded9dd1de3398978890c96b1da010784ab",
+        "gallery_rgb_mae_8bit": 1.3114
+      },
+      "vertices": 4656,
+      "faces": 4718,
+      "positions_sha256": "84617ed7fe7d2afac50300caad1723fc0ba42c8aedecfe4f3b4e5777bfadaf83",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "f405f17115efc7d9ffec6c90bddf342e41b37c6a34c73f80ea083c980bbc298f"
+    },
+    {
+      "id": "075",
+      "kind": "Object",
+      "name": "075 片口の釉鉢",
+      "file_sha256": "be8db28c170e0106010ec50cf0027a7a0789722c576b283bd6cc17126f0e8642",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "f4e71e13a117713b5a1c2dca5fd5c2ae0869fe273c32ebae6200f2c1b1f78e12",
+        "gallery_rgb_mae_8bit": 1.2283
+      },
+      "vertices": 2978,
+      "faces": 3065,
+      "positions_sha256": "978378b6eb24ebeecf476d68f22022e29bdf3e9d90dc22a045963827b010d58b",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "badc629dda86a5f7b4d806b496eb2f6efba9bd48ac91294ef8ca84eaa8d2ad90"
+    },
+    {
+      "id": "076",
+      "kind": "Object",
+      "name": "076 麻の葉の組子",
+      "file_sha256": "03c998bc8885f2785dc567e0a1de7481f772ff6037518269e3a2dbe3d31d9506",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "52daac06a7cad833c27676263afbf9e6974fe112c7c2c2f6f35be1fc3bf85212",
+        "gallery_rgb_mae_8bit": 1.5332
+      },
+      "vertices": 10064,
+      "faces": 9700,
+      "positions_sha256": "fb785240a232baeff388bf6336c7036dbbffc2d26d62593db59c026f9fd5b9a8",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "c0770a5089259965aff784a0267ad665b2e6649bfed3d8b0615e7cb9f3ec8b08"
+    },
+    {
+      "id": "077",
+      "kind": "Object",
+      "name": "077 七宝つなぎの欄間",
+      "file_sha256": "87be4d8c37b7651fcb9fd359be559c4cbb1557e2cb1e8a9e46258e3a1b07bc46",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "62a317a6106ddf48f3ed069e139fe624811c7e99149c33a8cfd2e666797808a0",
+        "gallery_rgb_mae_8bit": 1.425
+      },
+      "vertices": 7928,
+      "faces": 7758,
+      "positions_sha256": "e7303f05681e2b64c8763b69d69b77cf93cb2de7f35509a00de723b98038cce6",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "7355ff79d41f87efbb2fdbe17e8a186fcd36f7c57576ed91e7e990da88b246ea"
+    },
+    {
+      "id": "078",
+      "kind": "Object",
+      "name": "078 ねじり格子",
+      "file_sha256": "2e37357c623c1c8481467a7b327ffde4c3d2e025e87a34f8e274967891206b54",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "79512a8b766f45ec580e9532759549f24e813e9968329ad883afa0d397ed4bdd",
+        "gallery_rgb_mae_8bit": 1.4394
+      },
+      "vertices": 3860,
+      "faces": 3834,
+      "positions_sha256": "7fab2f951edc02ad78b5ae28b3235730cc93a57147a6b94177a8bdac163e412c",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "6bb68c7e308d181fb82c69dd6b078aa7d7fd4b5d32eb85ffdfab0a4a303e817f"
+    },
+    {
+      "id": "079",
+      "kind": "Object",
+      "name": "079 腰付きの障子",
+      "file_sha256": "42c46343a1240ddb88b8c496d53ef882bce703383ebe824b799fe8dc379a01a5",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "681e52114b9ea97e6b44b94068d27796cc15123762662d41452b266a68159248",
+        "gallery_rgb_mae_8bit": 1.3803
+      },
+      "vertices": 1120,
+      "faces": 1080,
+      "positions_sha256": "f7836c8fdad9390226a9f8363541614e5f49243f28f77a101cf57fcc9682e9e8",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "48d3bf72e45f3b47e73807caa8211fc8cd48cb3fa0e64a2e651ec01224161b3c"
+    },
+    {
+      "id": "080",
+      "kind": "Object",
+      "name": "080 寄せ木の山形張り",
+      "file_sha256": "b94324a9216c7d070978bfecb6e1d0d4dd38b485c131ea06c9221cb4cabe1c6c",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "0317ec8b0b05ca8f247d5a93f54736fd9d323230e354db29821d2761b3ae93b4",
+        "gallery_rgb_mae_8bit": 1.4182
+      },
+      "vertices": 2968,
+      "faces": 2862,
+      "positions_sha256": "1a53d56fcc6e33913f29cf15e992c62ca3a7b4bc6687ce77308e9ce115ba4974",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "e0f7ac9bebaac555462b6f74f4973e3d1553cf672658664abc8c4a788f7eb7ab"
+    },
+    {
+      "id": "081",
+      "kind": "Object",
+      "name": "081 ミウラ折りの吸音面",
+      "file_sha256": "561a9b26fb33fae90da96ea01bfd4bd1c88d7ac2a795255edd0e214c99107db5",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "1c70cae604d02b61966a26bb949305c54c634a459266e2ad351e0bebe5d584d4",
+        "gallery_rgb_mae_8bit": 1.2181
+      },
+      "vertices": 72,
+      "faces": 56,
+      "positions_sha256": "7e776f738a34fa7f896f791fdb83041dfcdeedd3ed2d4ca31df707955b87291b",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "82315447d5093d48233c6da0db0ccfc84fb14c6dbb0ab65d6ff4372543b46627"
+    },
+    {
+      "id": "082",
+      "kind": "Object",
+      "name": "082 半円尾のこけら板",
+      "file_sha256": "a067fdafb466e933aa5de26c3016283e22790d003ae7309b338ff418abc5c645",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "a85a7f9761f53cf672a9e5498b6018b96f0b86ded4a78cbf51c930114c2bbdc5",
+        "gallery_rgb_mae_8bit": 1.334
+      },
+      "vertices": 6472,
+      "faces": 5622,
+      "positions_sha256": "62558b33a8a95ef2d7bdf0489611d98bc550b91bd9a008002032e55675da2123",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "e4b52b2231e71be9a1ff685f0cee3e9b5cecf63ecf1c3847b0368bdda2f42d84"
+    },
+    {
+      "id": "083",
+      "kind": "Object",
+      "name": "083 平織りの籐座面",
+      "file_sha256": "4926b2de6888a4fe574dd3954170ded8ca18c88d8349b73b460b6e07a4bb9150",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "aabb0679335cbc99dc8e12ec64eaf9e9353bb8f9e2c0f2309f05488bfd121254",
+        "gallery_rgb_mae_8bit": 1.5723
+      },
+      "vertices": 24424,
+      "faces": 24372,
+      "positions_sha256": "bf145040c6af77ad2ff1055b72cf4ee96de7f8083e3fb301f2caa8b77f022cbb",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "b237e59f46d4767ef6a28d158ba56368c089b6523ce50a63093ecbe4051a73ba"
+    },
+    {
+      "id": "084",
+      "kind": "Object",
+      "name": "084 金輪の鎖帷子",
+      "file_sha256": "bdb01d21ce2f08f4f405870d7ace459db2d4690cb8ba853a9620482d595993f8",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "7331fc97cf40e9408c3ad51e9a6269d0184bdcac90a7bbd9d2a41bde5b55e10d",
+        "gallery_rgb_mae_8bit": 1.3949
+      },
+      "vertices": 34272,
+      "faces": 34272,
+      "positions_sha256": "48880178d88afdc49196bbc7a4061ee0aab9bedbb592ad27c61bb9f27352450f",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "98178716e4dbb24e0ad16663a8ca96bcf6e9866bcf53da9f5f4d20d08bb6baef"
+    },
+    {
+      "id": "085",
+      "kind": "Object",
+      "name": "085 丸孔パンチング板",
+      "file_sha256": "29bf04dde5cb632dc6b3b576456f5620d93c2af52658e95c7fb58d61a6ddc7ca",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "56524d247216431cbcba579887360da10efcf6d9aae54d653bc45f9d71b6fdae",
+        "gallery_rgb_mae_8bit": 1.4062
+      },
+      "vertices": 8224,
+      "faces": 6168,
+      "positions_sha256": "faba69b447e4f5117ee17c8c30ddb16a836cb2d12be9fc01833352fcaa705a56",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "d1455b2e5c0005e2341fba29e04c8d3ffe93d12c538479e00b583ed4ae56287b"
+    },
+    {
+      "id": "086",
+      "kind": "Object",
+      "name": "086 展張メタル",
+      "file_sha256": "08cf89b9a432e0a4616472ef1c79981aae1734256fbbdeadc1b54d4d08f6d864",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "f708ca405870c6d85c152557ea5ca2dab866bee8a81a522cb3e8940efbecffbd",
+        "gallery_rgb_mae_8bit": 1.2873
+      },
+      "vertices": 10744,
+      "faces": 10358,
+      "positions_sha256": "a120ff2cea05126453c4c19ea4a3f1d5d057a4512d0857aab255b61b0fda43d0",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "bd8af0e9f71b97bcdfe648b779eca23410ba1fa3023c6673cb91705be33af295"
+    },
+    {
+      "id": "087",
+      "kind": "Object",
+      "name": "087 弧を重ねる花ブロック",
+      "file_sha256": "9f80d1c64638121f4923f10515b1c99f9df10d545088186b4665cc012c0df53a",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "22fb9db5a924f6de79c7753223692b9c1672eb187621a6b0f3d93f5ce07797a1",
+        "gallery_rgb_mae_8bit": 1.3801
+      },
+      "vertices": 11184,
+      "faces": 9628,
+      "positions_sha256": "a08d9355f2273e806535bcb60b3d7d6d902f07ecddca54cfa0592437a1a6fec7",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "b9de0930afc18387089c4bf004b440c8a8ef9a367d229ff2b9872a3cccb4d75a"
+    },
+    {
+      "id": "088",
+      "kind": "Object",
+      "name": "088 外付けの可動ルーバー",
+      "file_sha256": "5c9145154a7f80088cee7ef207f5e74223ae4505c161b5aa77cef77b3ed231bd",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "af6e3fb25453d582fbc81afc810e5efca3184a3678ce009e88efed296f1c52d4",
+        "gallery_rgb_mae_8bit": 1.2965
+      },
+      "vertices": 2712,
+      "faces": 2510,
+      "positions_sha256": "f0dfb4b8176a4f19adfece211cba8c66006a216a5bcb9dfe05baff7077a4b51a",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "ba4669b5df11c0af8fb2b343db30047cb591563f6fb034be3b2d249b26e813ed"
+    },
+    {
+      "id": "089",
+      "kind": "Object",
+      "name": "089 鉛桟の色ガラス",
+      "file_sha256": "b14370ec6db457b1f52783c454612a385877e631ed6d552fc163300297f7296c",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "9c66a6eb51381759b5317a9827e4925915b644d5110988619d066fadc0f710f4",
+        "gallery_rgb_mae_8bit": 1.4118
+      },
+      "vertices": 5390,
+      "faces": 5205,
+      "positions_sha256": "7fd55b8348bc61a4a3271853f20f05b7b6c36a27678e354c67f53934ee75b15a",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "caf42f043c89938d33a36e9ae6ec847c205151055e40cb84802bc55336545168"
+    },
+    {
+      "id": "090",
+      "kind": "Object",
+      "name": "090 蛇籠の石壁",
+      "file_sha256": "53f5e9943c533d3b7b03fa0dedc9aca285b9f13833186faca6eae2e1f0d60d9f",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "abd7f9c970c80fa8eb6742865276e7abc41e0a0b03d9ccfc51b812c678bc571c",
+        "gallery_rgb_mae_8bit": 1.3468
+      },
+      "vertices": 7776,
+      "faces": 7608,
+      "positions_sha256": "7722fafc8f4077c99e208e463d417baffb57f987be1887f6c5c8a4cf6178bbe1",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "8e986facde7b88749ba5fd999c176a88105664cd1cad6a413e25d21f204a1423"
+    },
+    {
+      "id": "091",
+      "kind": "Object",
+      "name": "091 扇の折り壁",
+      "file_sha256": "4b3dc2a9333306a149e2b88229ea0477c0fa0110bf14c2a5af7c1cb222d597e2",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "7b7d28daf7f91924ffe65cfbe0b5214d508ceb818fa6151562eee38c7f490fc3",
+        "gallery_rgb_mae_8bit": 1.3645
+      },
+      "vertices": 1387,
+      "faces": 1236,
+      "positions_sha256": "30fb11b25019343ed43a31af7f0da7a8adba54faa771d9bb4e661cae6749cbfd",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "12ad13537b3d1c7bab8fd38bd55d0310478b794e9a8a1abcc3679fc022f6398d"
+    },
+    {
+      "id": "092",
+      "kind": "Object",
+      "name": "092 六角セルの音響壁",
+      "file_sha256": "c7d763c16f7597fc0f7aabc60aedd30e5de2a15b6d73719eb39b0cd53b8a56f3",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "39fb00190119eb129fddca758768f3c03b3ac1086966db35d0c1a11978e5d69d",
+        "gallery_rgb_mae_8bit": 1.478
+      },
+      "vertices": 8400,
+      "faces": 8080,
+      "positions_sha256": "f813b1bfa8a4f4a24a7bacff7e4cbd3f39371883e58f9198ed49d6a460386eb6",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "6346ab5771583e8f4081078f7c942241598bc7a6bab416b1854c0e334ebac45d"
+    },
+    {
+      "id": "093",
+      "kind": "Object",
+      "name": "093 張力膜と縁索",
+      "file_sha256": "18140734c0f0e8add3563fa972c470ccb0926797882b8dec85f5ab725d6af20a",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "9994530e30c8d63a6d809b470764e89f86dc54065d8ca9d4b6d2ca1ec1de402c",
+        "gallery_rgb_mae_8bit": 1.2103
+      },
+      "vertices": 1329,
+      "faces": 1236,
+      "positions_sha256": "dd296bedd3be50d605f5f815aa853d70f3eb496ee366bfe90182a0351c5ad64b",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "cba964e3d89b0e1aed27301ac7c98aef30a09ebf41404d293dc3ed892ac1e4db"
+    },
+    {
+      "id": "094",
+      "kind": "Object",
+      "name": "094 ボタン締めの椅子張り",
+      "file_sha256": "030b166acc534b69d6d7fcf473cd623532556b620c6d1cc1e5c120f4ae10132d",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "d748fa9e9f54dffb65092eeb7e5434ff8834cd3bdf57c550c89f57779c15d269",
+        "gallery_rgb_mae_8bit": 1.3766
+      },
+      "vertices": 4937,
+      "faces": 4512,
+      "positions_sha256": "5582c5e7af389d83648f796255a3a3416f2a60ea4ab102fbc5d7be043b94bcf5",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "5a535f699f04403a5b4e160ff8d4acb87bbac61443ffccb337d5b5fa4b340b99"
+    },
+    {
+      "id": "095",
+      "kind": "Object",
+      "name": "095 波板と座金",
+      "file_sha256": "2fdeac6c640e2b7aa6b6822f4fae68cc606d01b6d577fdbab811399b76deee6e",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "6eb86619f618d79825e5bc942b3d2e84f638738d6ce23f07c2bc5217cebdb046",
+        "gallery_rgb_mae_8bit": 1.241
+      },
+      "vertices": 3224,
+      "faces": 3024,
+      "positions_sha256": "668a15ee4ac62ab011f797c07ec98e557ab65152441cee23400c613858fd4a64",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "e718403100ee277cb5130ca8db769e1be6ca254cdc62a7e853a8d21821fafb8f"
+    },
+    {
+      "id": "096",
+      "kind": "Object",
+      "name": "096 等高線の積層板",
+      "file_sha256": "91c703bc5d01a49505b41239303e31eaa5201fa52cf409cbef01ffcfd149de98",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "dc9103a38d969747b73734c74be989a5a3ade31c50a3d3fdd2ec6b75fd7be6b7",
+        "gallery_rgb_mae_8bit": 1.2867
+      },
+      "vertices": 3944,
+      "faces": 3312,
+      "positions_sha256": "b290329ff5988ddd208202f3ede5eaec0a5d3c318d46d6595a0f42c51062a285",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "3f7281ca9aa9b5e0699b280756c472b9d55ef7ffbec2ca57f3aec08b2e660e8a"
+    },
+    {
+      "id": "097",
+      "kind": "Object",
+      "name": "097 縁取りの畳敷き",
+      "file_sha256": "3f6aa885672f4de90d4c4f243f371120e43824f349366eb62f4bf71890dab274",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "39984eb5dafd63f76c7ebfab18e5a59b8a53bbcec0a7076a23333a698a8ed569",
+        "gallery_rgb_mae_8bit": 1.3243
+      },
+      "vertices": 17248,
+      "faces": 16632,
+      "positions_sha256": "4493a5e06aa0ab83fea6a83c2b62fafe8d649717a8e01aaeb1dc5d29c5bbd78a",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "26cbb179b47e16176e38c6a645f6e7ee124307f29cd38003a8299faa03bc8e87"
+    },
+    {
+      "id": "098",
+      "kind": "Object",
+      "name": "098 割石の乱張り",
+      "file_sha256": "029986da039fb2f1e8ba4e189d3f3f0153b97efe1ca2e70bf5d2a5d950fd329c",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "a50ad162f3941e7130417bd311df0345664fa81a21471d22836a5549e7d71467",
+        "gallery_rgb_mae_8bit": 1.2654
+      },
+      "vertices": 3572,
+      "faces": 3404,
+      "positions_sha256": "450626ace507446cf3255f5c306c90133423b2807c646e4dcb38eaca137bac42",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "5235b296dfd010ee83fa7c7339dd6352d774f428d2b3eb73a652831f79ebf556"
+    },
+    {
+      "id": "099",
+      "kind": "Object",
+      "name": "099 釉薬タイルの立体ピラミッド",
+      "file_sha256": "6fee6f7db6ccf15ad0aab42ad98f5bfbf1857e00e4ceb77c99ce20dd353deaa4",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "366529e7e9bbd1ff8b430428f6284c2482b6838be932c6e4a614d100adab3239",
+        "gallery_rgb_mae_8bit": 1.4358
+      },
+      "vertices": 1981,
+      "faces": 1804,
+      "positions_sha256": "713b2c947466d6319309b4b46a03c3e3d442028c6071986a0d86314a012af867",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "da72904dedbcfa53d9f91b821b45e194b8a18283e9b2643d498ba39ece5f07d5"
+    },
+    {
+      "id": "100",
+      "kind": "Object",
+      "name": "100 渦巻きの手摺",
+      "file_sha256": "4d0b82cd68ad9999c4cfd72f4e7a9031ca74e0f00ef02f1d18d37a646edec1f4",
+      "thumbnail": {
+        "size": [
+          256,
+          205
+        ],
+        "sha256": "a0ebd161645255333526a27ea7facfba7dd9b1e554d3e8836934691dc917f1a7",
+        "gallery_rgb_mae_8bit": 1.2672
+      },
+      "vertices": 17332,
+      "faces": 17188,
+      "positions_sha256": "4d2301a3405556f5ccd2f120bb5df477a1794d281298bdd313199f7da9f8df1c",
+      "opened_photo_scene": {
+        "engine": "CYCLES",
+        "camera": "撮影カメラ",
+        "size": [
+          560,
+          448
+        ]
+      },
+      "gallery_image_sha256": "140adce8d226a957c34ca223e8d0798d121c5aaad225eaa9020b214c177d8a36"
+    }
+  ]
+}

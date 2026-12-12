@@ -1,0 +1,19 @@
+EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
+EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
+Blender 4.3.2
+Read blend: "[local-path]"
+Fra:1 Mem:78.58M (Peak 81.36M) | Time:00:13.78 | Rendering 1 / 12 samples
+Fra:1 Mem:78.58M (Peak 81.36M) | Time:00:55.08 | Rendering 12 / 12 samples
+Saved: '[local-path]'
+Time: 00:55.35 (Saving: 00:00.24)
+
+Fra:1 Mem:78.62M (Peak 81.48M) | Time:00:11.20 | Rendering 1 / 12 samples
+Fra:1 Mem:78.62M (Peak 81.48M) | Time:00:48.81 | Rendering 12 / 12 samples
+Saved: '[local-path]'
+Time: 00:49.28 (Saving: 00:00.21)
+
+Extensions: writing cache failed ([Errno 30] Read-only file system: '[local-path]').
+Extensions: writing cache failed ([Errno 30] Read-only file system: '[local-path]').
+LIGHT RIGS PASS 90.8% {'IROBAN • 光 01 朝刷り': 2, 'IROBAN • 光 02 夕刷り': 2}
+
+Blender quit

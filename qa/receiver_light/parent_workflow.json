@@ -1,0 +1,46 @@
+{
+  "result": "PASS",
+  "blender": "4.3.2",
+  "anchor": [
+    12.0,
+    -7.0,
+    2.0
+  ],
+  "cue_parented_with_keep_transform": true,
+  "snapped_with_view3d_operator": true,
+  "original_cue_selected_for_nla": true,
+  "strip_start": 85.0,
+  "shot_frame": 109,
+  "direct_offset_vs_parent": {
+    "mean_linear": 0.0,
+    "changed_fraction": 0.0,
+    "target_changed_fraction": 0.0
+  },
+  "yaw90_matrix_max_error": 4.76837158203125e-07,
+  "placed_light_origin_and_hit": {
+    "origin": [
+      12.0,
+      -12.199999809265137,
+      6.699999809265137
+    ],
+    "hit_world": [
+      12.0,
+      -7.0,
+      2.0
+    ],
+    "distance_to_plane": 7.009279819317484
+  },
+  "after_retiming_origin_and_hit": {
+    "origin": [
+      12.0,
+      -12.199999809265137,
+      6.699999809265137
+    ],
+    "hit_world": [
+      12.0,
+      -7.0,
+      2.0
+    ],
+    "distance_to_plane": 7.009279819317484
+  }
+}

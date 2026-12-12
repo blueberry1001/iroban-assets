@@ -1,0 +1,26 @@
+Info: Saved "receiver-existing.blend"
+EARLY {'IROBAN • 配置用 01 花形ノブ': {'second_append_created_object': True, 'shared_mesh': True, 'shared_group': True}, 'IROBAN • 配置用 05 扇の集中線': {'second_append_created_object': True, 'shared_mesh': True, 'shared_group': True}} receiver collision kept IROBAN • 01 翡翠 asset material ['IROBAN • 01 翡翠.001']
+EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
+EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
+Blender 4.3.2
+Read blend: "[local-path]"
+Fra:1 Mem:60.97M (Peak 61.88M) | Time:00:02.64 | Rendering 1 / 8 samples
+Fra:1 Mem:60.97M (Peak 61.88M) | Time:00:06.73 | Rendering 8 / 8 samples
+Saved: '[local-path]'
+Time: 00:06.78 (Saving: 00:00.04)
+
+Fra:1 Mem:61.20M (Peak 61.20M) | Time:00:01.85 | Rendering 1 / 8 samples
+Fra:1 Mem:61.20M (Peak 61.20M) | Time:00:05.53 | Rendering 8 / 8 samples
+Saved: '[local-path]'
+Time: 00:05.58 (Saving: 00:00.03)
+
+Read blend: "[local-path]"
+Fra:1 Mem:61.24M (Peak 61.24M) | Time:00:01.82 | Rendering 1 / 8 samples
+Fra:1 Mem:61.24M (Peak 61.24M) | Time:00:05.47 | Rendering 8 / 8 samples
+Saved: '[local-path]'
+Time: 00:05.52 (Saving: 00:00.03)
+
+Info: Saved "receiver-modified.blend"
+PASS receiver shapes
+
+Blender quit

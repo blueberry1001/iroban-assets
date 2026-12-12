@@ -1,0 +1,52 @@
+{
+  "result": "PASS",
+  "mode": "fixed",
+  "runtime": "4.3.2",
+  "library_sha256": "21eb0329bf456d8b975c139cb5f07ac9784b91611e661964b2e617022911e579",
+  "receiver_preexists": true,
+  "name_collision_preserved": true,
+  "library_files_removed_before_reopen": true,
+  "linked_libraries": 0,
+  "existing_camera_light_and_timeline_preserved": true,
+  "legacy_mode_image_mean_difference": 0.0,
+  "physical_size": [
+    1.8,
+    1.2
+  ],
+  "object_scale_xy": {
+    "baked": [
+      1,
+      1
+    ],
+    "stretched": [
+      3,
+      0.45
+    ],
+    "millimetres": [
+      0.001,
+      0.001
+    ],
+    "side-parent": [
+      2.75,
+      0.35
+    ]
+  },
+  "frames": {
+    "baked": {
+      "mean_absolute_rgb_difference_from_baked": 0.0,
+      "pixels_differing_over_12_fraction": 0.0
+    },
+    "stretched": {
+      "mean_absolute_rgb_difference_from_baked": 0.0,
+      "pixels_differing_over_12_fraction": 0.0
+    },
+    "millimetres": {
+      "mean_absolute_rgb_difference_from_baked": 0.0,
+      "pixels_differing_over_12_fraction": 0.0
+    },
+    "side-parent": {
+      "mean_absolute_rgb_difference_from_baked": 0.001,
+      "pixels_differing_over_12_fraction": 0.0
+    }
+  }
+}

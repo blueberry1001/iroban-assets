@@ -1,0 +1,8 @@
+# IROBAN Blender Asset Catalogs
+VERSION 1
+
+ce20c639-1767-5c46-8a62-2d31fe659c3f:色版/マテリアル:マテリアル
+f0bb0aee-70f2-5f3d-b122-c4cb780ec57e:色版/シェーダー:シェーダー
+c67d3465-3ba1-56fe-bd7a-d4e0b81541be:色版/形状:形状
+f3bcb303-21cc-5494-847d-4f8364841aff:色版/照明:照明
+46dcce10-2ce5-5922-bb28-2cf443fd984c:色版/配置用:配置用

@@ -1,0 +1,438 @@
+EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
+EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
+Blender 4.3.2
+Read blend: "[local-path]"
+Read blend: "[local-path]"
+Fra:1 Mem:84.00M (Peak 86.83M) | Time:00:04.01 | Rendering 1 / 2 samples
+Fra:1 Mem:84.00M (Peak 86.83M) | Time:00:04.61 | Rendering 2 / 2 samples
+Saved: '[local-path]'
+Time: 00:04.64 (Saving: 00:00.03)
+
+Fra:2 Mem:84.00M (Peak 86.83M) | Time:00:04.46 | Rendering 1 / 2 samples
+Fra:2 Mem:84.00M (Peak 86.83M) | Time:00:05.17 | Rendering 2 / 2 samples
+Saved: '[local-path]'
+Time: 00:05.24 (Saving: 00:00.06)
+
+Fra:3 Mem:84.00M (Peak 86.83M) | Time:00:04.79 | Rendering 1 / 2 samples
+Fra:3 Mem:84.00M (Peak 86.83M) | Time:00:05.41 | Rendering 2 / 2 samples
+Saved: '[local-path]'
+Time: 00:05.46 (Saving: 00:00.04)
+
+Fra:4 Mem:84.00M (Peak 86.83M) | Time:00:03.36 | Rendering 1 / 2 samples
+Fra:4 Mem:84.00M (Peak 86.83M) | Time:00:03.98 | Rendering 2 / 2 samples
+Saved: '[local-path]'
+Time: 00:04.04 (Saving: 00:00.05)
+
+Fra:5 Mem:84.00M (Peak 86.83M) | Time:00:02.99 | Rendering 1 / 2 samples
+Fra:5 Mem:84.00M (Peak 86.83M) | Time:00:03.42 | Rendering 2 / 2 samples
+Saved: '[local-path]'
+Time: 00:03.48 (Saving: 00:00.05)
+
+Fra:6 Mem:84.00M (Peak 86.83M) | Time:00:02.44 | Rendering 1 / 2 samples
+Fra:6 Mem:84.00M (Peak 86.83M) | Time:00:02.91 | Rendering 2 / 2 samples
+Saved: '[local-path]'
+Time: 00:02.94 (Saving: 00:00.02)
+
+Fra:7 Mem:84.00M (Peak 86.83M) | Time:00:02.37 | Rendering 1 / 2 samples
+Fra:7 Mem:84.00M (Peak 86.83M) | Time:00:02.87 | Rendering 2 / 2 samples
+Saved: '[local-path]'
+Time: 00:02.90 (Saving: 00:00.02)
+
+Fra:8 Mem:84.00M (Peak 86.83M) | Time:00:01.77 | Rendering 1 / 2 samples
+Fra:8 Mem:84.00M (Peak 86.83M) | Time:00:02.05 | Rendering 2 / 2 samples
+Saved: '[local-path]'
+Time: 00:02.08 (Saving: 00:00.02)
+
+Fra:9 Mem:84.00M (Peak 86.83M) | Time:00:01.73 | Rendering 1 / 2 samples
+Fra:9 Mem:84.00M (Peak 86.83M) | Time:00:02.03 | Rendering 2 / 2 samples
+Saved: '[local-path]'
+Time: 00:02.07 (Saving: 00:00.02)
+
+Fra:10 Mem:84.00M (Peak 86.83M) | Time:00:01.96 | Rendering 1 / 2 samples
+Fra:10 Mem:84.00M (Peak 86.83M) | Time:00:02.31 | Rendering 2 / 2 samples
+Saved: '[local-path]'
+Time: 00:02.36 (Saving: 00:00.02)
+
+Fra:11 Mem:84.00M (Peak 86.83M) | Time:00:02.51 | Rendering 1 / 2 samples
+Fra:11 Mem:84.00M (Peak 86.83M) | Time:00:02.86 | Rendering 2 / 2 samples
+Saved: '[local-path]'
+Time: 00:02.93 (Saving: 00:00.06)
+
+Fra:12 Mem:84.00M (Peak 86.83M) | Time:00:02.04 | Rendering 1 / 2 samples
+Fra:12 Mem:84.00M (Peak 86.83M) | Time:00:02.26 | Rendering 2 / 2 samples
+Saved: '[local-path]'
+Time: 00:02.29 (Saving: 00:00.01)
+
+Fra:13 Mem:84.00M (Peak 86.83M) | Time:00:02.08 | Rendering 1 / 2 samples
+Fra:13 Mem:84.00M (Peak 86.83M) | Time:00:02.48 | Rendering 2 / 2 samples
+Saved: '[local-path]'
+Time: 00:02.52 (Saving: 00:00.02)
+
+Fra:14 Mem:84.00M (Peak 86.83M) | Time:00:02.44 | Rendering 1 / 2 samples
+Fra:14 Mem:84.00M (Peak 86.83M) | Time:00:02.81 | Rendering 2 / 2 samples
+Saved: '[local-path]'
+Time: 00:02.84 (Saving: 00:00.02)
+
+Fra:15 Mem:84.00M (Peak 86.83M) | Time:00:01.64 | Rendering 1 / 2 samples
+Fra:15 Mem:84.00M (Peak 86.83M) | Time:00:02.03 | Rendering 2 / 2 samples
+Saved: '[local-path]'
+Time: 00:02.05 (Saving: 00:00.01)
+
+Fra:16 Mem:84.00M (Peak 86.83M) | Time:00:01.41 | Rendering 1 / 2 samples
+Fra:16 Mem:84.00M (Peak 86.83M) | Time:00:01.71 | Rendering 2 / 2 samples
+Saved: '[local-path]'
+Time: 00:01.75 (Saving: 00:00.02)
+
+Fra:17 Mem:84.00M (Peak 86.83M) | Time:00:01.81 | Rendering 1 / 2 samples
+Fra:17 Mem:84.00M (Peak 86.83M) | Time:00:02.15 | Rendering 2 / 2 samples
+Saved: '[local-path]'
+Time: 00:02.18 (Saving: 00:00.02)
+
+Fra:18 Mem:84.00M (Peak 86.83M) | Time:00:01.66 | Rendering 1 / 2 samples
+Fra:18 Mem:84.00M (Peak 86.83M) | Time:00:01.97 | Rendering 2 / 2 samples
+Saved: '[local-path]'
+Time: 00:02.00 (Saving: 00:00.02)
+
+Fra:19 Mem:84.00M (Peak 86.83M) | Time:00:01.68 | Rendering 1 / 2 samples
+Fra:19 Mem:84.00M (Peak 86.83M) | Time:00:01.97 | Rendering 2 / 2 samples
+Saved: '[local-path]'
+Time: 00:02.00 (Saving: 00:00.02)
+
+Fra:20 Mem:84.00M (Peak 86.83M) | Time:00:01.79 | Rendering 1 / 2 samples
+Fra:20 Mem:84.00M (Peak 86.83M) | Time:00:02.08 | Rendering 2 / 2 samples
+Saved: '[local-path]'
+Time: 00:02.11 (Saving: 00:00.02)
+
+Fra:21 Mem:84.00M (Peak 86.83M) | Time:00:01.53 | Rendering 1 / 2 samples
+Fra:21 Mem:84.00M (Peak 86.83M) | Time:00:01.80 | Rendering 2 / 2 samples
+Saved: '[local-path]'
+Time: 00:01.82 (Saving: 00:00.02)
+
+Fra:22 Mem:84.00M (Peak 86.83M) | Time:00:01.79 | Rendering 1 / 2 samples
+Fra:22 Mem:84.00M (Peak 86.83M) | Time:00:02.09 | Rendering 2 / 2 samples
+Saved: '[local-path]'
+Time: 00:02.12 (Saving: 00:00.02)
+
+Fra:23 Mem:84.00M (Peak 86.83M) | Time:00:01.74 | Rendering 1 / 2 samples
+Fra:23 Mem:84.00M (Peak 86.83M) | Time:00:02.16 | Rendering 2 / 2 samples
+Saved: '[local-path]'
+Time: 00:02.19 (Saving: 00:00.02)
+
+Fra:24 Mem:84.00M (Peak 86.83M) | Time:00:01.88 | Rendering 1 / 2 samples
+Fra:24 Mem:84.00M (Peak 86.83M) | Time:00:02.23 | Rendering 2 / 2 samples
+Saved: '[local-path]'
+Time: 00:02.26 (Saving: 00:00.02)
+
+Fra:25 Mem:84.00M (Peak 86.83M) | Time:00:01.77 | Rendering 1 / 2 samples
+Fra:25 Mem:84.00M (Peak 86.83M) | Time:00:02.08 | Rendering 2 / 2 samples
+Saved: '[local-path]'
+Time: 00:02.11 (Saving: 00:00.02)
+
+Fra:26 Mem:84.00M (Peak 86.83M) | Time:00:01.78 | Rendering 1 / 2 samples
+Fra:26 Mem:84.00M (Peak 86.83M) | Time:00:02.08 | Rendering 2 / 2 samples
+Saved: '[local-path]'
+Time: 00:02.10 (Saving: 00:00.02)
+
+Fra:27 Mem:84.00M (Peak 86.83M) | Time:00:01.71 | Rendering 1 / 2 samples
+Fra:27 Mem:84.00M (Peak 86.83M) | Time:00:01.99 | Rendering 2 / 2 samples
+Saved: '[local-path]'
+Time: 00:02.02 (Saving: 00:00.01)
+
+Fra:28 Mem:84.00M (Peak 86.83M) | Time:00:01.77 | Rendering 1 / 2 samples
+Fra:28 Mem:84.00M (Peak 86.83M) | Time:00:02.16 | Rendering 2 / 2 samples
+Saved: '[local-path]'
+Time: 00:02.20 (Saving: 00:00.02)
+
+Fra:29 Mem:84.00M (Peak 86.83M) | Time:00:01.69 | Rendering 1 / 2 samples
+Fra:29 Mem:84.00M (Peak 86.83M) | Time:00:02.03 | Rendering 2 / 2 samples
+Saved: '[local-path]'
+Time: 00:02.06 (Saving: 00:00.02)
+
+Fra:30 Mem:84.00M (Peak 86.83M) | Time:00:01.97 | Rendering 1 / 2 samples
+Fra:30 Mem:84.00M (Peak 86.83M) | Time:00:02.41 | Rendering 2 / 2 samples
+Saved: '[local-path]'
+Time: 00:02.47 (Saving: 00:00.05)
+
+Fra:31 Mem:84.00M (Peak 86.83M) | Time:00:02.58 | Rendering 1 / 2 samples
+Fra:31 Mem:84.00M (Peak 86.83M) | Time:00:03.10 | Rendering 2 / 2 samples
+Saved: '[local-path]'
+Time: 00:03.15 (Saving: 00:00.04)
+
+Fra:32 Mem:84.00M (Peak 86.83M) | Time:00:03.04 | Rendering 1 / 2 samples
+Fra:32 Mem:84.00M (Peak 86.83M) | Time:00:03.55 | Rendering 2 / 2 samples
+Saved: '[local-path]'
+Time: 00:03.62 (Saving: 00:00.05)
+
+Fra:33 Mem:84.00M (Peak 86.83M) | Time:00:04.33 | Rendering 1 / 2 samples
+Fra:33 Mem:84.00M (Peak 86.83M) | Time:00:05.05 | Rendering 2 / 2 samples
+Saved: '[local-path]'
+Time: 00:05.08 (Saving: 00:00.02)
+
+Fra:34 Mem:84.00M (Peak 86.83M) | Time:00:02.57 | Rendering 1 / 2 samples
+Fra:34 Mem:84.00M (Peak 86.83M) | Time:00:03.34 | Rendering 2 / 2 samples
+Saved: '[local-path]'
+Time: 00:03.38 (Saving: 00:00.03)
+
+Fra:35 Mem:84.00M (Peak 86.83M) | Time:00:04.23 | Rendering 1 / 2 samples
+Fra:35 Mem:84.00M (Peak 86.83M) | Time:00:04.85 | Rendering 2 / 2 samples
+Saved: '[local-path]'
+Time: 00:04.89 (Saving: 00:00.03)
+
+Fra:36 Mem:84.00M (Peak 86.83M) | Time:00:03.85 | Rendering 1 / 2 samples
+Fra:36 Mem:84.00M (Peak 86.83M) | Time:00:04.49 | Rendering 2 / 2 samples
+Saved: '[local-path]'
+Time: 00:04.59 (Saving: 00:00.09)
+
+Fra:37 Mem:84.00M (Peak 86.83M) | Time:00:03.54 | Rendering 1 / 2 samples
+Fra:37 Mem:84.00M (Peak 86.83M) | Time:00:04.24 | Rendering 2 / 2 samples
+Saved: '[local-path]'
+Time: 00:04.29 (Saving: 00:00.04)
+
+Fra:38 Mem:84.00M (Peak 86.83M) | Time:00:03.76 | Rendering 1 / 2 samples
+Fra:38 Mem:84.00M (Peak 86.83M) | Time:00:04.29 | Rendering 2 / 2 samples
+Saved: '[local-path]'
+Time: 00:04.37 (Saving: 00:00.06)
+
+Fra:39 Mem:84.00M (Peak 86.83M) | Time:00:03.60 | Rendering 1 / 2 samples
+Fra:39 Mem:84.00M (Peak 86.83M) | Time:00:04.31 | Rendering 2 / 2 samples
+Saved: '[local-path]'
+Time: 00:04.37 (Saving: 00:00.05)
+
+Fra:40 Mem:84.00M (Peak 86.83M) | Time:00:03.53 | Rendering 1 / 2 samples
+Fra:40 Mem:84.00M (Peak 86.83M) | Time:00:04.09 | Rendering 2 / 2 samples
+Saved: '[local-path]'
+Time: 00:04.14 (Saving: 00:00.04)
+
+Fra:41 Mem:84.00M (Peak 86.83M) | Time:00:03.39 | Rendering 1 / 2 samples
+Fra:41 Mem:84.00M (Peak 86.83M) | Time:00:04.18 | Rendering 2 / 2 samples
+Saved: '[local-path]'
+Time: 00:04.25 (Saving: 00:00.05)
+
+Fra:42 Mem:84.00M (Peak 86.83M) | Time:00:03.79 | Rendering 1 / 2 samples
+Fra:42 Mem:84.00M (Peak 86.83M) | Time:00:04.34 | Rendering 2 / 2 samples
+Saved: '[local-path]'
+Time: 00:04.43 (Saving: 00:00.07)
+
+Fra:43 Mem:84.00M (Peak 86.83M) | Time:00:03.92 | Rendering 1 / 2 samples
+Fra:43 Mem:84.00M (Peak 86.83M) | Time:00:04.77 | Rendering 2 / 2 samples
+Saved: '[local-path]'
+Time: 00:04.82 (Saving: 00:00.03)
+
+Fra:44 Mem:84.00M (Peak 86.83M) | Time:00:03.75 | Rendering 1 / 2 samples
+Fra:44 Mem:84.00M (Peak 86.83M) | Time:00:04.44 | Rendering 2 / 2 samples
+Saved: '[local-path]'
+Time: 00:04.49 (Saving: 00:00.03)
+
+Fra:45 Mem:84.00M (Peak 86.83M) | Time:00:04.69 | Rendering 1 / 2 samples
+Fra:45 Mem:84.00M (Peak 86.83M) | Time:00:05.56 | Rendering 2 / 2 samples
+Saved: '[local-path]'
+Time: 00:05.59 (Saving: 00:00.02)
+
+Fra:46 Mem:84.00M (Peak 86.83M) | Time:00:05.47 | Rendering 1 / 2 samples
+Fra:46 Mem:84.00M (Peak 86.83M) | Time:00:06.37 | Rendering 2 / 2 samples
+Saved: '[local-path]'
+Time: 00:06.40 (Saving: 00:00.03)
+
+Fra:47 Mem:84.00M (Peak 86.83M) | Time:00:05.16 | Rendering 1 / 2 samples
+Fra:47 Mem:84.00M (Peak 86.83M) | Time:00:06.04 | Rendering 2 / 2 samples
+Saved: '[local-path]'
+Time: 00:06.09 (Saving: 00:00.03)
+
+Fra:48 Mem:84.00M (Peak 86.83M) | Time:00:04.59 | Rendering 1 / 2 samples
+Fra:48 Mem:84.00M (Peak 86.83M) | Time:00:05.34 | Rendering 2 / 2 samples
+Saved: '[local-path]'
+Time: 00:05.47 (Saving: 00:00.07)
+
+Fra:49 Mem:84.00M (Peak 86.83M) | Time:00:04.07 | Rendering 1 / 2 samples
+Fra:49 Mem:84.00M (Peak 86.83M) | Time:00:04.68 | Rendering 2 / 2 samples
+Saved: '[local-path]'
+Time: 00:04.73 (Saving: 00:00.04)
+
+Fra:50 Mem:84.00M (Peak 86.83M) | Time:00:03.47 | Rendering 1 / 2 samples
+Fra:50 Mem:84.00M (Peak 86.83M) | Time:00:03.99 | Rendering 2 / 2 samples
+Saved: '[local-path]'
+Time: 00:04.06 (Saving: 00:00.03)
+
+Fra:51 Mem:84.00M (Peak 86.83M) | Time:00:03.73 | Rendering 1 / 2 samples
+Fra:51 Mem:84.00M (Peak 86.83M) | Time:00:04.79 | Rendering 2 / 2 samples
+Saved: '[local-path]'
+Time: 00:04.98 (Saving: 00:00.17)
+
+Fra:52 Mem:84.00M (Peak 86.83M) | Time:00:04.29 | Rendering 1 / 2 samples
+Fra:52 Mem:84.00M (Peak 86.83M) | Time:00:04.68 | Rendering 2 / 2 samples
+Saved: '[local-path]'
+Time: 00:04.71 (Saving: 00:00.02)
+
+Fra:53 Mem:84.00M (Peak 86.83M) | Time:00:02.04 | Rendering 1 / 2 samples
+Fra:53 Mem:84.00M (Peak 86.83M) | Time:00:02.33 | Rendering 2 / 2 samples
+Saved: '[local-path]'
+Time: 00:02.35 (Saving: 00:00.01)
+
+Fra:54 Mem:84.00M (Peak 86.83M) | Time:00:01.26 | Rendering 1 / 2 samples
+Fra:54 Mem:84.00M (Peak 86.83M) | Time:00:01.48 | Rendering 2 / 2 samples
+Saved: '[local-path]'
+Time: 00:01.51 (Saving: 00:00.01)
+
+Fra:55 Mem:84.00M (Peak 86.83M) | Time:00:01.39 | Rendering 1 / 2 samples
+Fra:55 Mem:84.00M (Peak 86.83M) | Time:00:01.60 | Rendering 2 / 2 samples
+Saved: '[local-path]'
+Time: 00:01.62 (Saving: 00:00.01)
+
+Fra:56 Mem:84.00M (Peak 86.83M) | Time:00:01.23 | Rendering 1 / 2 samples
+Fra:56 Mem:84.00M (Peak 86.83M) | Time:00:01.44 | Rendering 2 / 2 samples
+Saved: '[local-path]'
+Time: 00:01.47 (Saving: 00:00.01)
+
+Fra:57 Mem:84.00M (Peak 86.83M) | Time:00:01.21 | Rendering 1 / 2 samples
+Fra:57 Mem:84.00M (Peak 86.83M) | Time:00:01.43 | Rendering 2 / 2 samples
+Saved: '[local-path]'
+Time: 00:01.45 (Saving: 00:00.01)
+
+Fra:58 Mem:84.00M (Peak 86.83M) | Time:00:01.34 | Rendering 1 / 2 samples
+Fra:58 Mem:84.00M (Peak 86.83M) | Time:00:01.55 | Rendering 2 / 2 samples
+Saved: '[local-path]'
+Time: 00:01.57 (Saving: 00:00.02)
+
+Fra:59 Mem:84.00M (Peak 86.83M) | Time:00:01.22 | Rendering 1 / 2 samples
+Fra:59 Mem:84.00M (Peak 86.83M) | Time:00:01.43 | Rendering 2 / 2 samples
+Saved: '[local-path]'
+Time: 00:01.46 (Saving: 00:00.01)
+
+Fra:60 Mem:84.00M (Peak 86.83M) | Time:00:01.23 | Rendering 1 / 2 samples
+Fra:60 Mem:84.00M (Peak 86.83M) | Time:00:01.44 | Rendering 2 / 2 samples
+Saved: '[local-path]'
+Time: 00:01.46 (Saving: 00:00.01)
+
+Fra:61 Mem:84.00M (Peak 86.83M) | Time:00:01.22 | Rendering 1 / 2 samples
+Fra:61 Mem:84.00M (Peak 86.83M) | Time:00:01.43 | Rendering 2 / 2 samples
+Saved: '[local-path]'
+Time: 00:01.45 (Saving: 00:00.01)
+
+Fra:62 Mem:84.00M (Peak 86.83M) | Time:00:01.29 | Rendering 1 / 2 samples
+Fra:62 Mem:84.00M (Peak 86.83M) | Time:00:01.53 | Rendering 2 / 2 samples
+Saved: '[local-path]'
+Time: 00:01.55 (Saving: 00:00.02)
+
+Fra:63 Mem:84.00M (Peak 86.83M) | Time:00:01.23 | Rendering 1 / 2 samples
+Fra:63 Mem:84.00M (Peak 86.83M) | Time:00:01.48 | Rendering 2 / 2 samples
+Saved: '[local-path]'
+Time: 00:01.51 (Saving: 00:00.02)
+
+Fra:64 Mem:84.00M (Peak 86.83M) | Time:00:02.04 | Rendering 1 / 2 samples
+Fra:64 Mem:84.00M (Peak 86.83M) | Time:00:02.44 | Rendering 2 / 2 samples
+Saved: '[local-path]'
+Time: 00:02.47 (Saving: 00:00.02)
+
+Fra:65 Mem:84.00M (Peak 86.83M) | Time:00:02.05 | Rendering 1 / 2 samples
+Fra:65 Mem:84.00M (Peak 86.83M) | Time:00:02.56 | Rendering 2 / 2 samples
+Saved: '[local-path]'
+Time: 00:02.60 (Saving: 00:00.03)
+
+Fra:66 Mem:84.00M (Peak 86.83M) | Time:00:02.56 | Rendering 1 / 2 samples
+Fra:66 Mem:84.00M (Peak 86.83M) | Time:00:02.99 | Rendering 2 / 2 samples
+Saved: '[local-path]'
+Time: 00:03.06 (Saving: 00:00.06)
+
+Fra:67 Mem:84.00M (Peak 86.83M) | Time:00:02.59 | Rendering 1 / 2 samples
+Fra:67 Mem:84.00M (Peak 86.83M) | Time:00:03.17 | Rendering 2 / 2 samples
+Saved: '[local-path]'
+Time: 00:03.21 (Saving: 00:00.03)
+
+Fra:68 Mem:84.00M (Peak 86.83M) | Time:00:02.86 | Rendering 1 / 2 samples
+Fra:68 Mem:84.00M (Peak 86.83M) | Time:00:03.37 | Rendering 2 / 2 samples
+Saved: '[local-path]'
+Time: 00:03.48 (Saving: 00:00.09)
+
+Fra:69 Mem:84.00M (Peak 86.83M) | Time:00:03.43 | Rendering 1 / 2 samples
+Fra:69 Mem:84.00M (Peak 86.83M) | Time:00:04.18 | Rendering 2 / 2 samples
+Saved: '[local-path]'
+Time: 00:04.21 (Saving: 00:00.02)
+
+Fra:70 Mem:84.00M (Peak 86.83M) | Time:00:04.10 | Rendering 1 / 2 samples
+Fra:70 Mem:84.00M (Peak 86.83M) | Time:00:04.99 | Rendering 2 / 2 samples
+Saved: '[local-path]'
+Time: 00:05.09 (Saving: 00:00.08)
+
+Fra:71 Mem:84.00M (Peak 86.83M) | Time:00:06.12 | Rendering 1 / 2 samples
+Fra:71 Mem:84.00M (Peak 86.83M) | Time:00:07.59 | Rendering 2 / 2 samples
+Saved: '[local-path]'
+Time: 00:07.70 (Saving: 00:00.04)
+
+Fra:72 Mem:84.00M (Peak 86.83M) | Time:00:07.90 | Rendering 1 / 2 samples
+Fra:72 Mem:84.00M (Peak 86.83M) | Time:00:09.20 | Rendering 2 / 2 samples
+Saved: '[local-path]'
+Time: 00:09.47 (Saving: 00:00.26)
+
+Fra:73 Mem:84.00M (Peak 86.83M) | Time:00:05.92 | Rendering 1 / 2 samples
+Fra:73 Mem:84.00M (Peak 86.83M) | Time:00:07.12 | Rendering 2 / 2 samples
+Saved: '[local-path]'
+Time: 00:07.22 (Saving: 00:00.08)
+
+Extensions: writing cache failed ([Errno 30] Read-only file system: '[local-path]').
+{
+  "result": "PASS",
+  "blend_file": "IROBAN.blend",
+  "blender": "4.3.2",
+  "source_sha256": "5d0caed189afae9efe04a210bc8a807ca6c92645109e8010428122c7c3e7e702",
+  "shared_camera": "カメラ｜全景",
+  "shared_collections": [
+    "ラジオ｜スピーカー",
+    "ラジオ｜ハンドル・金具",
+    "ラジオ｜筐体",
+    "ラジオ｜選局・操作部",
+    "撮影｜カメラ・背景"
+  ],
+  "frame_range": [
+    1,
+    72
+  ],
+  "fps": 24,
+  "static_radio_objects": 116,
+  "key_poses_degrees": {
+    "1": 36.00000100179127,
+    "2": 35.794514760611435,
+    "19": -18.000000500895634,
+    "37": -72.00000200358254,
+    "72": 35.794514760611435,
+    "73": 36.00000100179127,
+    "74": 35.794514760611435
+  },
+  "seam_matrix_max_delta": 0.0,
+  "append_into_empty": {
+    "scene": "動く見本 ｜ 光の往復",
+    "lights": 2,
+    "action": "朝刷り ｜ 3秒で光が往復",
+    "local": true
+  },
+  "pixels": {
+    "size": [
+      512,
+      342
+    ],
+    "frame1_equals_frame73": true,
+    "front_crop_xyxy": [
+      245,
+      111,
+      378,
+      128
+    ],
+    "mean_linear_luminance_front_frame1": 0.33850114062507064,
+    "mean_linear_luminance_front_frame37": 0.1949550449677398,
+    "changed_fraction_frame1_to_37_at_0.01": 0.5501530519005848,
+    "rgb_mae_frame72_to_1": 4.833728598896414e-05
+  },
+  "encoded_video": {
+    "codec_name": "h264",
+    "width": 512,
+    "height": 342,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "24/1",
+    "avg_frame_rate": "24/1",
+    "duration": "3.000000",
+    "nb_read_frames": "72",
+    "file": "07_motion.mp4",
+    "decoded": true
+  }
+}
+
+Blender quit

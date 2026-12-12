@@ -1,0 +1,44 @@
+{
+  "result": "PASS",
+  "runtime": "4.3.2",
+  "source_archive": "IROBAN-Assets-v1.8.0.zip",
+  "zip_sha256": "569db4ac3af930433bd02d0991020911be9999444324c73d5c1282775b10c45d",
+  "library_sha256": "8480d8bcfd12cd343b6a950e912ef89aed405a67623d9ec0cb7ff3f001eb2058",
+  "source_group": "IROBAN • 葉のパッチ",
+  "source_frame": "個体の形 ｜ 配置と独立した乱数",
+  "source_graph_sha256": "55716be01dc12e766ce6fb94cfaf3c76111257c5124b3f38fb63a1edc16ea27d",
+  "original_key_wiring": {
+    "ID": "保存済みID",
+    "Seed": "パッチの設定"
+  },
+  "entered_native_nodes": [
+    "FunctionNodeRandomValue: FLOAT_VECTOR",
+    "ShaderNodeVectorMath: SCALE"
+  ],
+  "native_clipboard_paste_count": 1,
+  "nodes_pasted": 2,
+  "internal_links_preserved": 1,
+  "external_links_reconnected": 4,
+  "optional_scalar_breakout": "Separate XYZ",
+  "receiver": "5 pre-existing closed tapered cooling fins in one mesh with planted feet",
+  "receiver_part_ids": [
+    17,
+    42,
+    76,
+    103,
+    205
+  ],
+  "receiver_id_attribute": "rx_part",
+  "receiver_mask": "rx_flex",
+  "density_or_orientation_feature_imported": false,
+  "seed_replay_bit_exact": true,
+  "point_order_reversed_bit_exact": true,
+  "strength_zero_native_mesh_bit_exact": true,
+  "max_within_part_field_error": 1.2384520636649077e-05,
+  "missing_ID_top_corner_displacement_spread_BU": 0.326757550239563,
+  "max_vertex_displacement_BU": 0.1987793892621994,
+  "altered_pasted_range_local_only": true,
+  "local_donor_removed_and_source_deleted": true,
+  "reopen_relocated_bit_exact": true,
+  "original_library_unchanged": true
+}

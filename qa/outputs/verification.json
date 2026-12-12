@@ -1,0 +1,62 @@
+{
+  "result": "PASS",
+  "blender": "4.3.2",
+  "source_sha256": "6b156ca17ab64daf11013390e6f56091d73443118150c8529681676ef47978f0",
+  "asset_preview_dimensions": {
+    "IROBAN • 01 翡翠": [
+      256,
+      256
+    ],
+    "IROBAN • 02 山吹": [
+      256,
+      256
+    ],
+    "IROBAN • 03 薄暮": [
+      256,
+      256
+    ],
+    "IROBAN • 04 網点": [
+      256,
+      256
+    ],
+    "IROBAN • 光 01 朝刷り": [
+      256,
+      256
+    ],
+    "IROBAN • 光 02 夕刷り": [
+      256,
+      256
+    ],
+    "IROBAN • ノブ配列": [
+      256,
+      256
+    ],
+    "IROBAN • 二色刷り": [
+      256,
+      256
+    ],
+    "IROBAN • 影の網点": [
+      256,
+      256
+    ],
+    "IROBAN • 成形ノブ": [
+      256,
+      256
+    ]
+  },
+  "asset_catalogs": {
+    "IROBAN • 01 翡翠": "マテリアル",
+    "IROBAN • 02 山吹": "マテリアル",
+    "IROBAN • 03 薄暮": "マテリアル",
+    "IROBAN • 04 網点": "マテリアル",
+    "IROBAN • 光 01 朝刷り": "照明",
+    "IROBAN • 光 02 夕刷り": "照明",
+    "IROBAN • ノブ配列": "形状",
+    "IROBAN • 二色刷り": "シェーダー",
+    "IROBAN • 影の網点": "シェーダー",
+    "IROBAN • 成形ノブ": "形状"
+  },
+  "color_max_abs_delta": 0.0,
+  "mask_mean_default": 0.5282437205314636,
+  "mask_mean_wide_shadow": 0.22393590211868286
+}

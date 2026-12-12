@@ -1,0 +1,70 @@
+{
+  "result": "PASS",
+  "blender": "4.3.2",
+  "scene_sha256": "c82317a8a6251cce210d6ec066594ae505f5ceb200986f192f8eaadda9d53a71",
+  "external_paths": [],
+  "native_size": [
+    1920,
+    1080
+  ],
+  "phase_and_light": {
+    "1": {
+      "opening": 0.0,
+      "delta_rotation": [
+        0.0,
+        0.0,
+        1.2217304706573486
+      ]
+    },
+    "25": {
+      "opening": 0.1499,
+      "delta_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "37": {
+      "opening": 1.0,
+      "delta_rotation": [
+        0.0,
+        0.0,
+        -0.6108652353286743
+      ]
+    },
+    "49": {
+      "opening": 0.0,
+      "delta_rotation": [
+        0.0,
+        0.0,
+        -1.2217304706573486
+      ]
+    }
+  },
+  "frame_pair_mean_absolute_rgb_difference_8bit": {
+    "1-25": [
+      0.87,
+      1.22,
+      1.21
+    ],
+    "25-37": [
+      2.94,
+      3.3,
+      2.79
+    ],
+    "37-49": [
+      2.28,
+      2.33,
+      1.77
+    ]
+  },
+  "movie": {
+    "codec_name": "h264",
+    "width": 768,
+    "height": 432,
+    "r_frame_rate": "24/1",
+    "nb_read_frames": "49"
+  },
+  "movie_sha256": "d7e4e86023ffebfaee47788f61def9a9dbec3b78a58adddc0cc7e01144d4427a",
+  "preview_sha256": "fb43c1688e002d22326a322e9356bc0558d6bad0a9d06af922fce974fd1f68fb"
+}

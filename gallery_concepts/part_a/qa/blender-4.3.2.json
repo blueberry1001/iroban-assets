@@ -1,0 +1,706 @@
+{
+  "result": "PASS",
+  "version": "4.3.2",
+  "checked": [
+    {
+      "id": "001",
+      "title": "瓶肩のストリップ反射",
+      "scene_meshes": 4,
+      "scene_lights": 2,
+      "asset_objects": 2,
+      "preview_size": [
+        256,
+        192
+      ],
+      "original_photo_sha256": "e7d9f3dc68abb2c161178f790bacf6437223e2ea32d839b0d8aea005b00de334",
+      "blend_sha256": "11934ca57f3167275e36b25ab1b14ff5658446d2c11bc9687f8591fc21ffd1ed",
+      "append_move_reopen": "PASS"
+    },
+    {
+      "id": "002",
+      "title": "型押し紙の斜光",
+      "scene_meshes": 6,
+      "scene_lights": 2,
+      "asset_objects": 2,
+      "preview_size": [
+        256,
+        192
+      ],
+      "original_photo_sha256": "da5bafaa53273bd353b92a5461434ea9f0e7847fa4528bf9e0a4da89fb5ce91f",
+      "blend_sha256": "20e0fc791f31576d1f8cab1724dd0abae8b59abf02cc0a7bb26b103bfa2a7af2",
+      "append_move_reopen": "PASS"
+    },
+    {
+      "id": "003",
+      "title": "格子窓の落ち影",
+      "scene_meshes": 11,
+      "scene_lights": 2,
+      "asset_objects": 10,
+      "preview_size": [
+        256,
+        192
+      ],
+      "original_photo_sha256": "7e3ed1aa5a2d122716fd1e4c0c0a071e5c9a3921044e0d64112e1408cdda0ab9",
+      "blend_sha256": "2beee3b962f0e6ff7483c1108a19fb418ccfa38fbdcb6dce506a2e0596350e8b",
+      "append_move_reopen": "PASS"
+    },
+    {
+      "id": "004",
+      "title": "黒地の輪郭光",
+      "scene_meshes": 8,
+      "scene_lights": 3,
+      "asset_objects": 3,
+      "preview_size": [
+        256,
+        192
+      ],
+      "original_photo_sha256": "4a408a5eb21edad325be2ef9479f1a6d7032614334d220c9b2f54b9740ba2e67",
+      "blend_sha256": "782a64fd2898e81b780cee57c6f86ccda3930f945cec8017648b8e28afa7925a",
+      "append_move_reopen": "PASS"
+    },
+    {
+      "id": "005",
+      "title": "真上の拡散光",
+      "scene_meshes": 8,
+      "scene_lights": 1,
+      "asset_objects": 1,
+      "preview_size": [
+        256,
+        192
+      ],
+      "original_photo_sha256": "2733bad9112ed5b929e53bc8bbd1896ad0e6ed5e42669079d06685f54b2cab38",
+      "blend_sha256": "24a39d480baab3f0121d6bbf31f33496d0ccc5d97b2b377d11abf5b2d6690979",
+      "append_move_reopen": "PASS"
+    },
+    {
+      "id": "006",
+      "title": "スポットの光だまり",
+      "scene_meshes": 4,
+      "scene_lights": 2,
+      "asset_objects": 2,
+      "preview_size": [
+        256,
+        192
+      ],
+      "original_photo_sha256": "d838684622ac9862366bcd460e067bf968ec7df035b0f29af2375e7eae6b21a5",
+      "blend_sha256": "a29ff9fab5a3023cf0ef48cd815aad5459382fd955286de936bf378628b716aa",
+      "append_move_reopen": "PASS"
+    },
+    {
+      "id": "007",
+      "title": "左右で割る面光源",
+      "scene_meshes": 3,
+      "scene_lights": 2,
+      "asset_objects": 2,
+      "preview_size": [
+        256,
+        192
+      ],
+      "original_photo_sha256": "e5667fdb9e324f7df9bff0fbbfac6d83cbd5ab8e3b28ea64eff97bda3fb4037f",
+      "blend_sha256": "fb112a3c47130f5866ef9fd1f4f87b58fe16ff22bd0a49fad0aa463708da0cad",
+      "append_move_reopen": "PASS"
+    },
+    {
+      "id": "008",
+      "title": "暖色の手元灯",
+      "scene_meshes": 6,
+      "scene_lights": 2,
+      "asset_objects": 6,
+      "preview_size": [
+        256,
+        192
+      ],
+      "original_photo_sha256": "736c1618679bbfe1dd4db297e424beb740d8dfab59c71abf7d26b8f888760061",
+      "blend_sha256": "6a55fd0027681f7e97c6622a40ba9952d7f54fa3f78b4ae85a5d53751f76e144",
+      "append_move_reopen": "PASS"
+    },
+    {
+      "id": "009",
+      "title": "透かし蓋の投影",
+      "scene_meshes": 23,
+      "scene_lights": 2,
+      "asset_objects": 24,
+      "preview_size": [
+        256,
+        192
+      ],
+      "original_photo_sha256": "3dc9525d482a27b9872b291b3e4c13949682319918a5ec776ca627843d40241a",
+      "blend_sha256": "f09bed53b1fb63fd11687e9a694c171d179dd46ad40b25313fb0e14a393dd8da",
+      "append_move_reopen": "PASS"
+    },
+    {
+      "id": "010",
+      "title": "鏡面球の反射見本",
+      "scene_meshes": 3,
+      "scene_lights": 2,
+      "asset_objects": 2,
+      "preview_size": [
+        256,
+        192
+      ],
+      "original_photo_sha256": "0032e8cd69a481a35326c166b0693046133d24a8c0128200e0799d3a4c29d47f",
+      "blend_sha256": "f047f2501bc869d295c14b14918e6501414fe5e9cb6268087e2a89a15a09dfaf",
+      "append_move_reopen": "PASS"
+    },
+    {
+      "id": "011",
+      "title": "回転台の靴型",
+      "scene_meshes": 10,
+      "scene_lights": 2,
+      "asset_objects": 9,
+      "preview_size": [
+        256,
+        192
+      ],
+      "original_photo_sha256": "f6592a60ac6fb2091070d769d2ff0039188c21e0e116e56f970aa5c957573ce1",
+      "blend_sha256": "ea37963c8c2c421034c06ddb8e8f24ef23b1cc77ba446e0ce0b76658ad23b94c",
+      "append_move_reopen": "PASS"
+    },
+    {
+      "id": "012",
+      "title": "切断模型の断面台",
+      "scene_meshes": 11,
+      "scene_lights": 2,
+      "asset_objects": 10,
+      "preview_size": [
+        256,
+        192
+      ],
+      "original_photo_sha256": "cd0a276a94769df6842ce8d5b114ecb81fe96f1144e1c066bfa6ab0cd520f76b",
+      "blend_sha256": "7b5739b616084808191c92dad52e9424f3bc2b0476ba1fdc2674edc3b508220b",
+      "append_move_reopen": "PASS"
+    },
+    {
+      "id": "013",
+      "title": "小瓶の段違い棚",
+      "scene_meshes": 10,
+      "scene_lights": 2,
+      "asset_objects": 9,
+      "preview_size": [
+        256,
+        192
+      ],
+      "original_photo_sha256": "a26582293dc11cf579f72aad7ea97a0ae5d81d324ed1286fedbdde477c589547",
+      "blend_sha256": "d95f6e77c553774abc9bdb0820718d399f95b0d7f9ca73a987e18dc713d68067",
+      "append_move_reopen": "PASS"
+    },
+    {
+      "id": "014",
+      "title": "分解図の浮かし撮り",
+      "scene_meshes": 5,
+      "scene_lights": 2,
+      "asset_objects": 4,
+      "preview_size": [
+        256,
+        192
+      ],
+      "original_photo_sha256": "a0c7c03d35a32341e82da27ec0494e2775d4b32dedf8cf9cd7e56377f2dee039",
+      "blend_sha256": "e7903bfc3176aa7fa5b656e7fc78b2468d876d59740c05bbc22f3e81b5e28931",
+      "append_move_reopen": "PASS"
+    },
+    {
+      "id": "015",
+      "title": "吊り下げタグ",
+      "scene_meshes": 4,
+      "scene_lights": 2,
+      "asset_objects": 3,
+      "preview_size": [
+        256,
+        192
+      ],
+      "original_photo_sha256": "1f6cace2c805306436e727708563d1ccd3e261534b6396d681ed74f02d726afb",
+      "blend_sha256": "91fd3462f756faff4af8161de86a327a7c3dc76adbb1c054689fcde5339d683a",
+      "append_move_reopen": "PASS"
+    },
+    {
+      "id": "016",
+      "title": "機器の真俯瞰",
+      "scene_meshes": 10,
+      "scene_lights": 2,
+      "asset_objects": 9,
+      "preview_size": [
+        256,
+        192
+      ],
+      "original_photo_sha256": "495cc09d0a0697430e825f765764c7cb9eb4b1dc3134cd3100192b2145232e80",
+      "blend_sha256": "f4df6162ad3e61b5c0befbac9addb00e1008bec048f852ee10bd1a13259b87df",
+      "append_move_reopen": "PASS"
+    },
+    {
+      "id": "017",
+      "title": "箱の開封カット",
+      "scene_meshes": 8,
+      "scene_lights": 2,
+      "asset_objects": 7,
+      "preview_size": [
+        256,
+        192
+      ],
+      "original_photo_sha256": "bebf00524de2bbed00d91d57e71e620c0328293bf7916de1084eae4bef15167b",
+      "blend_sha256": "4f3c09345412550dece559f591f6d6c793aa8e01103f8e3c7c8fab2b30f7e5f7",
+      "append_move_reopen": "PASS"
+    },
+    {
+      "id": "018",
+      "title": "水平な吊り棒",
+      "scene_meshes": 7,
+      "scene_lights": 2,
+      "asset_objects": 6,
+      "preview_size": [
+        256,
+        192
+      ],
+      "original_photo_sha256": "c5088d6e7ba7aeb26978c82c13135dd3b46e952a6308b38e6fa6b55d299cb9ae",
+      "blend_sha256": "39af6922259a4e547b16268be34889fb4e432efc0f03e00d7f66fc06e3876cd2",
+      "append_move_reopen": "PASS"
+    },
+    {
+      "id": "019",
+      "title": "接写用の傾斜台",
+      "scene_meshes": 18,
+      "scene_lights": 2,
+      "asset_objects": 17,
+      "preview_size": [
+        256,
+        192
+      ],
+      "original_photo_sha256": "8b2f143578daa6d2803098697d96a51df6316b992925df42c00bbedab2992de8",
+      "blend_sha256": "1ab95a0ed8f220959022bf9d2b3bd23881fbdd9d949eaeb5bb59294c0237c1e4",
+      "append_move_reopen": "PASS"
+    },
+    {
+      "id": "020",
+      "title": "巻き物の寸法写真",
+      "scene_meshes": 4,
+      "scene_lights": 2,
+      "asset_objects": 3,
+      "preview_size": [
+        256,
+        192
+      ],
+      "original_photo_sha256": "402aafabefffeee9adc93b49c382728be67f3a60104336f87f16f159f7a499e8",
+      "blend_sha256": "3fd5f02281b915b0a3d60a654975dd480a2cc8be2517acdae808f4ab6a7b604d",
+      "append_move_reopen": "PASS"
+    },
+    {
+      "id": "021",
+      "title": "縁石と車止め",
+      "scene_meshes": 11,
+      "scene_lights": 2,
+      "asset_objects": 10,
+      "preview_size": [
+        256,
+        192
+      ],
+      "original_photo_sha256": "8163e4050a59ab31dfec113d571f340e0bda4f1e4eb9768704af2d3a73ab0dd7",
+      "blend_sha256": "a3eba889ad67075084a4732802b29f785f6c23baa5865637e9cf8aca20881f7f",
+      "append_move_reopen": "PASS"
+    },
+    {
+      "id": "022",
+      "title": "雨上がりの敷石",
+      "scene_meshes": 26,
+      "scene_lights": 2,
+      "asset_objects": 25,
+      "preview_size": [
+        256,
+        192
+      ],
+      "original_photo_sha256": "26584a7bde588023f1e1099adf86e4b0af363cfab174c9063485f95bc370f605",
+      "blend_sha256": "3fe58511fad405dd47f3e447a541bdd0bf59928cb8b8abfe8694a9aa543b51c1",
+      "append_move_reopen": "PASS"
+    },
+    {
+      "id": "023",
+      "title": "木漏れ日のベンチ",
+      "scene_meshes": 27,
+      "scene_lights": 2,
+      "asset_objects": 26,
+      "preview_size": [
+        256,
+        192
+      ],
+      "original_photo_sha256": "c6647da368a750d2a18060e790130c010cb41953cc860edb4668eeb639223f4a",
+      "blend_sha256": "7bc79ef0600a4746df923adfa2ab312ec174ca63e6c6680de23e0fbab47648ed",
+      "append_move_reopen": "PASS"
+    },
+    {
+      "id": "024",
+      "title": "砂丘の稜線",
+      "scene_meshes": 7,
+      "scene_lights": 2,
+      "asset_objects": 6,
+      "preview_size": [
+        256,
+        192
+      ],
+      "original_photo_sha256": "a11f9256dcac586e2dd560106735bfe4156bda5c0a63aeba6069111a06d3b272",
+      "blend_sha256": "aaecc7db703c1b4d1f74bcfc9e0ef831394de99991625e8559e9ce7dc981ad5c",
+      "append_move_reopen": "PASS"
+    },
+    {
+      "id": "025",
+      "title": "桟橋の先端",
+      "scene_meshes": 19,
+      "scene_lights": 2,
+      "asset_objects": 18,
+      "preview_size": [
+        256,
+        192
+      ],
+      "original_photo_sha256": "645b48b871e07538c3b57b7c207ab06803ac7c30597898c9bd743eb6656ce604",
+      "blend_sha256": "9ccf0c36b079c11439cf11685b329dac8553c326ac60e1f644f86615333db073",
+      "append_move_reopen": "PASS"
+    },
+    {
+      "id": "026",
+      "title": "屋根付き停留所",
+      "scene_meshes": 8,
+      "scene_lights": 2,
+      "asset_objects": 7,
+      "preview_size": [
+        256,
+        192
+      ],
+      "original_photo_sha256": "d78f2f55fa18ae2bb00e5e7e7ae5802f16b2b9fc0d9714b4b37893ff7d58371f",
+      "blend_sha256": "1b745023a21df9dbf4bb28004a0d090f4fcd467bdc9023c8c0105ceae60dbd43",
+      "append_move_reopen": "PASS"
+    },
+    {
+      "id": "027",
+      "title": "岩場の道標",
+      "scene_meshes": 7,
+      "scene_lights": 2,
+      "asset_objects": 6,
+      "preview_size": [
+        256,
+        192
+      ],
+      "original_photo_sha256": "d33efc7c1581b5c60040218b08b5726a7d7411be259254bfa983381a0af40f35",
+      "blend_sha256": "b675b7ae709008ecfd63d6f5c2e467a7cee860556ee3622b663df0453dc4e6db",
+      "append_move_reopen": "PASS"
+    },
+    {
+      "id": "028",
+      "title": "鉢植えの中庭",
+      "scene_meshes": 16,
+      "scene_lights": 2,
+      "asset_objects": 15,
+      "preview_size": [
+        256,
+        192
+      ],
+      "original_photo_sha256": "4ed329c3d716ebfbcd45a60fcb739c56877e2d6b4c8f869b398306041a2a66ee",
+      "blend_sha256": "76e72478f302cf48091ff08115e0d258cbe6a163c924cc08193868fb03574a4f",
+      "append_move_reopen": "PASS"
+    },
+    {
+      "id": "029",
+      "title": "庇から続く雨樋",
+      "scene_meshes": 8,
+      "scene_lights": 2,
+      "asset_objects": 7,
+      "preview_size": [
+        256,
+        192
+      ],
+      "original_photo_sha256": "741a994359320db8e87553f278d0afae64a73083d54adb29b46aabb0ba5911de",
+      "blend_sha256": "b9977a47825189f956bf5895340546d9b5e1695d324b509aafb7a62cc62a37db",
+      "append_move_reopen": "PASS"
+    },
+    {
+      "id": "030",
+      "title": "駐輪ラックの反復",
+      "scene_meshes": 7,
+      "scene_lights": 2,
+      "asset_objects": 6,
+      "preview_size": [
+        256,
+        192
+      ],
+      "original_photo_sha256": "834b4e5d4b7f7046848ce378aab2220544dfbb12d1e64c976cbd2593d2212d52",
+      "blend_sha256": "89df0532baf5ab406c524f6f21283f96d52a95ef4b575a0c9a95e2ba60f04e1c",
+      "append_move_reopen": "PASS"
+    },
+    {
+      "id": "031",
+      "title": "角のない背景紙",
+      "scene_meshes": 3,
+      "scene_lights": 2,
+      "asset_objects": 1,
+      "preview_size": [
+        256,
+        192
+      ],
+      "original_photo_sha256": "f25e835e6262752cc8f99d8d63bb423e266da21da3b0e49cbc10f020a2d004de",
+      "blend_sha256": "f87addea23bd6b89424e88c0e072bdf0b5c75943de93283163910c1fb0d546c3",
+      "append_move_reopen": "PASS"
+    },
+    {
+      "id": "032",
+      "title": "折り紙の屏風",
+      "scene_meshes": 8,
+      "scene_lights": 2,
+      "asset_objects": 7,
+      "preview_size": [
+        256,
+        192
+      ],
+      "original_photo_sha256": "c1ed78a89c176cd1705574ed4bd258b5ecec0bc693226508161ff575e41cecc3",
+      "blend_sha256": "c79aa23e5ce13fe5ccb2065f1ffc3d7731f71a5bebc15108c1437f5fdfc820ca",
+      "append_move_reopen": "PASS"
+    },
+    {
+      "id": "033",
+      "title": "円形の展示窓",
+      "scene_meshes": 5,
+      "scene_lights": 2,
+      "asset_objects": 4,
+      "preview_size": [
+        256,
+        192
+      ],
+      "original_photo_sha256": "68665269a8f96461f3a3bdf0bcf2ab76e16e9429a66ee5756a284fd53fd08c56",
+      "blend_sha256": "260473e13f82a101324e0862e7b6fb282241dbfdeb5fa7c542120b8c546ad8c3",
+      "append_move_reopen": "PASS"
+    },
+    {
+      "id": "034",
+      "title": "石柱の間の余白",
+      "scene_meshes": 9,
+      "scene_lights": 2,
+      "asset_objects": 8,
+      "preview_size": [
+        256,
+        192
+      ],
+      "original_photo_sha256": "0aebdd839e0e5dce98453142bb2905eb5ac42270a0dda01ce67e24c7f0ba954d",
+      "blend_sha256": "6d20943d4375a92c5191d55525dfe6b8a3ea90ce9880e1cc77a50193d259d24e",
+      "append_move_reopen": "PASS"
+    },
+    {
+      "id": "035",
+      "title": "浅い三段の踊り場",
+      "scene_meshes": 7,
+      "scene_lights": 2,
+      "asset_objects": 6,
+      "preview_size": [
+        256,
+        192
+      ],
+      "original_photo_sha256": "18bbaba61f9fe2dac47f7a7662686743c411fa97c91a967a4bbd7fc69b1d6ba5",
+      "blend_sha256": "d156eb386b9368b601cabbc669f1d6f4425d49e80bf46ba46685a816ad0de209",
+      "append_move_reopen": "PASS"
+    },
+    {
+      "id": "036",
+      "title": "長い廊下の消失点",
+      "scene_meshes": 17,
+      "scene_lights": 2,
+      "asset_objects": 16,
+      "preview_size": [
+        256,
+        192
+      ],
+      "original_photo_sha256": "523234c2c846fd57d632c19b72eea446539ae9c82076e1b75fa1db60b1846ee3",
+      "blend_sha256": "03fcf685bc6b9d800bee988f70476f791cd99d74ad54cc026f13f6da2605956c",
+      "append_move_reopen": "PASS"
+    },
+    {
+      "id": "037",
+      "title": "吊り布のひだ",
+      "scene_meshes": 4,
+      "scene_lights": 2,
+      "asset_objects": 3,
+      "preview_size": [
+        256,
+        192
+      ],
+      "original_photo_sha256": "5273771aa71be028281ff4d663182cfe0bdd76249d6f696c1bb84f50d4fd9777",
+      "blend_sha256": "431dc911887f86ad9d7039fdccb5a0ff3f5248b1a4df144a548956c5c6c105f6",
+      "append_move_reopen": "PASS"
+    },
+    {
+      "id": "038",
+      "title": "有孔ボードの工具壁",
+      "scene_meshes": 83,
+      "scene_lights": 2,
+      "asset_objects": 82,
+      "preview_size": [
+        256,
+        192
+      ],
+      "original_photo_sha256": "9c4e898f636a689e752210a11b7f823175c4fbed640a3300191e294ccf01a095",
+      "blend_sha256": "973e1522b4ee844674bcacc7dd94dbfed4ce39684684ec8beae7791efef347c8",
+      "append_move_reopen": "PASS"
+    },
+    {
+      "id": "039",
+      "title": "市松のタイル壁",
+      "scene_meshes": 44,
+      "scene_lights": 2,
+      "asset_objects": 43,
+      "preview_size": [
+        256,
+        192
+      ],
+      "original_photo_sha256": "15343e425cd4766cf6c7944bb54e88701578679646e318e57dd9ae45db9b63f9",
+      "blend_sha256": "2a2b91d167c08de6bfeda3baae2ab7495e0f254b2ea011d752814271b6943f42",
+      "append_move_reopen": "PASS"
+    },
+    {
+      "id": "040",
+      "title": "洞窟状の水平層",
+      "scene_meshes": 15,
+      "scene_lights": 2,
+      "asset_objects": 14,
+      "preview_size": [
+        256,
+        192
+      ],
+      "original_photo_sha256": "bff8b32f13977c9a9d40a4620d61f0f18a8ddf4e9237937f3285461515995eb4",
+      "blend_sha256": "cc4806a3ee155efe35e8698e6caa060778bfd0e5480b0f7cf847d9b182b32122",
+      "append_move_reopen": "PASS"
+    },
+    {
+      "id": "041",
+      "title": "ヘアライン金属の押出材",
+      "scene_meshes": 53,
+      "scene_lights": 2,
+      "asset_objects": 52,
+      "preview_size": [
+        256,
+        192
+      ],
+      "original_photo_sha256": "50f3b56ff41f61eaa34f6f77a657af54bc5f9568fd355e3839b9de49748c6fea",
+      "blend_sha256": "680ec88ec14e6c1229e064161211ac297f57312ce2bab21b7e434548898320c1",
+      "append_move_reopen": "PASS"
+    },
+    {
+      "id": "042",
+      "title": "釉薬と高台",
+      "scene_meshes": 3,
+      "scene_lights": 2,
+      "asset_objects": 2,
+      "preview_size": [
+        256,
+        192
+      ],
+      "original_photo_sha256": "08af7cd81e25f2d5b12a62651f03a6bcd48920e76abadd82f49c160fe821f844",
+      "blend_sha256": "b26b1a11390414ab6a64fbf757b2d4cbaeb391cb3d19934265dbeeb10e278913",
+      "append_move_reopen": "PASS"
+    },
+    {
+      "id": "043",
+      "title": "コルクの圧縮粒",
+      "scene_meshes": 69,
+      "scene_lights": 2,
+      "asset_objects": 68,
+      "preview_size": [
+        256,
+        192
+      ],
+      "original_photo_sha256": "2d942a3ad58b772fbfb1871aab99cf40f755d85e867f9b97cc963473b0deff60",
+      "blend_sha256": "38bb0aa3a736bcf2757b3fdc56f067b5c7ea2992c3b2189805646671b675dcba",
+      "append_move_reopen": "PASS"
+    },
+    {
+      "id": "044",
+      "title": "織り目のサンプル",
+      "scene_meshes": 273,
+      "scene_lights": 2,
+      "asset_objects": 272,
+      "preview_size": [
+        256,
+        192
+      ],
+      "original_photo_sha256": "ccb9a6c2994d10b5798e839539eb313e906a22cea2f728c9adbd7e2ff3d1e94b",
+      "blend_sha256": "a809d125c99a949f4cb93ae10ca409fc3646d3f413f7635cf36d68ab192824e2",
+      "append_move_reopen": "PASS"
+    },
+    {
+      "id": "045",
+      "title": "リブゴムのグリップ",
+      "scene_meshes": 20,
+      "scene_lights": 2,
+      "asset_objects": 19,
+      "preview_size": [
+        256,
+        192
+      ],
+      "original_photo_sha256": "662f72ecfcc186f7e2163a185823b23c1479fe738b9a78b8f01e51b50935bf07",
+      "blend_sha256": "9f6fa1c334ffcf0660ab217315b4c4e16d796b7b169e730dff50fc896f422cba",
+      "append_move_reopen": "PASS"
+    },
+    {
+      "id": "046",
+      "title": "木口の年輪",
+      "scene_meshes": 11,
+      "scene_lights": 2,
+      "asset_objects": 10,
+      "preview_size": [
+        256,
+        192
+      ],
+      "original_photo_sha256": "9b243953f74d9206481f9581e58234e88fbaf96547ca2e399a7aebba6c9ebf65",
+      "blend_sha256": "9ed3d0fccee69dac9565a7e1c0973e20f8d730b121428260f4a07993ba548d95",
+      "append_move_reopen": "PASS"
+    },
+    {
+      "id": "047",
+      "title": "打ち出し銅板",
+      "scene_meshes": 59,
+      "scene_lights": 2,
+      "asset_objects": 58,
+      "preview_size": [
+        256,
+        192
+      ],
+      "original_photo_sha256": "14d54d14e606f6f0f40ff945a861688a07601446b91d14bc8804bb1376b8b0ee",
+      "blend_sha256": "46fd4019eb9affb22d57fd91ff1b794ec007cc17af95ea4a214e6e7e97e391b1",
+      "append_move_reopen": "PASS"
+    },
+    {
+      "id": "048",
+      "title": "厚紙の蛇腹断面",
+      "scene_meshes": 19,
+      "scene_lights": 2,
+      "asset_objects": 18,
+      "preview_size": [
+        256,
+        192
+      ],
+      "original_photo_sha256": "e1baf0264dd3625006657d557fc4b46f9780235efecfa94c0a842f59f5070728",
+      "blend_sha256": "7b595ad142292d81695f5fc5e78877411a2eb3e7f07596843eba369540d977fc",
+      "append_move_reopen": "PASS"
+    },
+    {
+      "id": "049",
+      "title": "革縁のステッチ",
+      "scene_meshes": 32,
+      "scene_lights": 2,
+      "asset_objects": 31,
+      "preview_size": [
+        256,
+        192
+      ],
+      "original_photo_sha256": "a597b43555e741c85804de1a64d8a0886b501dad7fb32640e9047684e289c04f",
+      "blend_sha256": "8099752cb74921688a8b4d5eaee5c7757adb76a524173c91611eb37e8bf1e978",
+      "append_move_reopen": "PASS"
+    },
+    {
+      "id": "050",
+      "title": "骨材の研ぎ出し",
+      "scene_meshes": 122,
+      "scene_lights": 2,
+      "asset_objects": 121,
+      "preview_size": [
+        256,
+        192
+      ],
+      "original_photo_sha256": "f1bce14602de33191a977fbf4d1a19cd87fae6a0d3207303696cc5ba90704254",
+      "blend_sha256": "894a521cac754575c699cfe55e43d383947492237de61a6c40f576c49e5c5629",
+      "append_move_reopen": "PASS"
+    }
+  ]
+}

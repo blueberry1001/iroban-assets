@@ -1,0 +1,36 @@
+{
+  "result": "PASS",
+  "runtime": "4.3.2",
+  "samples": 24,
+  "size": [
+    560,
+    448
+  ],
+  "method": "Open each shipping file. Render with its saved camera, seed, engine and resolution. Compare all RGB pixels against its WebP card before thumbnail scaling.",
+  "cases": [
+    {
+      "id": "001",
+      "source_sha256": "d61ef87836102591c9ed0c9c3a2ec88a9dfb974765889badab95e2ee6bf9a62e",
+      "card_sha256": "d348d55fd0fcef17dd100f4d5b7355c73faaa4d88049fa5d7999ca5c06c8f755",
+      "mean_abs_error_8bit": 1.5528
+    },
+    {
+      "id": "026",
+      "source_sha256": "d49d9673802a524fc9dab075e9576ecc8e04c47ef0eb3eab38f6a4d41c4f2593",
+      "card_sha256": "8a85fbb41999f3dbf82dd81f215eb818a4c9687bc028c23e1b3a2e7a6cfa8698",
+      "mean_abs_error_8bit": 1.5886
+    },
+    {
+      "id": "051",
+      "source_sha256": "666d3e51d3e328f04dc1d88b85bcc2433e414f96f71ec796262dd799e16e214c",
+      "card_sha256": "8dabae0c998a2a72471eb4de4b2c3d29cd95ed4c03ed4ecffb043c46e3f4ae24",
+      "mean_abs_error_8bit": 1.8691
+    },
+    {
+      "id": "076",
+      "source_sha256": "03c998bc8885f2785dc567e0a1de7481f772ff6037518269e3a2dbe3d31d9506",
+      "card_sha256": "c0770a5089259965aff784a0267ad665b2e6649bfed3d8b0615e7cb9f3ec8b08",
+      "mean_abs_error_8bit": 2.2068
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "result": "PASS",
+  "kind": "library",
+  "source": "IROBAN-Assets.blend",
+  "runtime": "5.2.5 LTS",
+  "build_hash": "5f2fd03c4701",
+  "platform": "Linux",
+  "python": "3.13.5",
+  "background": true,
+  "official_bpy_package": "5.2.5",
+  "package_source": "https://pypi.org/project/bpy/5.2.5/",
+  "input_sha256": {
+    "IROBAN-Assets.blend": "62cd569200c6e4fad99aef365f0d0b7fff012d8a24a8e9522222adc3445999ab"
+  },
+  "asset_files": {
+    "IROBAN • 01 翡翠": "IROBAN-Assets.blend",
+    "IROBAN • 02 山吹": "IROBAN-Assets.blend",
+    "IROBAN • 03 薄暮": "IROBAN-Assets.blend",
+    "IROBAN • 04 網点": "IROBAN-Assets.blend",
+    "IROBAN • 二色刷り": "IROBAN-Assets.blend",
+    "IROBAN • 影の網点": "IROBAN-Assets.blend",
+    "IROBAN • 成形ノブ": "IROBAN-Assets.blend",
+    "IROBAN • ノブ配列": "IROBAN-Assets.blend",
+    "IROBAN • 光 01 朝刷り": "IROBAN-Assets.blend",
+    "IROBAN • 光 02 夕刷り": "IROBAN-Assets.blend",
+    "IROBAN • 配置用 01 花形ノブ": "IROBAN-Assets.blend",
+    "IROBAN • 配置用 02 ノブ列": "IROBAN-Assets.blend",
+    "IROBAN • 照明ハンドル 01 朝刷り": "IROBAN-Assets.blend",
+    "IROBAN • 照明ハンドル 02 夕刷り": "IROBAN-Assets.blend"
+  },
+  "library_scene": "色版 ｜ アセットライブラリ",
+  "saved_version": [
+    4,
+    3,
+    34
+  ],
+  "unpacked_external_paths": [],
+  "append": {
+    "geometry_vertices_by_count": {
+      "1": 6048,
+      "2": 12096
+    },
+    "light_count": 2,
+    "local_materials": [
+      "IROBAN • 01 翡翠",
+      "IROBAN • 04 網点"
+    ],
+    "local_node_group": "IROBAN • ノブ配列"
+  },
+  "append_render": {
+    "file": "append.png",
+    "size": [
+      400,
+      248
+    ],
+    "sha256": "c2c35b8f905b7fe5a221a0d42042187b2a9bffcff98242ee1be8dc793fe457f8",
+    "opaque_pixels": 16034,
+    "magenta_fraction": 0.0
+  },
+  "placeable_objects": {
+    "default_vertices": {
+      "IROBAN • 配置用 01 花形ノブ": 6048,
+      "IROBAN • 配置用 02 ノブ列": 30240
+    },
+    "lights_per_handle": [
+      2,
+      2
+    ],
+    "links": [
+      "IROBAN • 光 01 朝刷り",
+      "IROBAN • 光 02 夕刷り"
+    ],
+    "rendered_series_count": 3
+  },
+  "placed_render": {
+    "file": "placeables.png",
+    "size": [
+      512,
+      240
+    ],
+    "sha256": "6410a1ae1a4f72535508e7260238be498f3dd8ba2c381bd7d5598fd8f6d9263c",
+    "opaque_pixels": 14983,
+    "magenta_fraction": 0.0
+  },
+  "previews_256px": 14
+}
