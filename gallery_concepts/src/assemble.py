@@ -8,6 +8,7 @@ import json
 from pathlib import Path
 import shutil
 
+from lessons import make_rows
 from PIL import Image
 from reportlab.lib.pagesizes import A4
 from reportlab.lib.utils import ImageReader
@@ -60,30 +61,33 @@ def collect(out, studies_only=False):
         (out/name).mkdir(exist_ok=True)
     parts_rows=read_parts()
     parts_by_id={int(r['id']):r for r in parts_rows}
-    related=json.loads((HERE/"related.json").read_text())
-    browser=(PARTS/"index.html").read_text()
+    related=json.loads((HERE/"related.json").read_text(encoding="utf8"))
+    browser=(PARTS/"index.html").read_text(encoding="utf8")
     (out/"index.html").write_text(browser,encoding="utf8")
-    repo_browser=browser.replace('"ui/', '"../gallery/ui/').replace(
-        '<script src="catalog.js"', '<script>window.IROBAN_PARTS_PATH="../gallery/index.html";</script>\n  <script src="catalog.js"')
-    (STUDIES/"index.html").write_text(repo_browser,encoding="utf8")
+    # The Pages entry points keep versioned URLs and their own page titles.
     shutil.copytree(PARTS/"ui",out/"ui",dirs_exist_ok=True)
     shutil.copyfile(STUDIES/"README.md",out/"README.md")
     rows=[]
     repo_rows=[]
     catalog_lines={}
-    for part in ["part_a","part_b"]:
+    all_rows=make_rows()
+    for part in ["part_a","materials"]:
         folder=STUDIES/part
-        for row in json.loads((folder/"entries.json").read_text(encoding="utf8")):
+        for row in (all_rows[:50] if part=="part_a" else all_rows[50:]):
             key=row["id"]
             source_image=next(p for p in (folder/"previews").glob(key+".*") if p.suffix.lower() in {".png",".jpg",".jpeg",".webp"})
             source_file=folder/"assets"/(key+".blend")
             assert source_file.stat().st_size>0 and row['kind'] in ('Collection','Material','Object')
             item={**row,"file":f"assets/{key}.blend","image":f"images/{key}.webp"}
             item["parts"]=[{"id":parts_by_id[n]["id"],"title":parts_by_id[n]["title"]}
-                           for n in related.get(key,[])]
+                           for n in related.get(key,[]) if part=="part_a"]
             rows.append(item)
             repo_rows.append({**item,"file":source_file.relative_to(STUDIES).as_posix(),
                                "image":source_image.relative_to(STUDIES).as_posix()})
+            if "compare" in row:
+                (out/"compare").mkdir(exist_ok=True)
+                shutil.copyfile(folder/row["compare"],out/row["compare"])
+                repo_rows[-1]["compare"]=part+"/"+row["compare"]
             shutil.copyfile(source_file,out/item["file"])
             with Image.open(source_image) as im:
                 im.convert("RGB").save(out/item["image"],format="WEBP",quality=93,method=5)

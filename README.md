@@ -1,6 +1,6 @@
 # 色版 ｜ IROBAN
 
-**色版百景** は、撮影・造形の100案を番号と実レンダーから選び、自分の作品に持ち込める別冊です。素材や照明だけ試す場合は部品編を使えます。[展示編の100案](https://blueberry1001.github.io/iroban-assets/) ／ [素材・照明・造形の部品編](https://blueberry1001.github.io/iroban-assets/gallery/) ／ [導入と操作](gallery_concepts/README.md)
+**色版百景** は、光と質感の作り方を100点の実レンダーから学べる別冊です。後半50点は設定を一つ変えた画像を見比べ、ノードの接続をたどれます。素材や照明だけ試す場合は部品編を使えます。[展示編の100案](https://blueberry1001.github.io/iroban-assets/) ／ [素材・照明・造形の部品編](https://blueberry1001.github.io/iroban-assets/gallery/) ／ [導入と操作](gallery_concepts/README.md)
 
 自分のモデルに二色刷り・紙目・網点を加え、形と光を映像に使えるEEVEE用キットです。v1.8.0の新しい作例は **葉のパッチ**。同じ方向・長さの葉を並べて、輪郭のふくらむ位置、左右の曲がり、葉脈に沿った折れを個体ごとに変えられます。[葉のシルエットと密度の比較](previews/16_leaf_patch.png) ／ [自分の作品へ取り込む](AssetLibrary/START-HERE.md)
 

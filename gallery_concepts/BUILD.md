@@ -1,22 +1,23 @@
-# 展示編のビルド
+# 展示編の制作手順
 
-リポジトリには、両協力ブランチの写真、各案の編集済み .blend、アペンド用のデータブロック、制作時に使ったシーンまたは再生成コードを収録しています。番号との対応は各 part の **entries.json** から追えます。
+リポジトリ直下で実行します。Windows の Blender 4.3.0 で後半のシーンを生成しました。既存の作品を開いているウィンドウでは実行せず、独立したバックグラウンドプロセスを使います。
 
-- 001–050 の元資料と初期実装は **contrib/eevee-studies-001-050**。元の写真と照合した配置用ファイルは **part_a/assets**、生成コードは **part_a/src/build_assets.py** です。
-- 051–100 の元資料と初期実装は **contrib/studies-051-100**。親子関係・アニメーション・ノードを含む配置用ファイルは **part_b/assets** です。
-- 部品編は **gallery/src/build.py** から各カテゴリを生成します。[部品編の生成手順](../gallery/README.md)
+## 001〜050
 
-## 配布フォルダーの構築
+part_a/metadata/eevee-001-050.json が元の照明、カメラ、材質の設定です。part_a/src/build_assets.py が編集用データを作ります。src/light_notes.txt は番号順の観察ポイントです。
 
-リポジトリ直下から実行してください。Python 3、Pillow（WebP対応）、ReportLabを使用します。100枚ずつの .blend と撮影画像を生成済みの場合、配布フォルダーをまとめる工程で再レンダーは不要です。
+## 051〜100
+
+materials/studies.txt の各行が 051 から順番に一つの作例です。項目は題名、形状、照明、床の色、模様、スケール、XYZ 比、ランプ、粗さ、メタリック、コート、バンプ、追加設定、比較値、観察点です。
+
+下記は 051 だけを再生成する例です。番号を省略すると後半全件を上書きするので、編集済みなら別の作業コピーを使ってください。
 
 ```sh
-python gallery/src/proof_book.py
-python gallery_concepts/src/assemble.py /tmp/iroban-studio-final
-python gallery_concepts/src/release.py kit /tmp/iroban-studio-final /tmp/dist v2.0.0
-python gallery_concepts/src/release.py history /tmp/iroban-studio-final /tmp/dist v2.0.0
+blender -b --factory-startup --disable-autoexec --python-exit-code 1 -P gallery_concepts/materials/studio.py -- 051
+blender -b --factory-startup --disable-autoexec --python-exit-code 1 -P gallery_concepts/materials/verify.py
+python gallery_concepts/src/lessons.py
 ```
 
-履歴版を作る際は、リリースタグを付けたmainのコミットをチェックアウトします。履歴を復元したクローンでは、先に `git branch contrib/eevee-studies-001-050 origin/contrib/eevee-studies-001-050` と `git branch contrib/studies-051-100 origin/contrib/studies-051-100` を実行して協力ブランチをローカルに用意してください。
+studio.py は同じカメラで通常版と比較版をレンダーし、比較値を元に戻してから保存します。verify.py は各ファイルを開き、ノードのリンクを lessons に書き出してから、新規シーンの球へ材質を割り当てます。公開前にはファイル内の作業用パスやメタデータを点検してください。lessons.py が公開用の catalog.js を更新します。
 
-モバイル用のPDFは **src/mobile_book.py** を使います。リンク先には同じ版の制作ZIPのURLを渡します。PDFは全体の写真一覧から各案の詳細へ移動でき、詳細からも元の一覧に戻れます。
+旧造形編の part_b、旧モバイル PDF、既存のモーション試験は以前の展示に対応しています。

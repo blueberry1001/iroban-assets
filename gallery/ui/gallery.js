@@ -15,6 +15,116 @@
   let opener = null;
   const types = { Material: "マテリアル", Collection: "コレクション", Object: "オブジェクト" };
 
+  function setEntry(id) {
+    const url = new URL(location.href);
+    url.hash = id;
+    history.replaceState(null, "", url.href);
+  }
+
+  function lesson(item) {
+    const plate = find("work-image").parentElement;
+    plate.querySelector(".switcher")?.remove();
+    find("lesson")?.remove();
+    if (!item.rig && !item.steps) return;
+    const add = (parent, tag, text, css) => {
+      const el = document.createElement(tag);
+      if (css) el.className = css;
+      if (text) el.textContent = text;
+      parent.append(el);
+      return el;
+    };
+    const sheet = document.createElement("section");
+    sheet.id = "lesson";
+    find("work-file").before(sheet);
+    if (item.compare) {
+      const bar = add(plate, "div", "", "switcher");
+      bar.setAttribute("role", "group");
+      bar.setAttribute("aria-label", "設定別の実レンダー");
+      const unit = item.test === "主光の幅" ? " m" : item.test === "主光の出力" ? " W" : item.test === "薄膜" ? " nm" : "";
+      add(bar, "span", item.test);
+      item.values.forEach((v, i) => {
+        const btn = add(bar, "button", v + unit);
+        btn.type = "button";
+        btn.setAttribute("aria-pressed", String(!i));
+        btn.addEventListener("click", () => {
+          const img = find("work-image");
+          img.src = i ? item.compare : item.image;
+          img.alt = item.title + "　" + item.test + " " + v + unit;
+          for (const b of bar.querySelectorAll("button")) b.setAttribute("aria-pressed", String(b === btn));
+        });
+      });
+    }
+    const swatch = (parent, hex, text) => {
+      const cell = add(parent, "span", "", "swatch");
+      add(cell, "i").style.backgroundColor = "#" + hex;
+      add(cell, "span", text + "  #" + hex.toUpperCase());
+    };
+    const xyz = v => "(" + v.join(", ") + ")";
+    const light = (host, spec, index) => {
+      const [kind, pos, to, power, w, h, col] = spec;
+      const type = kind === "AREA" ? "エリア" : kind === "SUN" ? "サン" : "スポット";
+      const size = kind === "AREA" ? w + " × " + h + " m" : kind === "SUN" ? "角度 " + w + "°" : w + "°　ブレンド " + h + "　半径 0.06 m";
+      const line = add(host, "div", "", "spec");
+      add(line, "strong", (item.rig ? "" : ["主光　","副光　","補助光　"][index]) + type + "　" + power + (kind === "SUN" ? " W/m²" : " W"));
+      add(line, "p", size);
+      add(line, "p", xyz(pos) + " → " + xyz(to));
+      if (typeof col === "string") swatch(line, col, "");
+      else add(line, "p", "リニア RGB　" + col.join(" / "));
+    };
+    const lighting = () => {
+      add(sheet, "h2", "光の作り方");
+      add(sheet, "p", item.lighting);
+      const settings = add(sheet, "details", "", "light-settings");
+      add(settings, "summary", "光源の配置とカメラ設定");
+      add(settings, "p", "位置 → 狙う点の順に XYZ を m で表記。エリアは長方形で幅 × 高さ。");
+      const target = [0, 0, item.target];
+      const lights = item.rig || item.lights.map(([pos,...rest]) => ["AREA",pos,target,...rest]);
+      lights.forEach((spec, i) => light(settings, spec, i));
+      const [pos, to, lens] = item.rig ? item.camera : [item.camera[0], target, item.camera[1]];
+      add(settings, "p", "カメラ " + lens + " mm　" + xyz(pos) + " → " + xyz(to));
+      add(settings, "p", (item.rig ? "EEVEE · AgX" : "Cycles · AgX / Medium High Contrast") + "　ワールド強度 " + (item.world ?? 0.32));
+      if (item.floor) swatch(settings, item.floor, "床　粗さ 0.79");
+    };
+    if (item.steps) {
+      add(sheet, "h2", "シェーダーを組む");
+      add(sheet, "p", "Cycles で新規マテリアルを作り、プリンシプルBSDF を出力のサーフェスにつなぎます。");
+      const steps = add(sheet, "ol");
+      for (const step of item.steps) {
+        const li = add(steps, "li", step);
+        if (step.includes("sRGB")) {
+          const chips = add(li, "div", "", "stops");
+          item.stops.forEach(([pos,hex]) => swatch(chips,hex,pos));
+        }
+      }
+      if (item.links) {
+        const graph = add(sheet, "details", "", "connections");
+        add(graph, "summary", "ノードの接続を確認する");
+        for (const [from, to] of item.links) {
+          const line = add(graph, "div", "", "wire");
+          for (const port of [from, to]) {
+            const socket = add(line, "div");
+            add(socket, "strong", port[0]);
+            add(socket, "span", port[1]);
+            if (port === from) add(line, "span", "→");
+          }
+        }
+      }
+
+      lighting();
+    } else {
+      lighting();
+      add(sheet, "h2", "マテリアルを作る");
+      add(sheet, "p", "シェーダーエディターでプリンシプルBSDF をマテリアル出力のサーフェスへ。色はベースカラーに sRGB で入力。");
+      for (const [name,hex,r,m,c,g] of item.mats) {
+        const spec = add(sheet, "div", "", "spec");
+        swatch(spec,hex,name);
+        add(spec, "p", "粗さ " + r + "　メタリック " + m + "　コート " + c);
+        if (g) add(spec,"p","ノイズ（スケール " + g[0] + "）の係数 → バンプの高さ（強さ " + g[1] + "、距離 " + g[2] + " m）→ BSDF のノーマル。");
+      }
+    }
+  }
+
+
   function showDetails(index) {
     current = (index + items.length) % items.length;
     const item = items[current];
@@ -28,10 +138,11 @@
     find("work-description").textContent = item.description;
     find("work-category").textContent = item.category === type ? type : [item.category, type].filter(Boolean).join("　／　");
     find("work-controls").textContent = item.controls || "";
-    find("controls-section").hidden = !item.controls;
+    find("controls-section").hidden = !item.controls || item.controls === item.lighting;
     const image = find("work-image");
     image.alt = item.title + "の試写";
     image.src = item.image;
+    if (dialog.open || location.hash) setEntry(item.id);
     const recipe = find("recipe-info");
     recipe.open = false;
     recipe.hidden = !item.recipe;
@@ -76,6 +187,7 @@
       links.append(row);
     }
     find("related-section").hidden = parts.length === 0;
+    lesson(item);
     find("detail-scroll").scrollTop = 0;
   }
 
@@ -83,6 +195,7 @@
     opener = button;
     showDetails(index);
     dialog.showModal();
+    if (items[index].steps || items[index].rig) setEntry(items[index].id);
     find("close").focus({ preventScroll: true });
   }
 
