@@ -246,6 +246,7 @@ def build(idx,line):
  (D/'lessons'/(key+'.json')).write_text(json.dumps(row,ensure_ascii=False,indent=2),encoding='utf8')
  print('DONE',key,flush=True)
 
-lines=(D/'studies.txt').read_text(encoding='utf8').splitlines()
-for num in (sys.argv[sys.argv.index('--')+1:] if '--' in sys.argv else range(1,101)):
- build(int(num),lines[int(num)-1])
+if __name__=='__main__':
+ lines=(D/'studies.txt').read_text(encoding='utf8').splitlines()
+ for num in (sys.argv[sys.argv.index('--')+1:] if '--' in sys.argv else range(1,101)):
+  build(int(num),lines[int(num)-1])

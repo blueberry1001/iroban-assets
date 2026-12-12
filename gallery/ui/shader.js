@@ -40,6 +40,51 @@ window.shaderStudy = function (sheet, item, add) {
   const scene = add(frame,"div","","scene");
   const svg = document.createElementNS("http://www.w3.org/2000/svg","svg");
   scene.append(svg);
+  const stages = add(graph,"div","","stage-view");
+  const pictures = add(stages,"div","","stage-pictures");
+  function pane(){
+    const fig=add(pictures,"figure");
+    const picture=add(fig,"img");picture.width=448;picture.height=336;
+    const label=add(fig,"figcaption");
+    return (url,caption)=>{
+      if(picture.getAttribute("src")!==url)picture.src=url;
+      picture.alt=item.title+"　"+caption;label.textContent=caption;
+    };
+  }
+  const result=pane(),finished=pane();
+  const player=add(stages,"div","","stage-player");
+  const affected=new Set(item.focus?[item.focus[0]]:[]);
+  for(let i=0;i<nodes.length;i++)for(const [a,,b] of edges)if(affected.has(a))affected.add(b);
+  const passPath="materials/passes/"+item.id+"/";
+  const depth=i=>Math.max(0,...edges.filter(e=>e[2]===i).map(e=>depth(e[0])+1));
+  const sequence=nodes.map((_,i)=>i).sort((a,b)=>depth(a)-depth(b)||a-b);
+  const previous=add(player,"button","←");
+  const title=add(player,"strong");
+  const next=add(player,"button","→");
+  for(const [button,d] of [[previous,-1],[next,1]]){
+    button.type="button";button.setAttribute("aria-label",d<0?"前のノード":"次のノード");
+    button.onclick=()=>choose(sequence[(sequence.indexOf(selected)+d+sequence.length)%sequence.length],true);
+  }
+  const note=add(stages,"p","","stage-note");
+  function preview(i){
+    const n=nodes[i],edge=edges.find(e=>e[0]===i);
+    const final=variant?item.compare:item.image;
+    const shader=["BSDF_PRINCIPLED","OUTPUT_MATERIAL","VOLUME_ABSORPTION"].includes(n.type);
+    const volume=nodes.some(o=>o.type==="VOLUME_ABSORPTION");
+    const bare=volume && n.type!=="OUTPUT_MATERIAL" && shader;
+    const caption=n.type==="BUMP"?"法線の向きを RGB で表示":n.type==="MAPPING"?"座標の小数部を RGB で表示":n.type==="TEX_COORD"?"XYZ を RGB で表示":n.label==="層の間隔"?"0〜23 を黒から白で表示":edge?.[4]==="RGBA"?"照明を外した色":"値を白黒で表示";
+    const port=edge?.[1]||"ベクトル";
+    title.textContent=n.name+(shader?"":"　·　"+port);
+    pictures.classList.toggle("single",shader&&!bare);
+    const suffix=variant&&affected.has(i)?"-b":"";
+    if(bare) result(passPath+"surface"+(variant&&item.test!=="吸収"?"-b":"")+".webp","吸収なし");
+    else if(shader)result(final,"完成");
+    else result(passPath+i+suffix+".webp",caption);
+    finished(final,bare?"吸収を接続":"完成");
+    note.textContent=!shader&&!edge?"この出力は仕上がりに接続されていません。":n.type==="VOLUME_ABSORPTION"?"吸収の有無を同じ表面で比較します。":"";
+    note.hidden=!note.textContent;
+  }
+
   const inspector = add(graph,"div","","inspector");
   inspector.setAttribute("aria-live","polite");
   const incoming = i => edges.filter(e=>e[2]===i);
@@ -49,7 +94,7 @@ window.shaderStudy = function (sheet, item, add) {
   const columns = [];
   const cards = [];
   const W=176, gap=55, pad=20;
-  let selected=item.focus?.[0] ?? nodes.findIndex(n=>n.type==="VALTORGB");
+  let selected=item.focus && !["BSDF_PRINCIPLED","VOLUME_ABSORPTION"].includes(nodes[item.focus[0]].type) ? item.focus[0] : nodes.findIndex(n=>n.type==="VALTORGB");
   let scale=1, variant=0;
   const changing=(i,k)=>item.focus?.[0]===i && item.focus[1]===k;
   const value=(i,k)=>changing(i,k)?item.values[variant]:nodes[i].params[k];
@@ -92,6 +137,7 @@ window.shaderStudy = function (sheet, item, add) {
   });
   function choose(i,recenter=false) {
     selected=i;
+    preview(i);
     cards.forEach(({card,display,key},j)=>{
       card.setAttribute("aria-pressed",String(i===j));
       if(display)display.textContent=key+"   "+value(j,key);

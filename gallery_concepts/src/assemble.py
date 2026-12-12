@@ -64,6 +64,8 @@ def collect(out, studies_only=False):
     # The Pages entry points keep versioned URLs and their own page titles.
     shutil.copytree(PARTS/"ui",out/"ui",dirs_exist_ok=True)
     shutil.copyfile(STUDIES/"README.md",out/"README.md")
+    shutil.copytree(STUDIES/"lab",out/"lab",dirs_exist_ok=True)
+    shutil.copytree(STUDIES/"materials/passes",out/"materials/passes",dirs_exist_ok=True)
     rows=[]
     folder=STUDIES/"materials"
     (out/"compare").mkdir(exist_ok=True)

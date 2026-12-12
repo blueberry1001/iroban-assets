@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>質感の実験室 ｜ 色版百景</title>
+<link rel="stylesheet" href="lab.css">
+<script defer src="lab.js"></script>
+</head>
+<body>
+<header>
+ <a class="back" href="../index.html"><span aria-hidden="true">←</span> 色版百景</a>
+ <nav aria-label="実験の切り替え">
+  <a href="#coords">座標</a><a href="#mask">マスク</a><a href="#relief">凹凸</a><a href="#light">光と粗さ</a>
+ </nav>
+ <button id="reset">初期化</button>
+</header>
+<main>
+ <h1></h1>
+ <div class="actions">
+  <div id="shared"></div>
+  <div class="right">
+   <button id="mask" hidden aria-pressed="false">白黒マスク</button>
+   <div class="modes" role="group" aria-label="比較方法"><button id="pair" aria-pressed="true">並べる</button><button id="wipe" aria-pressed="false">重ねる</button></div>
+  </div>
+ </div>
+ <div class="images">
+  <img id="left" width="720" height="540" alt="">
+  <img id="right" width="720" height="540" alt="">
+  <input id="split" type="range" min="0" max="100" value="50" aria-label="左右の境界" hidden>
+  <div class="divider" aria-hidden="true"></div>
+ </div>
+ <section class="settings" aria-label="比較の設定">
+  <div class="side"><div class="row"><b>A</b><a download class="file">.blend ↓</a></div><div class="params"></div></div>
+  <div class="side"><div class="row"><b>B</b><a download class="file">.blend ↓</a></div><div class="params"></div></div>
+ </section>
+ <section class="lesson">
+  <p id="observe" aria-live="polite"></p>
+  <details><summary>Blender で再現する</summary><ol></ol></details>
+  <details id="try"><summary>一問だけ試す</summary>
+   <p id="task"></p><button id="check">設定を確認</button>
+   <p id="feedback" role="status"></p>
+  </details>
+  <div id="practice"></div>
+ </section>
+ <p id="error" role="alert" hidden>画像を読み込めません。ページを再読み込みしてください。</p>
+</main>
+</body></html>

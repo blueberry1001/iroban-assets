@@ -106,6 +106,11 @@
       }
     }
     lighting();
+    const category=item.test.startsWith("主光")?"light":item.test==="金属境界"?"mask":item.test==="バンプ"?"relief":"coords";
+    const names={light:"光と粗さ",mask:"マスク",relief:"凹凸",coords:"座標"};
+    const link=add(sheet,"a",names[category]+"の実験室へ →","lab-related");
+    link.href="lab/index.html#"+category;
+
   }
 
   function showDetails(index) {
