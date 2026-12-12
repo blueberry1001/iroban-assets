@@ -183,6 +183,8 @@
   }
 
   const cards = document.createDocumentFragment();
+  const study = document.body.classList.contains("study");
+  let series = cards;
   items.forEach((item, index) => {
     const button = document.createElement("button");
     button.type = "button";
@@ -199,10 +201,32 @@
     const number = document.createElement("span");
     number.className = "card-number";
     number.textContent = item.id;
-    button.append(image, number);
+    if (study) {
+      if (index % 10 === 0) {
+        series = document.createElement("div");
+        series.className = "series";
+        cards.append(series);
+      }
+      const photo = document.createElement("span");
+      photo.className = "photo";
+      photo.append(image);
+      const colors = document.createElement("span");
+      colors.className = "pigments";
+      colors.setAttribute("aria-hidden", "true");
+      const stops = item.stops;
+      for (let i=0, count=Math.min(5,stops.length); i<count; i++) {
+        const sample = document.createElement("i");
+        sample.style.backgroundColor = "#" + stops[Math.round(i*(stops.length-1)/Math.max(count-1,1))][1];
+        colors.append(sample);
+      }
+      number.append(colors);
+      button.append(photo, number);
+    } else {
+      button.append(image, number);
+    }
     button.addEventListener("click", () => open(index, button));
     cardButtons.push(button);
-    cards.append(button);
+    series.append(button);
   });
   grid.append(cards);
 
@@ -244,6 +268,21 @@
     const button = event.target.closest(".card");
     if (!button || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
     const index = cardButtons.indexOf(button);
+    if (study && (event.key === "ArrowDown" || event.key === "ArrowUp")) {
+      event.preventDefault();
+      const box = button.getBoundingClientRect();
+      const cx = box.left + box.width / 2;
+      let best = Infinity, next = button;
+      for (const candidate of cardButtons) {
+        const rect = candidate.getBoundingClientRect();
+        const gap = event.key === "ArrowDown" ? rect.top-box.bottom : box.top-rect.bottom;
+        if (gap < -1) continue;
+        const score = gap + Math.abs(cx-rect.left-rect.width/2)*.35;
+        if (score < best) { best = score; next = candidate; }
+      }
+      next.focus();
+      return;
+    }
     const columns = getComputedStyle(grid).gridTemplateColumns.split(" ").length;
     const destinations = {
       ArrowRight: index + 1, ArrowLeft: index - 1,

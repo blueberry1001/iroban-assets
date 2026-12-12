@@ -172,3 +172,31 @@ h2 { margin: 0 0 6px; font-size: .88rem; font-weight: 700; line-height: 1.5; }
   .study .switcher{font-size:.8rem}
   .flow>div{font-size:.8rem}
 }
+
+/* Ten studies per spread. The ten buttons stay in numeric reading order. */
+.study .album {max-width:1540px;padding:clamp(18px,3.5vw,56px) clamp(14px,4vw,64px) 8vw}
+.study .gallery {display:block}
+.study .series {display:grid;grid-template-columns:repeat(20,minmax(0,1fr));gap:clamp(20px,1.85vw,30px) clamp(12px,1.38vw,22px)}
+.study .series + .series {margin-top:clamp(38px,5.3vw,84px)}
+.study .series .card {grid-column:span 5;grid-template-rows:minmax(0,1fr) auto;min-width:0}
+.study .series .card:nth-child(n+6) {grid-column:span 4}
+.study .photo {display:block;position:relative;aspect-ratio:4/3;overflow:hidden;background:#e9e6de}
+.study .photo img {position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.study .card-number {display:flex;justify-content:space-between;align-items:center;line-height:14px;margin-top:9px;font-size:11px;letter-spacing:.12em}
+.study .pigments {display:flex;height:6px;gap:2px}
+.study .pigments i {width:clamp(9px,.88vw,14px);box-shadow:inset 0 0 0 1px rgb(45 35 24 / 5%)}
+@media(min-width:761px){
+ .study .series:nth-child(odd) .card:first-child,.study .series:nth-child(even) .card:nth-child(3) {grid-column:span 10;grid-row:span 2}
+ .study .series:nth-child(odd) .card:first-child .photo,.study .series:nth-child(even) .card:nth-child(3) .photo {aspect-ratio:auto}
+}
+@media(max-width:760px){
+ .study .series {grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 12px}
+ .study .series .card:nth-child(n) {grid-column:span 1}
+ .study .series .card:first-child,.study .series .card:nth-child(6) {grid-column:span 2}
+ .study .series .card-number {margin-top:6px}
+ .study .series .pigments {height:5px}
+}
+@media (hover:hover) and (prefers-reduced-motion:no-preference){
+ .study .photo img {transition:transform .45s cubic-bezier(.2,.7,.3,1)}
+ .study .card:hover img,.study .card:focus-visible img {transform:scale(1.035)}
+}
