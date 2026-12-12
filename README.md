@@ -1,6 +1,6 @@
 # 色版 ｜ IROBAN
 
-**色版百景** は、撮影・造形の100案を番号と実レンダーから選び、自分の作品に持ち込める別冊です。素材や照明だけ試す場合は部品編を使えます。[展示編の100案](gallery_concepts/index.html) ／ [素材・照明・造形の部品編](gallery/index.html) ／ [導入と操作](gallery_concepts/README.md)
+**色版百景** は、撮影・造形の100案を番号と実レンダーから選び、自分の作品に持ち込める別冊です。素材や照明だけ試す場合は部品編を使えます。[展示編の100案](https://blueberry1001.github.io/iroban-assets/) ／ [素材・照明・造形の部品編](https://blueberry1001.github.io/iroban-assets/gallery/) ／ [導入と操作](gallery_concepts/README.md)
 
 自分のモデルに二色刷り・紙目・網点を加え、形と光を映像に使えるEEVEE用キットです。v1.8.0の新しい作例は **葉のパッチ**。同じ方向・長さの葉を並べて、輪郭のふくらむ位置、左右の曲がり、葉脈に沿った折れを個体ごとに変えられます。[葉のシルエットと密度の比較](previews/16_leaf_patch.png) ／ [自分の作品へ取り込む](AssetLibrary/START-HERE.md)
 
@@ -67,4 +67,4 @@
 
 Linux版 **Blender 4.3.2** で制作し、ライブラリを移動してもアペンド済みのノブ・照明・植物作例を開き直せることを確認しました。持ち出し用ファイル自体の外部参照パスは0件です。Linuxの **公式bpy 5.2.5 LTS** でも読込・アペンド・EEVEE描画を検証しました。5.2.5のGUIと再生成、Windowsは未検証です。モデル・照明・シェーダーは自作です。
 
-[更新履歴](CHANGELOG.md) ／ [生成・検証コマンドと公式資料](DEVELOPMENT.md) ／ [Git履歴の復元と非公開リポジトリへの移行](REPOSITORY.md)
+[更新履歴](CHANGELOG.md) ／ [生成・検証コマンドと公式資料](DEVELOPMENT.md) ／ [リポジトリと制作履歴](REPOSITORY.md)
