@@ -216,3 +216,22 @@ h2 { margin: 0 0 6px; font-size: .88rem; font-weight: 700; line-height: 1.5; }
 .stage-player button:hover {background:#e6ebe4}
 .lab-related {display:inline-flex;align-items:center;min-height:44px;margin:10px auto;color:#315747;text-underline-offset:4px}
 @media(max-width:600px){.stage-pictures{gap:6px}.stage-pictures figcaption{font-size:.72rem}.stage-player strong{font-size:.8rem}.stage-view{margin-top:12px}.study .viewport{max-height:295px}}
+
+/* Forced colors: pressed/selected states must not rely on background color alone,
+   and color samples keep their actual colors next to their hex labels. */
+@media (forced-colors: active) {
+  button:focus-visible, a:focus-visible, summary:focus-visible { outline-color: Highlight; }
+  dialog { border: 1px solid CanvasText; }
+  .switcher button, .stage-player button, .lab-entry { border-color: ButtonText; }
+  .switcher button[aria-pressed="true"] { outline: 2px solid Highlight; outline-offset: -4px; }
+  .viewport { border: 1px solid CanvasText; }
+  .node { border: 1px solid CanvasText; }
+  .node[aria-pressed="true"] { outline-color: Highlight; }
+  .node:hover, .node:focus-visible { outline-color: Highlight; }
+  .node-value { border: 1px solid CanvasText; }
+  .node-value.variable { outline: 2px solid Highlight; outline-offset: -2px; }
+  .scene path { stroke: CanvasText; }
+  .scene path.lit { stroke: Highlight; }
+  .pair.changing { outline: 2px solid Highlight; outline-offset: -2px; }
+  .swatch i, .palette i, .gradient, .study .pigments i { forced-color-adjust: none; }
+}
