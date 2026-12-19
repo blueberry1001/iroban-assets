@@ -82,3 +82,13 @@ h1{margin:24px auto 18px;font-size:1.34rem}
 #task{margin:0 auto 12px}
 #check{min-height:42px;background:var(--green);color:white;padding:6px 18px;border-radius:5px}
 #feedback{margin:14px auto;color:var(--green)}
+
+/* Forced colors: the pressed setting is shown by outline, not background color alone. */
+@media (forced-colors: active) {
+  button:focus-visible, a:focus-visible, input:focus-visible, summary:focus-visible { outline-color: Highlight; }
+  .wipe:has(:focus-visible) { outline-color: Highlight; }
+  button[aria-pressed="true"], #mask[aria-pressed="true"] { outline: 2px solid Highlight; outline-offset: -4px; }
+  .modes, .seg, #mask, #check { border: 1px solid ButtonText; }
+  .divider { background: Highlight; }
+  .divider::after { border: 1px solid CanvasText; }
+}
